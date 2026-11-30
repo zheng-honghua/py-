@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c17">
+  <meta name="description" content="基于 Hacker News 公开招聘帖的 AI 与技术岗位就业、薪资和技能分析。">
+  <title>技术招聘观察 · AI 招聘市场洞察</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/echarts.min.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">跳到看板</a>
+  <header class="navigation">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>技术招聘观察</a>
+      <nav aria-label="页面导航"><a href="#overview">市场概览</a><a href="#pay">薪资分析</a><a href="#method">数据说明</a></nav>
+      <a class="nav-source" href="https://news.ycombinator.com/item?id=49922569" target="_blank" rel="noopener">Hacker News <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="edition"><span></span><span id="edition-period">招聘市场研究 · 2026 年 5–10 月</span></div>
+          <h1 id="headline">AI 与技术岗位<br><strong>招聘市场洞察</strong></h1>
+          <p>从 Hacker News 的公开招聘帖出发，观察技术岗位需求、办公方式与公开薪资区间。</p>
+          <a class="primary" href="#overview">查看交互看板 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <canvas id="orbital"></canvas>
+        </div>
+        <div class="hero-caption"><span>HACKER NEWS</span><span>WHO IS HIRING?</span></div>
+      </div>
+    </section>
+    <div class="wrap workspace" id="overview">
+      <section aria-labelledby="overview-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>市场概览</p><h2 id="overview-title">招聘样本一览</h2></div>
+          <p id="scope" class="scope" aria-live="polite">正在加载招聘样本</p>
+        </div>
+        <form class="filters" aria-label="筛选招聘样本" id="filters">
+          <label>主题月份<select id="month"><option value="">全部月份</option></select></label>
+          <label>岗位类别<select id="category"><option value="">全部类别</option></select></label>
+          <label>办公方式<select id="mode"><option value="">全部方式</option></select></label>
+          <button type="reset" id="reset">重置筛选</button>
+        </form>
+        <noscript><p class="message">交互看板需要启用 JavaScript。</p></noscript>
+        <p class="message" id="dashboard-message" hidden></p>
+        <div class="metrics">
+          <article><span class="metric-icon blue" aria-hidden="true">▤</span><p>技术招聘帖</p><strong id="kpi-posts">—</strong><small id="kpi-posts-detail">按一级帖子统计</small></article>
+          <article><span class="metric-icon purple" aria-hidden="true">✦</span><p>AI / ML 招聘占比</p><strong id="kpi-ai">—</strong><small id="kpi-ai-detail">已归类的 AI / ML 帖</small></article>
+          <article><span class="metric-icon teal" aria-hidden="true">$</span><p>美元年薪中位数</p><strong id="kpi-salary">—</strong><small id="kpi-salary-detail">按帖内薪资区间中点</small></article>
+          <article><span class="metric-icon sky" aria-hidden="true">⌁</span><p>明确远程的比例</p><strong id="kpi-remote">—</strong><small id="kpi-remote-detail">分母为方式明确的帖子</small></article>
+        </div>
+        <div class="chart-grid">
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>招聘帖月度走势</h3><p>主题月份 · 技术招聘帖与 AI / ML 子集</p></div>
+            <div class="trend-legend" aria-hidden="true"><span>技术招聘帖</span><span>AI / ML</span></div>
+            <div id="trend-chart" class="chart" role="img" aria-label="招聘帖月度趋势折线图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>办公方式分布</h3><p>点击图例筛选办公方式</p></div>
+            <div class="donut"><div id="mode-chart" class="chart" role="img" aria-label="办公方式环形图"></div><div class="donut-center" aria-hidden="true"><strong id="mode-total">—</strong><small>技术招聘帖</small></div></div>
+            <div class="mode-legend" id="mode-legend" aria-label="办公方式筛选"></div>
+          </article>
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>类别与月份热力图</h3><p>颜色越深，招聘帖越多 · 点击格子筛选</p></div>
+            <div id="heat-chart" class="chart tall" role="img" aria-label="岗位类别与月份发布量热力图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>常见技术与工具</h3><p>同一技能在一帖内计一次 · Top 10</p></div>
+            <div id="skills-chart" class="chart tall" role="img" aria-label="技术关键词提及量排名柱状图"></div>
+          </article>
+        </div>
+      </section>
+      <section class="second" id="pay" aria-labelledby="pay-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>薪资分析</p><h2 id="pay-title">公开薪资与经验要求</h2></div>
+          <p class="scope">美元 / 年 · 使用每帖价位中点</p>
+        </div>
+        <div class="chart-grid">
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>各类别薪资区间</h3><p>箱体表示 P25–P75 · 每类至少 5 个样本才展示</p></div>
+            <div id="salary-chart" class="chart tall" role="img" aria-label="各岗位类别薪资箱线图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>年薪分布</h3><p>按 5 万美元分箱 · 与上方筛选联动</p></div>
+            <div id="histogram-chart" class="chart tall" role="img" aria-label="美元年薪分布直方图"></div>
+          </article>
+          <article class="chart-card half">
+            <div class="chart-head"><h3>经验与年薪</h3><p id="scatter-note">仅包括同时披露经验和薪资的帖子</p></div>
+            <div id="scatter-chart" class="chart tall" role="img" aria-label="经验年数与年薪散点图"></div>
+          </article>
+          <article class="chart-card half">
+            <div class="chart-head"><h3>招聘类别月度回放</h3><p>点击播放或切换月份，查看类别构成</p></div>
+            <div id="timeline-chart" class="chart tall" role="img" aria-label="招聘类别月度时间轴轮播图"></div>
+          </article>
+        </div>
+      </section>
+      <section class="method second" id="method" aria-labelledby="method-title">
+        <div class="section-head"><div><p class="eyebrow"><span></span>数据说明</p><h2 id="method-title">样本从哪里来</h2></div></div>
+        <div class="method-grid">
+          <article><h3>数据来源</h3><p>Hacker News「Ask HN: Who is hiring?」月度招聘主题的可见一级帖。一帖可包含多个职位，统计单位为帖。同一企业可以跨月重复发布。</p><div class="source-links" id="sources"></div></article>
+          <article><h3>筛选与归类</h3><p>使用岗位标题与招募语句识别技术类别，优先归类到 AI / ML。办公方式依据文本明示内容。热力图和月度趋势保留空月份位置，便于对照。</p></article>
+          <article><h3>薪资与代表性</h3><p>薪资仅使用可归为美元年薪的披露样本，取上下限中点。社区用户结构、重复招募和选择性披露会影响观察结果。历史帖子可能已停止招聘。</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>技术招聘观察</span><span>Hacker News 月度招聘帖 · Python 数据分析与可视化</span><a href="#top">回到顶部 ↑</a></div></footer>
+</body>
+</html>
