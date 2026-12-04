@@ -1,0 +1,412 @@
+{
+  "status": "REVIEW",
+  "verified_at_utc": "2026-11-30T04:48:52+00:00",
+  "verification_script_sha256": "601debf7acdb4e21775533b602f058e3d9c7318c50efb231859c834f7107a24b",
+  "raw_file_sha256": "7389c71341547613ea6681f34a1c28e92007996dbad5a01d6051a28bea03f399",
+  "clean_file_sha256": "9212d579f1195a988574b064714646c5758c070f6b5f04291a2220efa8163bc7",
+  "checks": [
+    {
+      "test": "raw_and_clean_unique_ids",
+      "status": "PASS",
+      "details": {
+        "raw": 1602,
+        "clean": 1420
+      }
+    },
+    {
+      "test": "week_1_raw_sample",
+      "status": "PASS",
+      "details": {
+        "sample_rows": 20
+      }
+    },
+    {
+      "test": "raw_provenance_links",
+      "status": "PASS",
+      "details": {
+        "rows_checked": 1602
+      }
+    },
+    {
+      "test": "cleaning_replay_row_set",
+      "status": "PASS",
+      "details": {
+        "expected": 1420,
+        "stored": 1420
+      }
+    },
+    {
+      "test": "cleaning_audit_replay",
+      "status": "PASS",
+      "details": {
+        "raw_rows": 1602,
+        "empty_after_html": 0,
+        "same_month_exact_text": 0,
+        "without_tech_signal": 182,
+        "missing_required": 0,
+        "duplicate_ids": 0,
+        "clean_rows": 1420
+      }
+    },
+    {
+      "test": "all_clean_rows",
+      "status": "PASS",
+      "details": {
+        "checked": 1420,
+        "failed_ids": []
+      }
+    },
+    {
+      "test": "independent_eda_summary",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "eda_markdown",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "eda_describe_full_table",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "all_dashboard_rows",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "source_links_in_docs_and_dashboard",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "presentation_metrics_and_chart",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "pdf_metrics",
+      "status": "PASS",
+      "details": "Matched"
+    },
+    {
+      "test": "rule_boundary_cases",
+      "status": "FAIL",
+      "details": {
+        "failed_cases": [
+          "salary_open_ended_rejected"
+        ]
+      }
+    }
+  ],
+  "rule_tests": [
+    {
+      "case": "salary_compact",
+      "status": "PASS",
+      "input": "NYC | Salary $150–200k",
+      "expected": [
+        150000,
+        200000
+      ],
+      "actual": [
+        150000,
+        200000
+      ]
+    },
+    {
+      "case": "salary_double_hyphen",
+      "status": "PASS",
+      "input": "Seattle | Base $180,000--$250,000",
+      "expected": [
+        180000,
+        250000
+      ],
+      "actual": [
+        180000,
+        250000
+      ]
+    },
+    {
+      "case": "salary_usd_explicit",
+      "status": "PASS",
+      "input": "Base salary USD 100k to 140k",
+      "expected": [
+        100000,
+        140000
+      ],
+      "actual": [
+        100000,
+        140000
+      ]
+    },
+    {
+      "case": "salary_monthly_rejected",
+      "status": "PASS",
+      "input": "NYC | Salary $80k–$90k per month",
+      "expected": [
+        null,
+        null
+      ],
+      "actual": [
+        null,
+        null
+      ]
+    },
+    {
+      "case": "salary_foreign_currency_rejected",
+      "status": "PASS",
+      "input": "Sydney | Salary AUD $110k–$160k",
+      "expected": [
+        null,
+        null
+      ],
+      "actual": [
+        null,
+        null
+      ]
+    },
+    {
+      "case": "salary_two_ranges_rejected",
+      "status": "PASS",
+      "input": "NYC | Salary $80–120k or $160–200k",
+      "expected": [
+        null,
+        null
+      ],
+      "actual": [
+        null,
+        null
+      ]
+    },
+    {
+      "case": "salary_open_ended_rejected",
+      "status": "FAIL",
+      "input": "NYC | Base $200k–$350k+ depending on level",
+      "expected": [
+        null,
+        null
+      ],
+      "actual": [
+        200000,
+        350000
+      ]
+    },
+    {
+      "case": "salary_funding_rejected",
+      "status": "PASS",
+      "input": "NYC | Funding $80k–$120k",
+      "expected": [
+        null,
+        null
+      ],
+      "actual": [
+        null,
+        null
+      ]
+    },
+    {
+      "case": "experience_minimum",
+      "status": "PASS",
+      "input": "At least 3–5 years of relevant experience.",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "case": "experience_multiple_thresholds",
+      "status": "PASS",
+      "input": "Presales needs 3 years of experience. Engineering needs 5 years of experience.",
+      "expected": null,
+      "actual": null
+    },
+    {
+      "case": "mode_negative_remote",
+      "status": "PASS",
+      "input": "Seattle | no remote",
+      "expected": "现场",
+      "actual": "现场"
+    },
+    {
+      "case": "mode_mixed",
+      "status": "PASS",
+      "input": "Remote US or onsite in NY",
+      "expected": "多种方式",
+      "actual": "多种方式"
+    },
+    {
+      "case": "skills_alias_dedup",
+      "status": "PASS",
+      "input": "React, React.js, postgres, PostgreSQL",
+      "expected": "React;PostgreSQL",
+      "actual": "React;PostgreSQL"
+    },
+    {
+      "case": "ai_role_priority",
+      "status": "PASS",
+      "input": "Hiring an AI / ML Engineer and a Backend Engineer to build our product.",
+      "expected": "AI / ML",
+      "actual": "AI / ML"
+    }
+  ],
+  "context_review_count": 30,
+  "context_review_flags": 10,
+  "salary_risk_scan_checked": 202,
+  "salary_risk_scan_flags": 26,
+  "independent_metrics": {
+    "posts": 1420,
+    "ai": 276,
+    "salary_n": 202,
+    "salary_median": 190000.0,
+    "salary_p25": 170000.0,
+    "salary_p75": 212162.5,
+    "mode_counts": {
+      "混合": 274,
+      "多种方式": 66,
+      "现场": 338,
+      "远程": 631,
+      "未明确": 111
+    },
+    "monthly": [
+      {
+        "month": "2026-05",
+        "posts": 282,
+        "ai": 57,
+        "salary_n": 31
+      },
+      {
+        "month": "2026-06",
+        "posts": 275,
+        "ai": 56,
+        "salary_n": 38
+      },
+      {
+        "month": "2026-07",
+        "posts": 229,
+        "ai": 41,
+        "salary_n": 27
+      },
+      {
+        "month": "2026-08",
+        "posts": 190,
+        "ai": 41,
+        "salary_n": 32
+      },
+      {
+        "month": "2026-09",
+        "posts": 224,
+        "ai": 36,
+        "salary_n": 38
+      },
+      {
+        "month": "2026-10",
+        "posts": 220,
+        "ai": 45,
+        "salary_n": 36
+      }
+    ],
+    "salary_by_category": [
+      {
+        "category": "AI / ML",
+        "posts": 276,
+        "salary_n": 38,
+        "median": 190000.0
+      },
+      {
+        "category": "其他技术岗位",
+        "posts": 252,
+        "salary_n": 34,
+        "median": 190000.0
+      },
+      {
+        "category": "前端与全栈",
+        "posts": 263,
+        "salary_n": 48,
+        "median": 185000.0
+      },
+      {
+        "category": "后端与通用软件",
+        "posts": 379,
+        "salary_n": 52,
+        "median": 188750.0
+      },
+      {
+        "category": "平台与安全",
+        "posts": 173,
+        "salary_n": 18,
+        "median": 195000.0
+      },
+      {
+        "category": "数据工程",
+        "posts": 77,
+        "salary_n": 12,
+        "median": 187500.0
+      }
+    ],
+    "skills": [
+      [
+        "Python",
+        387
+      ],
+      [
+        "React",
+        348
+      ],
+      [
+        "TypeScript",
+        342
+      ],
+      [
+        "PostgreSQL",
+        287
+      ],
+      [
+        "AWS",
+        227
+      ],
+      [
+        "LLM",
+        205
+      ],
+      [
+        "Kubernetes",
+        144
+      ],
+      [
+        "Rust",
+        137
+      ],
+      [
+        "Node.js",
+        98
+      ],
+      [
+        "Next.js",
+        94
+      ],
+      [
+        "Terraform",
+        94
+      ],
+      [
+        "Distributed Systems",
+        88
+      ],
+      [
+        "Docker",
+        88
+      ],
+      [
+        "Go",
+        77
+      ],
+      [
+        "GCP",
+        75
+      ]
+    ],
+    "experience_n": 117,
+    "paired_n": 34,
+    "experience_salary_pearson": 0.13931177240032527
+  }
+}

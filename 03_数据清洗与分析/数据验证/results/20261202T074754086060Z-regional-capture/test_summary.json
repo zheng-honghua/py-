@@ -1,0 +1,93 @@
+{
+  "regions": {
+    "JP": {
+      "rows": 26,
+      "annual_salary_rows": 13,
+      "regex_status": {
+        "PASS": 26
+      },
+      "ocr_status": {
+        "PASS": 26
+      },
+      "joint_status": {
+        "PASS": 26
+      },
+      "clean_status": {
+        "PASS": 26
+      }
+    },
+    "EU": {
+      "rows": 21,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 21
+      },
+      "ocr_status": {
+        "PASS": 21
+      },
+      "joint_status": {
+        "PASS": 21
+      },
+      "clean_status": {
+        "PASS": 21
+      }
+    },
+    "KR": {
+      "rows": 41,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 41
+      },
+      "ocr_status": {
+        "PASS": 41
+      },
+      "joint_status": {
+        "PASS": 41
+      },
+      "clean_status": {
+        "PASS": 41
+      }
+    },
+    "CN": {
+      "rows": 28,
+      "annual_salary_rows": 1,
+      "regex_status": {
+        "PASS": 28
+      },
+      "ocr_status": {
+        "PASS": 28
+      },
+      "joint_status": {
+        "PASS": 28
+      },
+      "clean_status": {
+        "PASS": 28
+      }
+    },
+    "CA": {
+      "rows": 25,
+      "annual_salary_rows": 6,
+      "regex_status": {
+        "PASS": 25
+      },
+      "ocr_status": {
+        "PASS": 25
+      },
+      "joint_status": {
+        "PASS": 25
+      },
+      "clean_status": {
+        "PASS": 25
+      }
+    }
+  },
+  "ocr_error": null,
+  "verified_at_utc": "2026-12-02T07:48:38+00:00",
+  "ocr_model_hashes": {
+    "deu": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d",
+    "kor": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "chi_sim": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+  },
+  "raw_csv_sha256": "e208310873833540b747a0a5ffafa241202517fdf781db0b6ef71d0ee8496371",
+  "clean_csv_sha256": "74c2bf78dad901788d3d9a5ac4cc585452fac23d6c345bb7c9735b1b1aca4d93"
+}

@@ -1,6 +1,7 @@
 """Build ECharts option templates and serialize the dashboard's analysis records."""
 from argparse import ArgumentParser
 import json
+import hashlib
 from pathlib import Path
 
 import pandas as pd
@@ -9,6 +10,7 @@ from pyecharts.charts import Bar, Boxplot, HeatMap, Line, Page, Pie, Scatter, Ti
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "05_HTML前端与联调"
+VERIFIED = WEB / "verified_batch.json"
 DATA = ROOT / "03_数据清洗与分析" / "clean_data.csv"
 PALETTE = ["#2868ff", "#6359e8", "#32a5ee", "#51bda7", "#a995ed", "#8d99af"]
 CATEGORIES = ["AI / ML", "数据工程", "平台与安全", "前端与全栈", "后端与通用软件", "其他技术岗位"]
@@ -80,12 +82,43 @@ def pack(data):
             "palette": PALETTE, "rows": rows}
 
 
+def verified_payload(config):
+    path = ROOT / json.loads(config.read_text(encoding="utf-8"))["batch"]
+    result = json.loads((path / "可用记录核验汇总.json").read_text(encoding="utf-8"))
+    export = path / "可用记录.csv"
+    if result["status"] != "PASS" or hashlib.sha256(export.read_bytes()).hexdigest() != result["records_sha256"]:
+        raise ValueError("Verified dashboard data failed integrity validation")
+    records = pd.read_csv(export)
+    if (len(records) != result["usable_total"] or
+            records["region"].value_counts().to_dict() != result["usable_by_region"]):
+        raise ValueError("Dashboard group counts disagree with the verified export")
+    hn = records[records["region"] == "HN"].rename(columns={"annual_mid": "salary_mid_usd"})
+    payload = pack(hn)
+    payload.update({
+        "summary": result,
+        "raw_count": result["hn_raw"],
+        "thread_urls": result["sources"],
+        "batch_path": path.relative_to(ROOT).as_posix(),
+        "regional_rows": records.loc[records["region"] != "HN", [
+            "region", "publisher", "title", "employer", "location_evidence", "job_url",
+            "source_url", "captured_at_utc", "currency", "annual_low", "annual_high"
+        ]].fillna("").to_dict(orient="records"),
+    })
+    return payload
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=DATA)
+    parser.add_argument("--input", type=Path, help="use a standalone HN clean CSV instead of the audited batch")
+    parser.add_argument("--verified-config", type=Path, default=VERIFIED)
+    parser.add_argument("--output", type=Path, default=WEB / "data.js")
     args = parser.parse_args()
-    data = pd.read_csv(args.input)
-    payload = pack(data)
+    if args.input is None and args.verified_config.exists():
+        payload = verified_payload(args.verified_config)
+    else:
+        source = args.input or DATA
+        payload = pack(pd.read_csv(source))
+        payload["raw_count"] = json.loads((source.parent / "cleaning_audit.json").read_text(encoding="utf-8"))["raw_rows"]
     charts = chart_options(payload["months"])
     # A Page provides the shared chart composition. The frontend displays the
     # Page's serialized chart options and replaces series data on filter changes.
@@ -94,8 +127,7 @@ def main():
         key: json.loads(chart.dump_options_with_quotes())
         for key, chart in zip(charts, page._charts)
     }
-    payload["raw_count"] = json.loads((DATA.parent / "cleaning_audit.json").read_text())["raw_rows"]
-    (WEB / "data.js").write_text(
+    args.output.write_text(
         "window.HIRING_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + ";\n",
         encoding="utf-8",
     )

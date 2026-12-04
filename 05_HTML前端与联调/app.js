@@ -84,7 +84,7 @@ function configure(option, grid = {}) {
     option.toolbox.feature.saveAsImage.backgroundColor = "#ffffff";
   }
   for (const axis of [...(option.xAxis || []), ...(option.yAxis || [])]) {
-    axis.axisLabel = { color: "#516178", fontSize: 11, margin: 9 };
+    axis.axisLabel = { color: "#516178", fontSize: 11, margin: 9, hideOverlap: true };
     axis.axisLine = { show: axis.type !== "value", lineStyle: { color: "#e2e8f2" } };
     axis.axisTick = { show: false };
     axis.splitLine = { show: axis.type === "value", lineStyle: { color: "#edf1f6" } };
@@ -99,9 +99,93 @@ function empty(option, hasData, message = "当前筛选下没有样本") {
   }
 }
 
+const regionLabels = { JP: "日本", EU: "欧洲", KR: "韩国", CN: "中国", CA: "加拿大" };
+
+function element(tag, className, content) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (content !== undefined) node.textContent = content;
+  return node;
+}
+
+function setupCoverage(payload) {
+  const { summary, regional_rows: regional, months } = payload;
+  if (!summary) return;
+  const regionFilter = $("region");
+  const counts = $("source-counts");
+  const labels = Object.entries(regionLabels);
+  let page = 0;
+  const pageSize = 8;
+  $("coverage").hidden = false;
+  const range = months[0] + " – " + months.at(-1);
+  $("edition-period").textContent = `${number(summary.usable_total)} 条可用记录 · 6 个来源`;
+  $("coverage-total").textContent = number(summary.usable_total);
+  $("coverage-note").textContent = "通过正则、OCR、联合与清洗核验的记录";
+  $("records-download").href = document.body.dataset.projectRoot + payload.batch_path + "/可用记录.csv";
+  const dates = [...new Set(regional.map((row) => row.captured_at_utc.slice(0, 10)))].sort();
+  const period = dates.length === 1 ? dates[0] : dates.at(0) + " – " + dates.at(-1);
+  $("regional-period").textContent = `来源采集日期 ${period} · 按原币种显示来源薪资`;
+  regionFilter.add(new Option("全部五地区", ""));
+  for (const [key, label] of labels) regionFilter.add(new Option(label, key));
+  for (const [key, label] of [["HN", "Hacker News"], ...labels]) {
+    const item = element("li");
+    const isHn = key === "HN";
+    const source = isHn ? range : regional.find((row) => row.region === key).publisher;
+    const link = element("a");
+    link.href = isHn ? "#hn-overview" : "#region";
+    link.append(element("strong", "", number(summary.usable_by_region[key])), label + " · " + source);
+    if (!isHn) link.addEventListener("click", () => {
+      regionFilter.value = key;
+      page = 0;
+      render();
+      regionFilter.focus({ preventScroll: true });
+    });
+    item.append(link);
+    counts.append(item);
+  }
+
+  function render() {
+    const key = regionFilter.value;
+    const filtered = key ? regional.filter((row) => row.region === key) : regional;
+    const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    const salary = summary.salary_groups.filter((group) => group.region !== "HN" && (!key || group.region === key));
+    const payNote = salary.map((group) => `${group.currency} ${number(group.median)} / 年 · n=${group.rows}`);
+    const note = payNote.length ? "年薪中位数 " + payNote.join("；") : "暂无通过核验的年薪";
+    $("region-summary").textContent = `${number(filtered.length)} 条 · ${note}`;
+    $("region-page").textContent = `${page + 1} / ${pages}`;
+    $("region-prev").disabled = page === 0;
+    $("region-next").disabled = page + 1 >= pages;
+    const entries = filtered.slice(page * pageSize, (page + 1) * pageSize).map((row) => {
+      const item = element("li");
+      const main = element("div");
+      const link = element("a", "job-title", row.title + " ↗");
+      link.href = row.job_url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      const detail = [regionLabels[row.region], row.publisher, row.employer, row.location_evidence].filter(Boolean);
+      main.append(link, element("span", "job-detail", [...new Set(detail)].join(" · ")));
+      item.append(main);
+      if (row.currency) {
+        const low = number(row.annual_low);
+        const high = number(row.annual_high);
+        item.append(element("span", "job-pay", `${row.currency} ${low === high ? low : low + "–" + high} / 年`));
+      }
+      return item;
+    });
+    $("regional-jobs").replaceChildren(...entries);
+  }
+
+  regionFilter.addEventListener("change", () => { page = 0; render(); });
+  $("region-prev").addEventListener("click", () => { page--; render(); });
+  $("region-next").addEventListener("click", () => { page++; render(); });
+  render();
+}
+
 function setupDashboard(payload) {
   const { rows, months, categories, modes, palette, options } = payload;
-  const monthLabel = (index) => Number(months[index].slice(5)) + "月";
+  const monthLabel = (index) => months[index];
+  const threadUrls = payload.thread_urls || Object.fromEntries(
+    Object.entries(threadIds).map(([month, id]) => [month, "https://news.ycombinator.com/item?id=" + id]));
   const filters = [$("month"), $("category"), $("mode")];
   const states = ["trend", "mode", "heat", "skills", "salary", "histogram", "scatter", "timeline"];
   const charts = Object.fromEntries(states.map((name) =>
@@ -115,14 +199,23 @@ function setupDashboard(payload) {
   appendOptions(filters[1], categories);
   appendOptions(filters[2], modes);
   months.forEach((month) => {
-    if (!threadIds[month]) return;
+    if (!threadUrls[month]) return;
     const link = document.createElement("a");
-    link.href = "https://news.ycombinator.com/item?id=" + threadIds[month];
+    link.href = threadUrls[month];
     link.target = "_blank";
     link.rel = "noopener";
     link.textContent = month + " ↗";
     $("sources").append(link);
   });
+
+  const regionalSources = new Map((payload.regional_rows || []).map((row) => [row.region, row]));
+  for (const { region, publisher, source_url } of regionalSources.values()) {
+    const link = element("a", "", publisher + " " + regionLabels[region] + " ↗");
+    link.href = source_url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    $("sources").append(link);
+  }
 
   const modeButtons = modes.map((mode, index) => {
     const button = document.createElement("button");
@@ -224,6 +317,7 @@ function setupDashboard(payload) {
     const heat = option("heat", { bottom: 48 });
     heat.xAxis[0].data = months.map((_, index) => monthLabel(index));
     heat.yAxis[0].data = compact;
+    heat.series[0].label.show = months.length <= 12;
     heat.series[0].data = matrix.flatMap((values, y) => values.map((count, x) => [x, y, count]));
     heat.series[0].itemStyle = { borderColor: "#ffffff", borderWidth: 2, borderRadius: 5 };
     heat.visualMap.max = Math.max(1, ...matrix.flat());
@@ -300,6 +394,8 @@ function setupDashboard(payload) {
     const timeline = structuredClone(options.timeline);
     const monthIndices = selections[0] === "" ? months.map((_, index) => index) : [Number(selections[0])];
     timeline.baseOption.timeline.data = monthIndices.map(monthLabel);
+    timeline.baseOption.timeline.label = { color: "#526179", fontSize: 10,
+      interval: (index) => index % 4 === 0 || index === monthIndices.length - 1 };
     timeline.baseOption.timeline.bottom = 10;
     timeline.baseOption.timeline.left = 33;
     timeline.baseOption.timeline.right = 27;
@@ -329,6 +425,7 @@ function setupDashboard(payload) {
 paintHero();
 new ResizeObserver(paintHero).observe($("orbital").parentElement);
 if (window.HIRING_DATA && window.echarts) {
+  setupCoverage(window.HIRING_DATA);
   setupDashboard(window.HIRING_DATA);
 } else {
   $("dashboard-message").hidden = false;

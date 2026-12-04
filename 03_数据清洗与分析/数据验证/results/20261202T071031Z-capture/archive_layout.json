@@ -1,0 +1,23 @@
+{
+  "primary_test_timestamp": "20261202T071458Z",
+  "previous_primary_result_directory": "tests/20261202T071458Z",
+  "current_primary_result_directory": ".",
+  "moved_at_utc": "2026-12-02T07:36:47+00:00",
+  "moved_files_and_directories": [
+    "clean_checks.csv",
+    "clean_data.csv",
+    "cleaning_audit.json",
+    "cleaning_rule_tests.json",
+    "combined_checks.csv",
+    "independent_eda.json",
+    "ocr_checks.csv",
+    "ocr_regions.json",
+    "pipeline_eda.json",
+    "regex_checks.csv",
+    "salary_risk_flags.csv",
+    "screenshots",
+    "source_context_checks.csv",
+    "test_process.log",
+    "test_summary.json"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "posts": 4947,
+  "ai": 940,
+  "salary_n": 564,
+  "salary_median": 185250.0,
+  "salary_p25": 160000.0,
+  "salary_p75": 202500.0,
+  "mode_counts": {
+    "混合": 922,
+    "远程": 2223,
+    "现场": 1216,
+    "未明确": 389,
+    "多种方式": 197
+  },
+  "monthly": [
+    {
+      "month": "2025-06",
+      "posts": 322,
+      "ai": 59,
+      "salary_n": 39
+    },
+    {
+      "month": "2025-07",
+      "posts": 297,
+      "ai": 61,
+      "salary_n": 30
+    },
+    {
+      "month": "2025-08",
+      "posts": 275,
+      "ai": 50,
+      "salary_n": 20
+    },
+    {
+      "month": "2025-09",
+      "posts": 277,
+      "ai": 51,
+      "salary_n": 23
+    },
+    {
+      "month": "2025-10",
+      "posts": 307,
+      "ai": 64,
+      "salary_n": 32
+    },
+    {
+      "month": "2025-11",
+      "posts": 345,
+      "ai": 76,
+      "salary_n": 23
+    },
+    {
+      "month": "2025-12",
+      "posts": 336,
+      "ai": 61,
+      "salary_n": 37
+    },
+    {
+      "month": "2026-01",
+      "posts": 230,
+      "ai": 46,
+      "salary_n": 27
+    },
+    {
+      "month": "2026-02",
+      "posts": 356,
+      "ai": 51,
+      "salary_n": 38
+    },
+    {
+      "month": "2026-03",
+      "posts": 295,
+      "ai": 47,
+      "salary_n": 30
+    },
+    {
+      "month": "2026-04",
+      "posts": 300,
+      "ai": 61,
+      "salary_n": 28
+    },
+    {
+      "month": "2026-05",
+      "posts": 281,
+      "ai": 57,
+      "salary_n": 30
+    },
+    {
+      "month": "2026-06",
+      "posts": 274,
+      "ai": 55,
+      "salary_n": 38
+    },
+    {
+      "month": "2026-07",
+      "posts": 229,
+      "ai": 41,
+      "salary_n": 27
+    },
+    {
+      "month": "2026-08",
+      "posts": 189,
+      "ai": 40,
+      "salary_n": 32
+    },
+    {
+      "month": "2026-09",
+      "posts": 223,
+      "ai": 35,
+      "salary_n": 38
+    },
+    {
+      "month": "2026-10",
+      "posts": 218,
+      "ai": 45,
+      "salary_n": 36
+    },
+    {
+      "month": "2026-11",
+      "posts": 193,
+      "ai": 40,
+      "salary_n": 36
+    }
+  ],
+  "salary_by_category": [
+    {
+      "category": "AI / ML",
+      "posts": 940,
+      "salary_n": 92,
+      "median": 187500.0
+    },
+    {
+      "category": "其他技术岗位",
+      "posts": 770,
+      "salary_n": 75,
+      "median": 178500.0
+    },
+    {
+      "category": "前端与全栈",
+      "posts": 1091,
+      "salary_n": 147,
+      "median": 175000.0
+    },
+    {
+      "category": "后端与通用软件",
+      "posts": 1262,
+      "salary_n": 156,
+      "median": 192250.0
+    },
+    {
+      "category": "平台与安全",
+      "posts": 615,
+      "salary_n": 66,
+      "median": 188750.0
+    },
+    {
+      "category": "数据工程",
+      "posts": 269,
+      "salary_n": 28,
+      "median": 176250.0
+    }
+  ],
+  "skills": [
+    [
+      "Python",
+      1317
+    ],
+    [
+      "React",
+      1266
+    ],
+    [
+      "TypeScript",
+      1249
+    ],
+    [
+      "PostgreSQL",
+      930
+    ],
+    [
+      "AWS",
+      822
+    ],
+    [
+      "LLM",
+      670
+    ],
+    [
+      "Kubernetes",
+      505
+    ],
+    [
+      "Rust",
+      440
+    ],
+    [
+      "Node.js",
+      365
+    ],
+    [
+      "Next.js",
+      325
+    ],
+    [
+      "GCP",
+      308
+    ],
+    [
+      "Docker",
+      305
+    ],
+    [
+      "Go",
+      303
+    ],
+    [
+      "Terraform",
+      298
+    ],
+    [
+      "Distributed Systems",
+      270
+    ]
+  ],
+  "experience_n": 336,
+  "paired_n": 65,
+  "experience_salary_pearson": 0.22936499404756544
+}

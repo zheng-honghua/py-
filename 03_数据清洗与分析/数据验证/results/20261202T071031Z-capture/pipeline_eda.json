@@ -1,0 +1,156 @@
+{
+  "posts": 1414,
+  "ai": 273,
+  "salary_n": 201,
+  "salary_median": 190000.0,
+  "salary_p25": 170000.0,
+  "salary_p75": 212500.0,
+  "mode_counts": {
+    "远程": 628,
+    "现场": 335,
+    "混合": 274,
+    "未明确": 111,
+    "多种方式": 66
+  },
+  "monthly": [
+    {
+      "month": "2026-05",
+      "posts": 281,
+      "ai": 57,
+      "salary_n": 30
+    },
+    {
+      "month": "2026-06",
+      "posts": 274,
+      "ai": 55,
+      "salary_n": 38
+    },
+    {
+      "month": "2026-07",
+      "posts": 229,
+      "ai": 41,
+      "salary_n": 27
+    },
+    {
+      "month": "2026-08",
+      "posts": 189,
+      "ai": 40,
+      "salary_n": 32
+    },
+    {
+      "month": "2026-09",
+      "posts": 223,
+      "ai": 35,
+      "salary_n": 38
+    },
+    {
+      "month": "2026-10",
+      "posts": 218,
+      "ai": 45,
+      "salary_n": 36
+    }
+  ],
+  "salary_by_category": [
+    {
+      "category": "AI / ML",
+      "posts": 273,
+      "salary_n": 38,
+      "median": 190000.0
+    },
+    {
+      "category": "其他技术岗位",
+      "posts": 252,
+      "salary_n": 34,
+      "median": 190000.0
+    },
+    {
+      "category": "前端与全栈",
+      "posts": 261,
+      "salary_n": 47,
+      "median": 185000.0
+    },
+    {
+      "category": "后端与通用软件",
+      "posts": 378,
+      "salary_n": 52,
+      "median": 188750.0
+    },
+    {
+      "category": "平台与安全",
+      "posts": 173,
+      "salary_n": 18,
+      "median": 195000.0
+    },
+    {
+      "category": "数据工程",
+      "posts": 77,
+      "salary_n": 12,
+      "median": 187500.0
+    }
+  ],
+  "skills": [
+    [
+      "Python",
+      384
+    ],
+    [
+      "React",
+      343
+    ],
+    [
+      "TypeScript",
+      337
+    ],
+    [
+      "PostgreSQL",
+      283
+    ],
+    [
+      "AWS",
+      225
+    ],
+    [
+      "LLM",
+      202
+    ],
+    [
+      "Kubernetes",
+      141
+    ],
+    [
+      "Rust",
+      137
+    ],
+    [
+      "Node.js",
+      98
+    ],
+    [
+      "Next.js",
+      93
+    ],
+    [
+      "Terraform",
+      92
+    ],
+    [
+      "Distributed Systems",
+      88
+    ],
+    [
+      "Docker",
+      86
+    ],
+    [
+      "Go",
+      76
+    ],
+    [
+      "GCP",
+      75
+    ]
+  ],
+  "experience_n": 115,
+  "paired_n": 34,
+  "experience_salary_pearson": 0.13931177240032527
+}

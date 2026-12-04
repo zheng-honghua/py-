@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c17">
+  <meta name="description" content="基于六个公开来源的 AI 与技术岗位招聘样本，涵盖就业、薪资和技能。">
+  <title>技术招聘观察 · AI 招聘市场洞察</title>
+  <link rel="stylesheet" href="05_HTML前端与联调/style.css">
+  <script defer src="05_HTML前端与联调/vendor/echarts.min.js"></script>
+  <script defer src="05_HTML前端与联调/data.js"></script>
+  <script defer src="05_HTML前端与联调/app.js"></script>
+</head>
+<body data-project-root="./">
+  <a class="skip-link" href="#overview">跳到看板</a>
+  <header class="navigation">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>技术招聘观察</a>
+      <nav aria-label="页面导航"><a href="#overview">市场概览</a><a href="#pay">薪资分析</a><a href="#method">数据说明</a></nav>
+      <a class="nav-source" href="#coverage">样本来源 <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="edition"><span></span><span id="edition-period">公开招聘样本</span></div>
+          <h1 id="headline">AI 与技术岗位<br><strong>招聘市场洞察</strong></h1>
+          <p>查看经核验的公开招聘记录。按来源浏览岗位，对照历史趋势、技能需求和已披露的薪资。</p>
+          <a class="primary" href="#overview">查看交互看板 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <canvas id="orbital"></canvas>
+        </div>
+        <div class="hero-caption"><span>AI &amp; TECH</span><span>HIRING DATA</span></div>
+      </div>
+    </section>
+    <div class="wrap workspace" id="overview">
+      <section id="coverage" aria-labelledby="coverage-title" hidden>
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>数据覆盖</p><h2 id="coverage-title">已核验的招聘记录</h2></div>
+          <a class="audit-link" id="records-download" download>下载可用记录 CSV ↓</a>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-total"><strong id="coverage-total">—</strong><p id="coverage-note"></p></div>
+          <ul id="source-counts" class="source-counts" aria-label="各来源记录数"></ul>
+        </div>
+        <div class="region-browser">
+          <div class="chart-head"><h3>五地区招聘样本</h3><p id="regional-period"></p></div>
+          <div class="region-toolbar">
+            <label for="region">地区</label>
+            <select id="region"></select>
+            <p id="region-summary" aria-live="polite"></p>
+          </div>
+          <ul class="regional-jobs" id="regional-jobs"></ul>
+          <div class="region-pages">
+            <button id="region-prev" type="button">上一页</button><span id="region-page" aria-live="polite"></span><button id="region-next" type="button">下一页</button>
+          </div>
+        </div>
+      </section>
+      <section id="hn-overview" class="second" aria-labelledby="overview-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>历史招聘趋势</p><h2 id="overview-title">Hacker News 招聘帖</h2></div>
+          <p id="scope" class="scope" aria-live="polite">正在加载招聘样本</p>
+        </div>
+        <form class="filters" aria-label="筛选招聘样本" id="filters">
+          <label>主题月份<select id="month"><option value="">全部月份</option></select></label>
+          <label>岗位类别<select id="category"><option value="">全部类别</option></select></label>
+          <label>办公方式<select id="mode"><option value="">全部方式</option></select></label>
+          <button type="reset" id="reset">重置筛选</button>
+        </form>
+        <noscript><p class="message">交互看板需要启用 JavaScript。</p></noscript>
+        <p class="message" id="dashboard-message" hidden></p>
+        <div class="metrics">
+          <article><span class="metric-icon blue" aria-hidden="true">▤</span><p>技术招聘帖</p><strong id="kpi-posts">—</strong><small id="kpi-posts-detail">按一级帖子统计</small></article>
+          <article><span class="metric-icon purple" aria-hidden="true">✦</span><p>AI / ML 招聘占比</p><strong id="kpi-ai">—</strong><small id="kpi-ai-detail">已归类的 AI / ML 帖</small></article>
+          <article><span class="metric-icon teal" aria-hidden="true">$</span><p>美元年薪中位数</p><strong id="kpi-salary">—</strong><small id="kpi-salary-detail">按帖内薪资区间中点</small></article>
+          <article><span class="metric-icon sky" aria-hidden="true">⌁</span><p>明确远程的比例</p><strong id="kpi-remote">—</strong><small id="kpi-remote-detail">分母为方式明确的帖子</small></article>
+        </div>
+        <div class="chart-grid">
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>招聘帖月度走势</h3><p>主题月份 · 技术招聘帖与 AI / ML 子集</p></div>
+            <div class="trend-legend" aria-hidden="true"><span>技术招聘帖</span><span>AI / ML</span></div>
+            <div id="trend-chart" class="chart" role="img" aria-label="招聘帖月度趋势折线图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>办公方式分布</h3><p>点击图例筛选办公方式</p></div>
+            <div class="donut"><div id="mode-chart" class="chart" role="img" aria-label="办公方式环形图"></div><div class="donut-center" aria-hidden="true"><strong id="mode-total">—</strong><small>技术招聘帖</small></div></div>
+            <div class="mode-legend" id="mode-legend" aria-label="办公方式筛选"></div>
+          </article>
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>类别与月份热力图</h3><p>颜色越深，招聘帖越多 · 点击格子筛选</p></div>
+            <div id="heat-chart" class="chart tall" role="img" aria-label="岗位类别与月份发布量热力图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>常见技术与工具</h3><p>同一技能在一帖内计一次 · Top 10</p></div>
+            <div id="skills-chart" class="chart tall" role="img" aria-label="技术关键词提及量排名柱状图"></div>
+          </article>
+        </div>
+      </section>
+      <section class="second" id="pay" aria-labelledby="pay-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span></span>薪资分析</p><h2 id="pay-title">公开薪资与经验要求</h2></div>
+          <p class="scope">Hacker News · 美元 / 年 · 使用每帖区间中点</p>
+        </div>
+        <div class="chart-grid">
+          <article class="chart-card wide">
+            <div class="chart-head"><h3>各类别薪资区间</h3><p>箱体表示 P25–P75 · 每类至少 5 个样本才展示</p></div>
+            <div id="salary-chart" class="chart tall" role="img" aria-label="各岗位类别薪资箱线图"></div>
+          </article>
+          <article class="chart-card narrow">
+            <div class="chart-head"><h3>年薪分布</h3><p>按 5 万美元分箱 · 与上方筛选联动</p></div>
+            <div id="histogram-chart" class="chart tall" role="img" aria-label="美元年薪分布直方图"></div>
+          </article>
+          <article class="chart-card half">
+            <div class="chart-head"><h3>经验与年薪</h3><p id="scatter-note">仅包括同时披露经验和薪资的帖子</p></div>
+            <div id="scatter-chart" class="chart tall" role="img" aria-label="经验年数与年薪散点图"></div>
+          </article>
+          <article class="chart-card half">
+            <div class="chart-head"><h3>招聘类别月度回放</h3><p>点击播放或切换月份，查看类别构成</p></div>
+            <div id="timeline-chart" class="chart tall" role="img" aria-label="招聘类别月度时间轴轮播图"></div>
+          </article>
+        </div>
+      </section>
+      <section class="method second" id="method" aria-labelledby="method-title">
+        <div class="section-head"><div><p class="eyebrow"><span></span>数据说明</p><h2 id="method-title">样本从哪里来</h2></div></div>
+        <div class="method-grid">
+          <article><h3>数据来源</h3><p>Hacker News「Ask HN: Who is hiring?」月度招聘主题的可见一级帖。一帖可包含多个职位，统计单位为帖。同一企业可以跨月重复发布。</p><div class="source-links" id="sources"></div></article>
+          <article><h3>筛选与归类</h3><p>使用岗位标题与招募语句识别技术类别，优先归类到 AI / ML。办公方式依据文本明示内容。热力图和月度趋势保留空月份位置，便于对照。</p></article>
+          <article><h3>薪资与代表性</h3><p>Hacker News 薪资图使用披露的美元年薪。五地区面板按来源和原币种展示年薪。按招聘帖或来源岗位分别计数，企业或职位可跨月、跨站重复出现。历史帖子可能已停止招聘。</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>技术招聘观察</span><span>公开招聘样本 · Python 数据分析与可视化</span><a href="#top">回到顶部 ↑</a></div></footer>
+</body>
+</html>

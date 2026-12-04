@@ -1,0 +1,148 @@
+[
+  {
+    "case": "salary_compact",
+    "status": "PASS",
+    "input": "NYC | Salary $150–200k",
+    "expected": [
+      150000,
+      200000
+    ],
+    "actual": [
+      150000,
+      200000
+    ]
+  },
+  {
+    "case": "salary_double_hyphen",
+    "status": "PASS",
+    "input": "Seattle | Base $180,000--$250,000",
+    "expected": [
+      180000,
+      250000
+    ],
+    "actual": [
+      180000,
+      250000
+    ]
+  },
+  {
+    "case": "salary_usd_explicit",
+    "status": "PASS",
+    "input": "Base salary USD 100k to 140k",
+    "expected": [
+      100000,
+      140000
+    ],
+    "actual": [
+      100000,
+      140000
+    ]
+  },
+  {
+    "case": "salary_monthly_rejected",
+    "status": "PASS",
+    "input": "NYC | Salary $80k–$90k per month",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "salary_foreign_currency_rejected",
+    "status": "PASS",
+    "input": "Sydney | Salary AUD $110k–$160k",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "salary_two_ranges_rejected",
+    "status": "PASS",
+    "input": "NYC | Salary $80–120k or $160–200k",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "salary_open_ended_rejected",
+    "status": "FAIL",
+    "input": "NYC | Base $200k–$350k+ depending on level",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      200000,
+      350000
+    ]
+  },
+  {
+    "case": "salary_funding_rejected",
+    "status": "PASS",
+    "input": "NYC | Funding $80k–$120k",
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ]
+  },
+  {
+    "case": "experience_minimum",
+    "status": "PASS",
+    "input": "At least 3–5 years of relevant experience.",
+    "expected": 3,
+    "actual": 3
+  },
+  {
+    "case": "experience_multiple_thresholds",
+    "status": "PASS",
+    "input": "Presales needs 3 years of experience. Engineering needs 5 years of experience.",
+    "expected": null,
+    "actual": null
+  },
+  {
+    "case": "mode_negative_remote",
+    "status": "PASS",
+    "input": "Seattle | no remote",
+    "expected": "现场",
+    "actual": "现场"
+  },
+  {
+    "case": "mode_mixed",
+    "status": "PASS",
+    "input": "Remote US or onsite in NY",
+    "expected": "多种方式",
+    "actual": "多种方式"
+  },
+  {
+    "case": "skills_alias_dedup",
+    "status": "PASS",
+    "input": "React, React.js, postgres, PostgreSQL",
+    "expected": "React;PostgreSQL",
+    "actual": "React;PostgreSQL"
+  },
+  {
+    "case": "ai_role_priority",
+    "status": "PASS",
+    "input": "Hiring an AI / ML Engineer and a Backend Engineer to build our product.",
+    "expected": "AI / ML",
+    "actual": "AI / ML"
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "posts": 189,
+  "ai": 40,
+  "salary_n": 32,
+  "salary_median": 184000.0,
+  "salary_p25": 162500.0,
+  "salary_p75": 206537.5,
+  "mode_counts": {
+    "远程": 72,
+    "混合": 43,
+    "现场": 46,
+    "未明确": 17,
+    "多种方式": 11
+  },
+  "monthly": [
+    {
+      "month": "2026-08",
+      "posts": 189,
+      "ai": 40,
+      "salary_n": 32
+    }
+  ],
+  "salary_by_category": [
+    {
+      "category": "AI / ML",
+      "posts": 40,
+      "salary_n": 4,
+      "median": 208750.0
+    },
+    {
+      "category": "其他技术岗位",
+      "posts": 34,
+      "salary_n": 6,
+      "median": 172500.0
+    },
+    {
+      "category": "前端与全栈",
+      "posts": 34,
+      "salary_n": 9,
+      "median": 170000.0
+    },
+    {
+      "category": "后端与通用软件",
+      "posts": 46,
+      "salary_n": 5,
+      "median": 195000.0
+    },
+    {
+      "category": "平台与安全",
+      "posts": 24,
+      "salary_n": 3,
+      "median": 195000.0
+    },
+    {
+      "category": "数据工程",
+      "posts": 11,
+      "salary_n": 5,
+      "median": 167500.0
+    }
+  ],
+  "skills": [
+    [
+      "Python",
+      57
+    ],
+    [
+      "TypeScript",
+      48
+    ],
+    [
+      "PostgreSQL",
+      47
+    ],
+    [
+      "React",
+      44
+    ],
+    [
+      "AWS",
+      35
+    ],
+    [
+      "LLM",
+      29
+    ],
+    [
+      "Kubernetes",
+      25
+    ],
+    [
+      "Node.js",
+      18
+    ],
+    [
+      "Docker",
+      18
+    ],
+    [
+      "Terraform",
+      15
+    ],
+    [
+      "Rust",
+      15
+    ],
+    [
+      "Next.js",
+      13
+    ],
+    [
+      "Redis",
+      12
+    ],
+    [
+      "SQL",
+      11
+    ],
+    [
+      "GCP",
+      11
+    ]
+  ],
+  "experience_n": 18,
+  "paired_n": 5,
+  "experience_salary_pearson": 0.6562201123974625
+}

@@ -124,3 +124,38 @@ footer { border-top: 1px solid #e3e8ef; color: #5d687b; font-size: 12px; }
   .footer-inner span:nth-child(2) { order: 1; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.coverage-card, .region-browser {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 21px;
+  box-shadow: 0 5px 18px #1e375308;
+}
+.coverage-card { display: grid; grid-template-columns: minmax(165px, 1fr) 3fr; gap: 22px; padding: 21px; }
+.coverage-total { align-self: center; }
+.coverage-total strong { font-size: clamp(36px, 6vw, 64px); letter-spacing: -.065em; line-height: 1; }
+.coverage-total p, .region-toolbar p { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 8px 0 0; }
+.audit-link { color: #2456bf; font-size: 13px; }
+.audit-link:hover, .job-title:hover { text-decoration: underline; }
+.source-counts, .regional-jobs { list-style: none; padding: 0; margin: 0; }
+.source-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.source-counts a { display: block; min-height: 100%; padding: 10px; background: #f4f7ff; border-radius: 11px; font-size: 12px; color: #34517d; }
+.source-counts a:hover { background: #e9efff; }
+.source-counts strong { display: block; color: var(--ink); font-size: 18px; margin-bottom: 3px; font-variant-numeric: tabular-nums; }
+.region-browser { margin-top: 15px; }
+.region-toolbar { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin: 13px 20px 9px; font-size: 13px; color: var(--muted); }
+.region-toolbar select, .region-pages button { font: inherit; padding: 6px 10px; background: #fff; border: 1px solid #dce3ec; border-radius: 8px; color: var(--ink); }
+.region-toolbar p { margin: 0; }
+.regional-jobs { margin: 0 20px; }
+.regional-jobs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 14px; padding: 10px 0; border-top: 1px solid var(--border); }
+.job-title { color: #2456bf; font-size: 14px; font-weight: 630; overflow-wrap: anywhere; }
+.job-detail { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; overflow-wrap: anywhere; }
+.job-pay { font-size: 12px; color: var(--muted); }
+.region-pages { display: flex; align-items: center; gap: 12px; justify-content: center; margin: 12px 20px 17px; font-size: 12px; color: var(--muted); }
+.region-pages button { cursor: pointer; }
+.region-pages button:disabled { opacity: .45; cursor: default; }
+@media (max-width: 620px) {
+  .coverage-card { grid-template-columns: 1fr; gap: 14px; padding: 15px; }
+  .source-counts a { padding: 7px; }
+  .regional-jobs li { grid-template-columns: 1fr; }
+}

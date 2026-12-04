@@ -1,0 +1,12 @@
+[
+  {
+    "input": "results/20261202T071031Z-capture/ocr_checks.csv",
+    "count": 201,
+    "failed_post_ids": []
+  },
+  {
+    "input": "results/20261202T071617Z-capture-smoke/tests/20261202T071620449305Z/ocr_checks.csv",
+    "count": 32,
+    "failed_post_ids": []
+  }
+]

@@ -1,0 +1,9 @@
+beautifulsoup4==4.14.3
+jieba==0.42.1
+pandas==2.3.3
+pyecharts==2.0.9
+requests==2.32.5
+pypdf>=5,<7
+Pillow==12.3.0
+playwright==1.65.3
+tesserocr==2.13.0

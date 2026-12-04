@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-12-02T07:23:03+00:00",
+  "capture_manifest_sha256": "2830aee64a31cf578292f7c1ea96e037d3b135d4a4f6199cbd6e5b05a27c40de",
+  "raw_sha256": "3cc43610af02a715c6d90d85d737b8a7bd32654a1c34a46dcadf21b92f3ec322",
+  "raw_records": 220,
+  "raw_integrity_passed": true,
+  "collection_status": "PASS",
+  "sources": [
+    {
+      "month": "2026-08",
+      "thread_url": "https://news.ycombinator.com/item?id=49156683",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 220,
+      "candidate_rows": 220,
+      "source_html_sha256": "2889422464894f83d82e32a9ae5e75f530b5fe6852321f246ebc1289c5e7265b"
+    }
+  ],
+  "regex": {
+    "PASS": 220
+  },
+  "ocr": {
+    "PASS": 220
+  },
+  "combined": {
+    "PASS": 220
+  },
+  "ocr_salary_regions_expected": 32,
+  "ocr_salary_regions_matched": 32,
+  "cleaned": {
+    "status": "PASS",
+    "rows": 189,
+    "row_outcomes": {
+      "PASS": 189
+    },
+    "clean_data_sha256": "cf82d8126c63e45363b8f7f8c074db770988b3e1f6c82c61914de37beec5c974",
+    "separate_context_status": "REVIEW",
+    "boundary_test_failures": [
+      "salary_open_ended_rejected"
+    ],
+    "salary_context_flags": 5,
+    "reviewed_post_context_differences": 3,
+    "statistics_error": null
+  },
+  "ocr_engine": {
+    "model_source": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+    "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "tesseract": "tesseract 5.5.4\n leptonica-1.87.0\n  libjpeg 8d (libjpeg-turbo 3.2.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.2.12 : libwebp 1.6.0",
+    "header_min_score": 0.88,
+    "header_source_character_limit": 175,
+    "screenshot_format": "jpeg",
+    "screenshot_quality": 78,
+    "browser_channel": "msedge",
+    "browser_version": "158.0.4370.45"
+  },
+  "errors": {}
+}

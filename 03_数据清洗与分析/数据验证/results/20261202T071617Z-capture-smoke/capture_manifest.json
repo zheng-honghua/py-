@@ -1,0 +1,29 @@
+{
+  "started_at_utc": "2026-12-02T07:16:17+00:00",
+  "interval_seconds": 30,
+  "months_requested": [
+    "2026-08"
+  ],
+  "minimum_records": 20,
+  "collection_status": "PASS",
+  "requests": [
+    {
+      "month": "2026-08",
+      "thread_id": "49156683",
+      "url": "https://news.ycombinator.com/item?id=49156683",
+      "attempt": 1,
+      "requested_at_utc": "2026-12-02T07:16:17+00:00",
+      "status": "OK",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-02T07:16:19+00:00",
+      "html_file": "sources/2026-08-attempt-1.html",
+      "html_sha256": "2889422464894f83d82e32a9ae5e75f530b5fe6852321f246ebc1289c5e7265b",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": "utf-8",
+      "rows": 220
+    }
+  ],
+  "collection_error": null,
+  "raw_rows": 220,
+  "raw_sha256": "3cc43610af02a715c6d90d85d737b8a7bd32654a1c34a46dcadf21b92f3ec322"
+}

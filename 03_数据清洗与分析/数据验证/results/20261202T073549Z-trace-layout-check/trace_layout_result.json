@@ -1,0 +1,23 @@
+[
+  {
+    "batch": "20261202T071031Z-capture",
+    "ledger_rows": 1596,
+    "clean_traces": 1414,
+    "salary_images": 201,
+    "status": "PASS"
+  },
+  {
+    "batch": "20261202T071617Z-capture-smoke",
+    "ledger_rows": 220,
+    "clean_traces": 189,
+    "salary_images": 32,
+    "status": "PASS"
+  },
+  {
+    "batch": "separate-primary-layout-check",
+    "ledger_rows": 220,
+    "clean_traces": 189,
+    "salary_images": 32,
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "regions": {
+    "JP": {
+      "rows": 26,
+      "annual_salary_rows": 13,
+      "regex_status": {
+        "PASS": 26
+      },
+      "ocr_status": {
+        "PASS": 26
+      },
+      "joint_status": {
+        "PASS": 26
+      },
+      "clean_status": {
+        "PASS": 26
+      }
+    },
+    "EU": {
+      "rows": 21,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 21
+      },
+      "ocr_status": {
+        "PASS": 21
+      },
+      "joint_status": {
+        "PASS": 21
+      },
+      "clean_status": {
+        "PASS": 21
+      }
+    },
+    "KR": {
+      "rows": 41,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 41
+      },
+      "ocr_status": {
+        "PASS": 41
+      },
+      "joint_status": {
+        "PASS": 41
+      },
+      "clean_status": {
+        "PASS": 41
+      }
+    },
+    "CN": {
+      "rows": 27,
+      "annual_salary_rows": 1,
+      "regex_status": {
+        "PASS": 27
+      },
+      "ocr_status": {
+        "PASS": 27
+      },
+      "joint_status": {
+        "PASS": 27
+      },
+      "clean_status": {
+        "PASS": 27
+      }
+    },
+    "CA": {
+      "rows": 25,
+      "annual_salary_rows": 6,
+      "regex_status": {
+        "PASS": 25
+      },
+      "ocr_status": {
+        "PASS": 25
+      },
+      "joint_status": {
+        "PASS": 25
+      },
+      "clean_status": {
+        "PASS": 25
+      }
+    }
+  },
+  "excluded_records_by_region": {
+    "JP": 34,
+    "EU": 279,
+    "KR": 622,
+    "CN": 53
+  },
+  "ocr_error": null,
+  "verified_at_utc": "2026-12-02T07:49:55+00:00",
+  "ocr_model_hashes": {
+    "deu": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d",
+    "kor": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "chi_sim": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+  },
+  "raw_csv_sha256": "fb590682d495d5521edc74abaa52db344a2cb42240f8d6bab19be5c051105343",
+  "clean_csv_sha256": "0f992adf85f08c085de5e72820e9593a2ba202411173b8c44a624c9d76d8a31a"
+}

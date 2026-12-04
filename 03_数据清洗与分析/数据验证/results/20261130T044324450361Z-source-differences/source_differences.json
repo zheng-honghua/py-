@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2026-11-30T04:43:24+00:00",
+  "raw_file_sha256": "7389c71341547613ea6681f34a1c28e92007996dbad5a01d6051a28bea03f399",
+  "upstream_source_rows_sha256": "c60d558aa222107c83ff82f8d6d1abcf7108d3c6b6aca51595b0df553b6a65bf",
+  "outcomes": {
+    "SOURCE_VERIFIED_TEXT_DIFFERS": 1
+  },
+  "records": [
+    {
+      "post_id": "49962002",
+      "post_url": "https://news.ycombinator.com/item?id=49962002",
+      "official_comment_api": "https://hacker-news.firebaseio.com/v0/item/49962002.json",
+      "matches_story_parent_and_type": true,
+      "matches_posted_at_utc": true,
+      "current_text_matches_historical_snapshot": false,
+      "current_visible_text_sha256": "b4870100d3aa92a4b4939d9c01e37c9165d4f6d43c7d8a5b44dab184308c3609",
+      "historical_visible_text_sha256": "96e3903d49b65c999e180331901ae529c846e5a8dcc818d84690acf1c5e57991",
+      "change_word_counts": {
+        "removed_words": 2,
+        "added_words": 6
+      },
+      "status": "SOURCE_VERIFIED_TEXT_DIFFERS"
+    }
+  ]
+}

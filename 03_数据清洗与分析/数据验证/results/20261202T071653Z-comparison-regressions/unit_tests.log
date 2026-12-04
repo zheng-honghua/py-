@@ -1,0 +1,10 @@
+test_joint_comparison_reads_both_sources (__main__.CaptureValidationTests.test_joint_comparison_reads_both_sources) ... ok
+test_ocr_comparison_tolerates_punctuation_but_not_wrong_pay (__main__.CaptureValidationTests.test_ocr_comparison_tolerates_punctuation_but_not_wrong_pay) ... ok
+test_ocr_requires_a_real_result_for_each_required_region (__main__.CaptureValidationTests.test_ocr_requires_a_real_result_for_each_required_region) ... ok
+test_regex_catches_changed_source_text_or_time (__main__.CaptureValidationTests.test_regex_catches_changed_source_text_or_time) ... ok
+test_regex_refuses_wrong_publisher_and_missing_source_row (__main__.CaptureValidationTests.test_regex_refuses_wrong_publisher_and_missing_source_row) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK

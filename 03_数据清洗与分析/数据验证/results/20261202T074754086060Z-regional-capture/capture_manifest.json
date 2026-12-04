@@ -1,0 +1,66 @@
+[
+  {
+    "region": "JP",
+    "url": "https://japan-dev.com/jobs",
+    "http_status": 200,
+    "file": "sources/JP-page-01.html",
+    "sha256": "353f805b9e3e0aea23396b5bdbc0bcbde292c120ef88a3c492b96d225d2e87c3",
+    "captured_at_utc": "2026-12-02T07:47:58+00:00"
+  },
+  {
+    "region": "EU",
+    "url": "https://www.arbeitnow.com/api/job-board-api",
+    "http_status": 200,
+    "file": "sources/EU-page-01.json",
+    "sha256": "31b139b62c96144107a89436613c9b71be09fd8de17144540c29c1effd3f6256",
+    "captured_at_utc": "2026-12-02T07:48:03+00:00"
+  },
+  {
+    "region": "KR",
+    "url": "https://api.greenhouse.io/v1/boards/coupang/jobs",
+    "http_status": 200,
+    "file": "sources/KR-page-01.json",
+    "sha256": "8e8e8ad59a9f5efe87e14635d2f499b6353057908050456568ed3511958be3cb",
+    "captured_at_utc": "2026-12-02T07:48:07+00:00"
+  },
+  {
+    "region": "CN",
+    "url": "https://www.v2ex.com/go/jobs",
+    "http_status": 200,
+    "file": "sources/CN-page-01.html",
+    "sha256": "b569308894110ce72114fc3c4bb2c6b10a1749e7ed60e3b3a341997a129769f8",
+    "captured_at_utc": "2026-12-02T07:48:09+00:00"
+  },
+  {
+    "region": "CN",
+    "url": "https://www.v2ex.com/go/jobs?p=2",
+    "http_status": 200,
+    "file": "sources/CN-page-02.html",
+    "sha256": "c9e243fdbdad95ef7b091c3cb9d45d659a7ee61ca8cbfb9e77ea3b2467655471",
+    "captured_at_utc": "2026-12-02T07:48:14+00:00"
+  },
+  {
+    "region": "CN",
+    "url": "https://www.v2ex.com/go/jobs?p=3",
+    "http_status": 200,
+    "file": "sources/CN-page-03.html",
+    "sha256": "e22f1c4855d7341ed2feeff36a869c261c0f949e114b449ab5f5f7e73e58ea6b",
+    "captured_at_utc": "2026-12-02T07:48:17+00:00"
+  },
+  {
+    "region": "CN",
+    "url": "https://www.v2ex.com/go/jobs?p=4",
+    "http_status": 200,
+    "file": "sources/CN-page-04.html",
+    "sha256": "4b473c675df7b609ed1dd70cec81b1d095520cabd39249a309eecd887d993e19",
+    "captured_at_utc": "2026-12-02T07:48:20+00:00"
+  },
+  {
+    "region": "CA",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=software+developer",
+    "http_status": 200,
+    "file": "sources/CA-page-01.html",
+    "sha256": "8104d49623c992e202cce6645c4f028aacfbde7c06c66ce7d2b4417cb0057f6e",
+    "captured_at_utc": "2026-12-02T07:48:31+00:00"
+  }
+]

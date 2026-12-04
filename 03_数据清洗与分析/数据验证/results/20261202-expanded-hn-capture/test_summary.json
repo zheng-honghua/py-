@@ -1,0 +1,242 @@
+{
+  "status": "REVIEW",
+  "completed_at_utc": "2026-12-02T08:20:33+00:00",
+  "capture_manifest_sha256": "3676d6bdbd4038b6846e25670a8553771edb01617d0d4d99528eb737235830d9",
+  "raw_sha256": "3446a9a50a689b17e6be86b945a4231eedcc5aaa12b986741cdd1efacc6d714a",
+  "raw_records": 5533,
+  "raw_integrity_passed": true,
+  "collection_status": "PASS",
+  "sources": [
+    {
+      "month": "2025-06",
+      "thread_url": "https://news.ycombinator.com/item?id=44159528",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 357,
+      "candidate_rows": 357,
+      "source_html_sha256": "76d6d1f0aa6f91c3bcfca1d480ace92a8a8ce6845279d0eb2c979dcfa971d2ce"
+    },
+    {
+      "month": "2025-07",
+      "thread_url": "https://news.ycombinator.com/item?id=44434576",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 328,
+      "candidate_rows": 328,
+      "source_html_sha256": "c577961a3acd7a4d43a60ce2e338ca31b95efe2b05097caa9ae290068ddb9481"
+    },
+    {
+      "month": "2025-08",
+      "thread_url": "https://news.ycombinator.com/item?id=44757794",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 305,
+      "candidate_rows": 305,
+      "source_html_sha256": "acb140471fb80f33904addd354c66c678e094d5e60057769bd72eee64ee2f4f5"
+    },
+    {
+      "month": "2025-09",
+      "thread_url": "https://news.ycombinator.com/item?id=45093192",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 299,
+      "candidate_rows": 299,
+      "source_html_sha256": "d8272d109252099e7ed89a111fd8006e5c0ee1e4f3ab2d57909a5d19c2a3a279"
+    },
+    {
+      "month": "2025-10",
+      "thread_url": "https://news.ycombinator.com/item?id=45438503",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 340,
+      "candidate_rows": 340,
+      "source_html_sha256": "8bf25b6b5ca559d150ff1e45453197e71d0526520ddc41d46eb7d21131c65eaa"
+    },
+    {
+      "month": "2025-11",
+      "thread_url": "https://news.ycombinator.com/item?id=45800465",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 390,
+      "candidate_rows": 390,
+      "source_html_sha256": "d0456e5e2ddb2627021e1886fea0df26ce5ec69903f0b13bdb99fa3f5d18060b"
+    },
+    {
+      "month": "2025-12",
+      "thread_url": "https://news.ycombinator.com/item?id=46108941",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 378,
+      "candidate_rows": 378,
+      "source_html_sha256": "8e140e8e742ef4735e2b3566e25e0fa330e7c2af2a15b7cd9dad7769f24835e4"
+    },
+    {
+      "month": "2026-01",
+      "thread_url": "https://news.ycombinator.com/item?id=46466074",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 254,
+      "candidate_rows": 254,
+      "source_html_sha256": "f6f3d5118350850b5d7bcfe89c12536590c99f585000205e46432e2358410971"
+    },
+    {
+      "month": "2026-02",
+      "thread_url": "https://news.ycombinator.com/item?id=46857488",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 410,
+      "candidate_rows": 410,
+      "source_html_sha256": "7bddca587dbb209f5635a8da2f23442f5a87f5ec9b813f30359776ae3c7d1cb2"
+    },
+    {
+      "month": "2026-03",
+      "thread_url": "https://news.ycombinator.com/item?id=47219668",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 315,
+      "candidate_rows": 315,
+      "source_html_sha256": "b1207f808e751e61293fb6a691d6cb40445fd24c01584a17c30c823f73566f31"
+    },
+    {
+      "month": "2026-04",
+      "thread_url": "https://news.ycombinator.com/item?id=47601859",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 326,
+      "candidate_rows": 326,
+      "source_html_sha256": "c6f5821dfe8e40268b9e15d3d6f27f38e601e2ff598482bf77324759c8cdef15"
+    },
+    {
+      "month": "2026-05",
+      "thread_url": "https://news.ycombinator.com/item?id=47975571",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 316,
+      "candidate_rows": 316,
+      "source_html_sha256": "6d8a44826f007252cd19503014d832b9a74aefed2774d9635ce637d813684ed0"
+    },
+    {
+      "month": "2026-06",
+      "thread_url": "https://news.ycombinator.com/item?id=48357725",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 311,
+      "candidate_rows": 311,
+      "source_html_sha256": "a415a9ce800c5ea02666264d7ac96f72959ce47b9e0b7d1c294160f537e20e3b"
+    },
+    {
+      "month": "2026-07",
+      "thread_url": "https://news.ycombinator.com/item?id=48747976",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 255,
+      "candidate_rows": 255,
+      "source_html_sha256": "6fe609c40cafac027689c40007ad71f174318e1402a73cca286e744481e6a7ff"
+    },
+    {
+      "month": "2026-08",
+      "thread_url": "https://news.ycombinator.com/item?id=49156683",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 220,
+      "candidate_rows": 220,
+      "source_html_sha256": "2889422464894f83d82e32a9ae5e75f530b5fe6852321f246ebc1289c5e7265b"
+    },
+    {
+      "month": "2026-09",
+      "thread_url": "https://news.ycombinator.com/item?id=49522897",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 245,
+      "candidate_rows": 245,
+      "source_html_sha256": "a506f4d6b53415127a953ddcfdf61e4545176c997b75f95db408a3ce72abcdc7"
+    },
+    {
+      "month": "2026-10",
+      "thread_url": "https://news.ycombinator.com/item?id=49922569",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 249,
+      "candidate_rows": 249,
+      "source_html_sha256": "29d8488ab8614e63591cc46ba37e428324796f4e620f942a66909b2d9e7b0a5f"
+    },
+    {
+      "month": "2026-11",
+      "thread_url": "https://news.ycombinator.com/item?id=50338728",
+      "publisher_match": true,
+      "source_title_match": true,
+      "visible_post_ids_match": true,
+      "source_rows": 235,
+      "candidate_rows": 235,
+      "source_html_sha256": "8a07146ea9ee9b9d32cc5ce041d30f5fbf34238d875b314c0e90345b22c27f11"
+    }
+  ],
+  "regex": {
+    "PASS": 5532,
+    "FAIL": 1
+  },
+  "ocr": {
+    "PASS": 5527,
+    "REVIEW": 6
+  },
+  "combined": {
+    "PASS": 5527,
+    "REVIEW": 5,
+    "FAIL": 1
+  },
+  "ocr_salary_regions_expected": 564,
+  "ocr_salary_regions_matched": 564,
+  "cleaned": {
+    "status": "PASS",
+    "rows": 4947,
+    "row_outcomes": {
+      "PASS": 4947
+    },
+    "clean_data_sha256": "6f78db563f31ae5a98d639e3f9c50d1036af731ac161caa715ea4a6605827639",
+    "separate_context_status": "REVIEW",
+    "boundary_test_failures": [
+      "salary_open_ended_rejected"
+    ],
+    "salary_context_flags": 46,
+    "reviewed_post_context_differences": 10,
+    "statistics_error": null
+  },
+  "ocr_engine": {
+    "model_source": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+    "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "tesseract": "tesseract 5.5.4\n leptonica-1.87.0\n  libjpeg 8d (libjpeg-turbo 3.2.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.2.12 : libwebp 1.6.0",
+    "header_min_score": 0.88,
+    "header_source_character_limit": 175,
+    "screenshot_format": "jpeg",
+    "screenshot_quality": 68,
+    "browser_channel": "msedge",
+    "browser_version": "158.0.4370.45"
+  },
+  "errors": {},
+  "trace": {
+    "file": "逐条核验.csv",
+    "rows": 5533,
+    "outcomes": {
+      "通过": 4913,
+      "原始通过，未纳入清洗": 584,
+      "待复核": 36
+    }
+  }
+}

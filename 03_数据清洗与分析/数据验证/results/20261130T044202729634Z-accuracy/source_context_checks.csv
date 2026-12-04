@@ -1,0 +1,9 @@
+﻿post_id,topic,expected_salary_mid_usd,review_basis,post_url,observed_salary_mid_usd,status
+49524060,同帖多薪资,,同帖列出初级 SWE、SWE 和研究工程师三种报价。按项目口径应保持缺失，以免把研究岗位区间用于代表整帖。,https://news.ycombinator.com/item?id=49524060,350000.0,REVIEW
+49968228,同帖多薪资,,同企业跨月发布的帖子也分别列出了三种报价。保留帖子作为技术招聘样本，整帖薪资应留空。,https://news.ycombinator.com/item?id=49968228,350000.0,REVIEW
+49174463,上限开放,,原帖年薪上限带加号并按职级变化，无法确定封闭区间的上限。,https://news.ycombinator.com/item?id=49174463,275000.0,REVIEW
+48868436,同帖多职级报价,,原帖同时给出通用区间与资深档的另外报价。整帖归入一个薪资中点会遗漏该区分。,https://news.ycombinator.com/item?id=48868436,170000.0,REVIEW
+47987456,美元范围,70000.0,原帖在同一处明示 USD 年薪区间，40000 与 100000 的中点为 70000。,https://news.ycombinator.com/item?id=47987456,70000.0,PASS
+49937360,美元范围,90000.0,原帖薪资区间带年单位，80000 与 100000 的中点为 90000。,https://news.ycombinator.com/item?id=49937360,90000.0,PASS
+48364817,简写区间,350000.0,原帖标题含旧金山和年单位，按千美元解析上下限 300000 与 400000。,https://news.ycombinator.com/item?id=48364817,350000.0,PASS
+48361362,非技术职位排查,100000.0,同帖另有销售岗位。此处采用带美元符号且岗位为 GTM Engineer 的 80000 至 120000 区间。,https://news.ycombinator.com/item?id=48361362,100000.0,PASS

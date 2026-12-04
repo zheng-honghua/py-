@@ -1,0 +1,14 @@
+Test run: /Users/mac/Desktop/python大作业/03_数据清洗与分析/数据验证/results/20261202T071031Z-capture/tests/20261202T071458Z
+REGEX 2026-05: {'PASS': 316}
+REGEX 2026-06: {'PASS': 311}
+REGEX 2026-07: {'PASS': 255}
+REGEX 2026-08: {'PASS': 220}
+REGEX 2026-09: {'PASS': 245}
+REGEX 2026-10: {'PASS': 249}
+OCR 2026-05: 346 source regions
+OCR 2026-06: 349 source regions
+OCR 2026-07: 282 source regions
+OCR 2026-08: 252 source regions
+OCR 2026-09: 283 source regions
+OCR 2026-10: 285 source regions
+Result PASS | regex {'PASS': 1596} | OCR {'PASS': 1596} | combined {'PASS': 1596} | clean PASS
