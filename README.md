@@ -4,6 +4,10 @@ Python 数据分析与可视化课程项目，方向 A「区域就业市场与�
 
 ## 打开看板
 
+Flutter Web 看板通过本地 HTTP 打开。运行 `python run.py --web` 后访问 `http://127.0.0.1:8000/`。源码检出或修改后，已安装 Flutter SDK 时用 `python run.py --web --build-frontend` 编译并启动。
+
+Flutter/Dart 管理筛选、分页、指标计算和图表联动。Flutter Web 的平台视图沿用看板的页面结构和 CSS，图表由 ECharts 绘制。下方说明介绍适合双击打开的静态入口。
+
 解压后双击根目录的 **index.html**。ECharts 和分析数据已随包提供，离线可用。保留五个目录及其相对位置。页面展示可用记录总数与六个来源的样本量，支持五地区岗位筛选、原帖跳转和 CSV 下载，并保留 Hacker News 的 8 张图表与月度回放。
 
 [可用记录 CSV](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录.csv) · [核验批次](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/) · [核验汇总](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录核验汇总.json)

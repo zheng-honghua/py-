@@ -1,0 +1,9 @@
+name: hiring_dashboard
+publish_to: none
+environment:
+  sdk: ^3.8.0
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+  web: ^1.1.1

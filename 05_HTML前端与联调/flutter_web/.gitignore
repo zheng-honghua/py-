@@ -1,0 +1,8 @@
+.dart_tool/
+build/
+.flutter-plugins*
+web/dashboard.html
+web/style.css
+web/data.js
+web/chart_view.js
+web/vendor/
