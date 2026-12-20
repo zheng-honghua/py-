@@ -28,23 +28,64 @@ def global_options(chart, tooltip="axis", zoom=False, visualmap=None):
     )
 
 
-def chart_options(months):
+def build_trend_chart(months):
+    """创建月度双折线模板。技术帖总量包含 AI / ML 子集，两条线按同一月份轴对齐。"""
     trend = Line().add_xaxis(months)
     trend.add_yaxis("技术招聘帖", [], is_smooth=True, symbol="circle", symbol_size=7,
                     areastyle_opts=opts.AreaStyleOpts(opacity=.16),
                     label_opts=opts.LabelOpts(is_show=False))
     trend.add_yaxis("AI / ML", [], is_smooth=True, symbol="circle", symbol_size=6,
                     label_opts=opts.LabelOpts(is_show=False))
+    return global_options(trend)
+
+
+def build_mode_chart():
+    """创建办公方式环形图模板。保留未明确类别，扇区携带原索引供点击筛选。"""
     modes = Pie().add("办公方式", [("未明确", 0)], radius=["54%", "73%"], center=["50%", "50%"],
                       label_opts=opts.LabelOpts(is_show=False))
-    skills = Bar().add_xaxis([]).add_yaxis("提及帖数", [], label_opts=opts.LabelOpts(is_show=False)).reversal_axis()
-    salary = Boxplot().add_xaxis([]).add_yaxis("年薪区间中点", [],
-                                              itemstyle_opts=opts.ItemStyleOpts(color="#e1eaff", border_color="#2868ff"))
+    return global_options(modes, "item")
+
+
+def build_heat_chart(months):
+    """创建类别与月份热力图模板。将类别行、月份列转换成 [月索引, 类别索引, 帖数]，颜色上限跟随筛选。"""
     heat = HeatMap().add_xaxis(months).add_yaxis("招聘帖", CATEGORIES, [],
                                                 label_opts=opts.LabelOpts(is_show=True, font_size=11))
+
+    visualmap = opts.VisualMapOpts(
+        min_=0, max_=100, orient="horizontal", pos_bottom="0%", pos_left="center",
+        range_color=["#edf3ff", "#87adff", "#245cf1"], is_calculable=True,
+    )
+    return global_options(heat, "item", visualmap=visualmap)
+
+
+def build_skills_chart():
+    """创建技能排行条形图模板。按提及帖数降序取前十，同数时按名称排序。"""
+    skills = Bar().add_xaxis([]).add_yaxis("提及帖数", [], label_opts=opts.LabelOpts(is_show=False)).reversal_axis()
+    return global_options(skills)
+
+
+def build_salary_chart():
+    """创建薪资箱线图模板。每类至少五条，以线性插值计算四分位数，须线取 1.5 倍四分位距范围内的最远样本。"""
+    salary = Boxplot().add_xaxis([]).add_yaxis("年薪区间中点", [],
+                                              itemstyle_opts=opts.ItemStyleOpts(color="#e1eaff", border_color="#2868ff"))
+    return global_options(salary, "item")
+
+
+def build_histogram_chart():
+    """创建年薪直方图模板。单位为千美元，按 50 分箱，首尾两组分别收纳低于 100 和不低于 350 的值。"""
+    histogram = Bar().add_xaxis([]).add_yaxis("薪资样本量", [], label_opts=opts.LabelOpts(is_show=False))
+    return global_options(histogram)
+
+
+def build_scatter_chart():
+    """创建经验与薪资散点图模板。只接收同时披露经验和薪资的点，横轴为最低年数，纵轴为年薪中点（千美元）。"""
     scatter = Scatter().add_xaxis([]).add_yaxis("帖子", [], symbol_size=11,
                                                label_opts=opts.LabelOpts(is_show=False))
-    histogram = Bar().add_xaxis([]).add_yaxis("薪资样本量", [], label_opts=opts.LabelOpts(is_show=False))
+    return global_options(scatter, "item", True)
+
+
+def build_timeline_chart(months):
+    """创建月度回放柱状图模板。每月取热力矩阵的一列，所有帧统一纵轴上限，方便跨月比较。"""
     timeline = Timeline()
     timeline.add_schema(is_auto_play=False, play_interval=1700, pos_bottom="3%",
                         label_opts=opts.LabelOpts(color="#526179", font_size=10))
@@ -53,18 +94,21 @@ def chart_options(months):
                                                  label_opts=opts.LabelOpts(is_show=False))
         global_options(bar)
         timeline.add(bar, month)
+    return timeline
 
-    visualmap = opts.VisualMapOpts(
-        min_=0, max_=100, orient="horizontal", pos_bottom="0%", pos_left="center",
-        range_color=["#edf3ff", "#87adff", "#245cf1"], is_calculable=True,
-    )
-    charts = {
-        "trend": global_options(trend), "mode": global_options(modes, "item"),
-        "skills": global_options(skills), "salary": global_options(salary, "item"),
-        "heat": global_options(heat, "item", visualmap=visualmap), "scatter": global_options(scatter, "item", True),
-        "histogram": global_options(histogram), "timeline": timeline,
+
+def chart_options(months):
+    """按前端使用的图表键汇总模板，实际数据由浏览器筛选后填入。"""
+    return {
+        "trend": build_trend_chart(months),
+        "mode": build_mode_chart(),
+        "skills": build_skills_chart(),
+        "salary": build_salary_chart(),
+        "heat": build_heat_chart(months),
+        "scatter": build_scatter_chart(),
+        "histogram": build_histogram_chart(),
+        "timeline": build_timeline_chart(months),
     }
-    return charts
 
 
 def pack(data):

@@ -35,6 +35,7 @@ window.hiringExperience = (() => {
     schedule();
   }
 
+  /** 首屏按主题月份汇总全部 HN 帖子，点击月份联动主图，首屏自身保持全量。 */
   function preview(payload, filters) {
     const { months, rows, summary } = payload;
     if (!months.length) return;
