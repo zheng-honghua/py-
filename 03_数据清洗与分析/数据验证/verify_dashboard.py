@@ -1,4 +1,4 @@
-"""Check the published CSV against both offline dashboard entry points."""
+"""Check the published CSV and ECharts dashboard at desktop widths."""
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
 from decimal import Decimal, ROUND_HALF_UP
@@ -13,7 +13,11 @@ from verify_sources import read_csv, utc_now, write_json
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def verify(batch):
+def verify(batch, output=None):
+    if output is None:
+        stamp = utc_now().replace(":", "").replace("+", "_")
+        output = batch / "平面前端核验" / stamp
+    output.mkdir(parents=True, exist_ok=True)
     csv_path = batch / "可用记录.csv"
     _, rows = read_csv(csv_path)
     counts = Counter(row["region"] for row in rows)
@@ -39,7 +43,7 @@ def verify(batch):
         except Error:
             browser = playwright.chromium.launch(headless=True)
         for page_path in (ROOT / "index.html", ROOT / "05_HTML前端与联调" / "index.html"):
-            for width in (1440, 390):
+            for width in (1440, 1120):
                 page = browser.new_page(viewport={"width": width, "height": 960},
                                         offline=True, reduced_motion="reduce")
                 errors = []
@@ -57,14 +61,16 @@ def verify(batch):
                 assert posted_counts == [f"{counts[key]:,}" for key in ("HN", "JP", "EU", "KR", "CN", "CA")]
                 csv_href = page.locator("#records-download").evaluate("(node) => node.href")
                 assert Path(unquote(urlsplit(csv_href).path)).resolve() == csv_path.resolve()
-                assert page.locator(".chart canvas").count() >= 8
+                page.wait_for_function("document.querySelectorAll('.chart canvas').length >= 8")
                 data = page.evaluate("""() => {
                     const {summary, rows, months, thread_urls} = window.HIRING_DATA;
-                    return {summary, months, thread_urls, trend: echarts.getInstanceByDom(
-                      document.getElementById('trend-chart')).getOption().series[0].data, rowCount: rows.length};
+                    const trend = id => echarts.getInstanceByDom(document.getElementById(id)).getOption().series[0].data;
+                    return {summary, months, thread_urls, chart: trend('trend-chart'),
+                            preview: trend('hero-trend'), rowCount: rows.length};
                 }""")
                 assert data["rowCount"] == counts["HN"]
-                assert dict(zip(data["months"], data["trend"], strict=True)) == dict(monthly)
+                assert dict(zip(data["months"], data["chart"], strict=True)) == dict(monthly)
+                assert data["preview"] == data["chart"]
                 assert data["summary"]["usable_by_region"] == counts
                 assert data["summary"]["salary_groups"] == [
                     {"region": group["region"], "currency": group["currency"],
@@ -90,23 +96,20 @@ def verify(batch):
                 assert not errors, errors
                 page.locator("#region").select_option("")
                 if page_path.parent == ROOT:
-                    if width == 1440:
-                        page.screenshot(path=str(batch / "前端核验.jpg"), type="jpeg", quality=75, full_page=True)
-                        page.evaluate("window.scrollTo(0, 0)")
-                        page.screenshot(path=str(ROOT / "05_HTML前端与联调" / "看板预览.png"))
-                    else:
-                        page.locator("#coverage").screenshot(
-                            path=str(batch / "前端移动核验.jpg"), type="jpeg", quality=75)
+                    page.evaluate("window.scrollTo(0, 0)")
+                    page.screenshot(path=str(output / f"平面看板-{width}.jpg"), type="jpeg", quality=80)
                 check["pages"].append({"page": page_path.relative_to(ROOT).as_posix(),
                                        "viewport_width": width, "status": "PASS"})
                 page.close()
         browser.close()
     check["status"] = "PASS"
-    write_json(batch / "前端核验结果.json", check)
-    print(f"{len(rows)} CSV records match both offline entry points at desktop and mobile sizes")
+    write_json(output / "前端核验结果.json", check)
+    print(f"{len(rows)} CSV records match both offline entry points at desktop sizes")
 
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("batch", type=Path)
-    verify(parser.parse_args().batch.resolve())
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    verify(args.batch.resolve(), args.output)

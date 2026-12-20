@@ -63,13 +63,13 @@ class _DashboardAppState extends State<DashboardApp> {
         tagName: 'div',
         onElementCreated: (Object element) {
           final host = element as web.HTMLDivElement;
+          host.classList.add('dashboard-scroll');
           host.style
             ..width = '100%'
             ..height = '100%'
             ..overflow = 'auto'
             ..font = '16px var(--font)'
             ..color = 'var(--ink)'
-            ..setProperty('scroll-padding-top', '80px')
             ..setProperty(
               'scroll-behavior',
               web.window.matchMedia('(prefers-reduced-motion: reduce)').matches

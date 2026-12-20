@@ -2,13 +2,15 @@
 
 Python 数据分析与可视化课程项目，方向 A「区域就业市场与薪资竞争力分析」。新版看板收录 5,053 条通过核验的记录。样本覆盖 Hacker News 2025 年 6 月至 2026 年 11 月的 18 期招聘主题，以及日本、欧洲、韩国、中国和加拿大五个来源。看板分别展示 Hacker News 的月度趋势和五地区样本，本币薪资按来源展示。
 
+[网页全览](./05_HTML前端与联调/网页实拍/全页.png) · [图表预览与接口说明 PDF](./04_Pyecharts图表/图表预览与接口说明.pdf) · [单张图表](./04_Pyecharts图表/图表预览/)
+
 ## 打开看板
 
 Flutter Web 看板通过本地 HTTP 打开。运行 `python run.py --web` 后访问 `http://127.0.0.1:8000/`。源码检出或修改后，已安装 Flutter SDK 时用 `python run.py --web --build-frontend` 编译并启动。
 
-Flutter/Dart 管理筛选、分页、指标计算和图表联动。Flutter Web 的平台视图沿用看板的页面结构和 CSS，图表由 ECharts 绘制。下方说明介绍适合双击打开的静态入口。
+Flutter/Dart 管理筛选、分页、指标计算和图表联动。桌面版使用 ECharts 展示八种二维交互图表。
 
-解压后双击根目录的 **index.html**。ECharts 和分析数据已随包提供，离线可用。保留五个目录及其相对位置。页面展示可用记录总数与六个来源的样本量，支持五地区岗位筛选、原帖跳转和 CSV 下载，并保留 Hacker News 的 8 张图表与月度回放。
+解压后双击根目录的 **index.html**。ECharts 和分析数据已随项目提供，可离线查看。保留五个目录及其相对位置。页面展示可用记录总数与六个来源的样本量，支持五地区岗位筛选、原帖跳转和 CSV 下载，并保留 Hacker News 的 8 张图表与月度回放。
 
 [可用记录 CSV](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录.csv) · [核验批次](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/) · [核验汇总](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录核验汇总.json)
 
@@ -20,7 +22,7 @@ Flutter/Dart 管理筛选、分页、指标计算和图表联动。Flutter Web �
 | 02 | `02_数据采集与溯源` | Requests + BeautifulSoup 爬虫、18 期原始一级帖、五地区快照、日志和字段字典 |
 | 03 | `03_数据清洗与分析` | Pandas 清洗、正则提取、OCR 交叉验证、可用记录 CSV 和独立重算 |
 | 04 | `04_Pyecharts图表` | Pyecharts 图表配置、数据导出、图表口径和答辩代码要点 |
-| 05 | `05_HTML前端与联调` | Apple 风格 CSS、交互 JS、离线 ECharts、浏览器测试记录和看板截图 |
+| 05 | `05_HTML前端与联调` | Flutter Web、ECharts 交互图表、浏览器测试记录和看板截图 |
 
 ## 复现
 

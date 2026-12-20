@@ -9,60 +9,6 @@ const pct = (count, total) => total ? decimal.format(count * 100 / total) + "%" 
 const dollars = (value) => "$" + decimal.format(value) + "k";
 const modeColors = ["#2868ff", "#8570ed", "#43b8b0", "#78b4f4", "#d9e2ee"];
 const compact = ["AI / ML", "数据工程", "平台安全", "前端全栈", "后端软件", "其他技术"];
-function paintHero() {
-  const canvas = $("orbital");
-  const { width, height } = canvas.getBoundingClientRect();
-  if (!width || !height) return;
-  const scale = Math.min(devicePixelRatio || 1, 2);
-  canvas.width = width * scale;
-  canvas.height = height * scale;
-  const ctx = canvas.getContext("2d");
-  ctx.scale(scale, scale);
-  const ox = width * .57;
-  const oy = height * .48;
-  const radius = Math.min(width * .34, height * .50);
-  const bloom = ctx.createRadialGradient(ox, oy, 0, ox, oy, radius * 1.6);
-  bloom.addColorStop(0, "#4673ff31");
-  bloom.addColorStop(.43, "#294cf23c");
-  bloom.addColorStop(1, "#0c1e6700");
-  ctx.fillStyle = bloom;
-  ctx.fillRect(0, 0, width, height);
-  ctx.globalCompositeOperation = "screen";
-
-  const tilt = -.43;
-  for (let band = 0; band < 37; band++) {
-    const r = radius * (.47 + band * .0147);
-    const depth = Math.sin(band * .12) * .16;
-    for (let step = 0; step < 138; step++) {
-      const a = step * Math.PI * 2 / 138;
-      const b = (step + 1) * Math.PI * 2 / 138;
-      const point = (theta) => {
-        const wave = 1 + .073 * Math.sin(3 * theta + band * .083) + .056 * Math.cos(2 * theta);
-        const x = r * wave * Math.cos(theta) * 1.21;
-        const y = r * wave * Math.sin(theta) * (.66 + depth) + (band - 17) * .54;
-        return [ox + x * Math.cos(tilt) - y * Math.sin(tilt), oy + x * Math.sin(tilt) + y * Math.cos(tilt)];
-      };
-      const light = .5 + .5 * Math.sin(a * 2 - band * .10 + 1.82);
-      const glow = .68 + .32 * Math.sin(band * .25);
-      ctx.strokeStyle = `hsla(${225 + 31 * (.5 + .5 * Math.sin(a * 2.1 + band * .085))}, 97%, ${46 + light * 32}%, ${(.08 + light * .30) * glow})`;
-      ctx.lineWidth = band % 9 === 0 ? 1.45 : .92;
-      ctx.beginPath();
-      ctx.moveTo(...point(a));
-      ctx.lineTo(...point(b));
-      ctx.stroke();
-    }
-  }
-  ctx.globalCompositeOperation = "source-over";
-  for (let i = 0; i < 36; i++) {
-    const x = width * (.19 + ((i * 51 % 103) / 103) * .78);
-    const y = height * (.10 + ((i * 71 % 113) / 113) * .78);
-    ctx.fillStyle = i % 5 === 0 ? "#96b5ff96" : "#7aa4ff39";
-    ctx.beginPath();
-    ctx.arc(x, y, i % 5 === 0 ? 1.35 : .72, 0, Math.PI * 2);
-    ctx.fill();
-  }
-}
-
 function quantile(sorted, p) {
   const rank = (sorted.length - 1) * p;
   const low = Math.floor(rank);
@@ -112,8 +58,7 @@ function mount(payload, filters) {
   charts.mode.on("click", ({ data }) => filters.mode(data.mode));
   charts.heat.on("click", ({ value }) => filters.heat(value[0], value[1]));
   charts.trend.on("click", ({ dataIndex }) => filters.month(dataIndex));
-  paintHero();
-  new ResizeObserver(paintHero).observe($("orbital").parentElement);
+  window.hiringExperience.mount(payload, filters);
   return ({ selections, total, byMonth, aiByMonth, byMode, matrix, payGroups, payList, pairs, skills }) => {
     const option = (name, grid) => configure(structuredClone(options[name]), grid);
     const display = (name, config) => charts[name].setOption(config, { notMerge: true });

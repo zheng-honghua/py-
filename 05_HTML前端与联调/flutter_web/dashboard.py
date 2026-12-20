@@ -20,7 +20,7 @@ def prepare():
     markup = (FRONT / "index.html").read_text(encoding="utf-8")
     body = markup.split("<body", 1)[1].split(">", 1)[1].split("</body>", 1)[0]
     (web / "dashboard.html").write_text(body, encoding="utf-8")
-    for name in ("style.css", "chart_view.js", "data.js"):
+    for name in ("style.css", "experience.css", "chart_view.js", "experience.js", "data.js"):
         copy2(FRONT / name, web / name)
     copytree(FRONT / "vendor", web / "vendor", dirs_exist_ok=True)
 

@@ -7,8 +7,10 @@
   <meta name="description" content="基于六个公开来源的 AI 与技术岗位招聘样本，涵盖就业、薪资和技能。">
   <title>技术招聘观察 · AI 招聘市场洞察</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="experience.css">
   <script defer src="vendor/echarts.min.js"></script>
   <script defer src="data.js"></script>
+  <script defer src="experience.js"></script>
   <script defer src="chart_view.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -17,29 +19,48 @@
   <header class="navigation">
     <div class="wrap nav-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>技术招聘观察</a>
-      <nav aria-label="页面导航"><a href="#overview">市场概览</a><a href="#pay">薪资分析</a><a href="#method">数据说明</a></nav>
-      <a class="nav-source" href="#coverage">样本来源 <span aria-hidden="true">↓</span></a>
+      <nav class="chapter-nav" aria-label="章节导航">
+        <a href="#top" data-section="top">概览</a>
+        <a href="#coverage" data-section="coverage">来源</a>
+        <a href="#hn-overview" data-section="hn-overview">趋势</a>
+        <a href="#pay" data-section="pay">薪资</a>
+        <a href="#method" data-section="method">方法</a>
+      </nav>
+      <a class="nav-source" href="#coverage">查看数据档案 <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main id="top">
-    <section class="hero" aria-labelledby="headline">
+  <main>
+    <section class="hero" id="top" aria-labelledby="headline">
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <div class="edition"><span></span><span id="edition-period">公开招聘样本</span></div>
-          <h1 id="headline">AI 与技术岗位<br><strong>招聘市场洞察</strong></h1>
-          <p>查看经核验的公开招聘记录。按来源浏览岗位，对照历史趋势、技能需求和已披露的薪资。</p>
-          <a class="primary" href="#overview">查看交互看板 <span aria-hidden="true">↓</span></a>
+          <h1 id="headline">技术招聘<br><strong>市场观察</strong></h1>
+          <p>对照技术岗位需求、办公方式与公开薪资，从看板回查招聘原帖。</p>
+          <div class="hero-actions">
+            <a class="primary" href="#hn-overview">进入趋势看板 <span aria-hidden="true">↓</span></a>
+            <a class="hero-link" href="#coverage">浏览数据来源 <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <canvas id="orbital"></canvas>
+        <div class="hero-figure" aria-label="Hacker News 招聘月度走势预览">
+          <div class="figure-top"><span>Hacker News</span><span id="hero-period"></span></div>
+          <div class="figure-head"><strong id="hero-count">—</strong><span>技术招聘帖</span></div>
+          <div id="hero-trend" role="img" aria-label="已核验的 Hacker News 月度招聘帖折线预览"></div>
+          <div class="figure-foot"><span><i></i>已核验技术帖</span><a href="#hn-overview">查看完整走势 ↗</a></div>
         </div>
-        <div class="hero-caption"><span>AI &amp; TECH</span><span>HIRING DATA</span></div>
       </div>
     </section>
+    <div class="stat-band">
+      <div class="wrap stat-grid">
+        <div><span>可追溯记录</span><strong id="summary-count">—</strong></div>
+        <div><span>公开来源</span><strong id="summary-sources">—</strong></div>
+        <div><span>Hacker News 主题</span><strong id="summary-months">—</strong></div>
+        <a href="#coverage">查看来源与招聘样本 <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
     <div class="wrap workspace" id="overview">
       <section id="coverage" aria-labelledby="coverage-title" hidden>
         <div class="section-head">
-          <div><p class="eyebrow"><span></span>数据覆盖</p><h2 id="coverage-title">已核验的招聘记录</h2></div>
+          <div><p class="eyebrow"><span></span>数据覆盖</p><h2 id="coverage-title">招聘来源与样本</h2></div>
           <a class="audit-link" id="records-download" download>下载可用记录 CSV ↓</a>
         </div>
         <div class="coverage-card">
@@ -61,7 +82,7 @@
       </section>
       <section id="hn-overview" class="second" aria-labelledby="overview-title">
         <div class="section-head">
-          <div><p class="eyebrow"><span></span>历史招聘趋势</p><h2 id="overview-title">Hacker News 招聘帖</h2></div>
+          <div><p class="eyebrow"><span></span>历史招聘趋势</p><h2 id="overview-title">招聘需求与热门技能</h2></div>
           <p id="scope" class="scope" aria-live="polite">正在加载招聘样本</p>
         </div>
         <form class="filters" aria-label="筛选招聘样本" id="filters">
