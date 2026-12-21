@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "records": 5053,
+  "hn": 4913,
+  "regional": 140,
+  "pay": 534,
+  "pairs": 61,
+  "csv_sha256": "267cc4be66a866924c66e37ace5d840cd814aa857c6ac8cca8ba9b9a0984a25a",
+  "data_js_sha256": "fcbc2e5f70cc983876b14672155d6cf00425e9a152b99b71bbaccc14bcc91fb1"
+}

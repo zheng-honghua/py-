@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 from pyecharts import options as opts
-from pyecharts.charts import Bar, Boxplot, HeatMap, Line, Page, Pie, Scatter, Timeline
+from pyecharts.charts import Bar, Boxplot, HeatMap, Line, Page, Scatter, Timeline
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "05_HTML前端与联调"
@@ -40,9 +40,8 @@ def build_trend_chart(months):
 
 
 def build_mode_chart():
-    """创建办公方式环形图模板。保留未明确类别，扇区携带原索引供点击筛选。"""
-    modes = Pie().add("办公方式", [("未明确", 0)], radius=["54%", "73%"], center=["50%", "50%"],
-                      label_opts=opts.LabelOpts(is_show=False))
+    """办公方式横条按含未明确项的帖子总数缩放，标签同时显示原始帖数。"""
+    modes = Bar().add_xaxis(MODES).add_yaxis("办公方式", []).reversal_axis()
     return global_options(modes, "item")
 
 

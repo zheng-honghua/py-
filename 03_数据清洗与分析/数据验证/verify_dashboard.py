@@ -49,6 +49,8 @@ def verify(batch, output=None):
                 errors = []
                 page.on("pageerror", lambda exc: errors.append(str(exc)))
                 page.goto(page_path.as_uri(), wait_until="load")
+                assert page.locator("body").get_attribute("data-slide") == "top"
+                page.locator("#switch-view").click()
                 assert page.locator("#coverage").is_visible()
                 assert page.locator("#coverage-total").inner_text() == f"{len(rows):,}"
                 assert page.locator("#kpi-posts").inner_text() == f"{counts['HN']:,}"
