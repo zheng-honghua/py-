@@ -43,9 +43,12 @@ def test(batch, regional):
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("batch", type=Path)
-    parser.add_argument("--regional", default="20261202T074948655040Z-regional-capture")
+    parser.add_argument("--regional", help="默认自动定位批次内唯一的地区存档")
     parser.add_argument("--report", type=Path, required=True)
     args = parser.parse_args()
+    if not args.regional:
+        (region_dir,) = args.batch.glob("*-regional-capture")
+        args.regional = region_dir.name
     result = test(args.batch.resolve(), args.regional)
     write_json(args.report, result)
     print(json.dumps(result, ensure_ascii=False, indent=2))

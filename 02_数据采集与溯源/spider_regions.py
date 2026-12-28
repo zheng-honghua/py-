@@ -246,8 +246,9 @@ def main():
     parser=ArgumentParser(description=__doc__)
     parser.add_argument("--cn-pages",type=int,default=4,choices=range(1,11))
     parser.add_argument("--replay",type=Path,help="verify existing archived responses in a new batch")
+    parser.add_argument("--archive",type=Path)
     args=parser.parse_args()
-    out=result_directory("regional-capture",None)
+    out=result_directory("regional-capture",args.archive)
     if args.replay:
         shutil.copytree(args.replay/"sources",out/"sources")
         events=json.loads((args.replay/"capture_manifest.json").read_text(encoding="utf-8"))

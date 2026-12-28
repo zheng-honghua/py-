@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site-theme="auto">
+<head>
+    <meta name="Content-Type" content="text/html;charset=utf-8">
+    <meta name="Referrer" content="unsafe-url">
+    <meta content="True" name="HandheldFriendly">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="detectify-verification" content="d0264f228155c7a1f72c3d91c17ce8fb" />
+<meta name="p:domain_verify" content="b87e3b55b409494aab88c1610b05a5f0"/>
+<meta name="msvalidate.01" content="D9B08FEA08E3DA402BF07ABAB61D77DE" />
+<meta name="google-site-verification" content="LM_cJR94XJIqcYJeOCscGVMWdaRUvmyz6cVOqkFplaU" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+     crossorigin="anonymous"></script>
+    
+    <title>V2EX › 酷工作</title>
+    <link rel="dns-prefetch" href="https://static.v2ex.com/" />
+<link rel="dns-prefetch" href="https://cdn.v2ex.com/" />
+<link rel="dns-prefetch" href="https://i.v2ex.co/" />
+<link rel="dns-prefetch" href="https://www.google-analytics.com/" />    
+    <style>
+        body {
+            min-width: 820px;
+            font-family: "Helvetica Neue", "Luxi Sans", "Segoe UI", "Hiragino Sans GB", "Microsoft Yahei", sans-serif, "Apple Logo";
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" media="screen" href="/assets/76f679f67cc41533b81587fb5f2815b5aba03465-combo.css?t=1798391400">
+    
+
+
+
+
+
+<link rel="preload" as="style" href="/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798391400">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f">
+
+<script>
+    function siteThemeMedia(theme) {
+        return {
+            light: {light: 'all', dark: 'not all'},
+            dark: {light: 'not all', dark: 'screen'},
+            auto: {light: '(prefers-color-scheme: light)', dark: 'screen and (prefers-color-scheme: dark)'},
+        }[theme];
+    }
+    function setSiteThemeMedia(theme) {
+        const media = siteThemeMedia(theme);
+        document.documentElement.dataset.siteTheme = theme;
+        document.querySelectorAll('[data-theme-scheme]').forEach(function(element) {
+            element.setAttribute('media', media[element.dataset.themeScheme]);
+        });
+        return window.matchMedia(media.dark).matches;
+    }
+    function storedSiteTheme() {
+        let theme = null;
+        try {
+            theme = localStorage.getItem('siteTheme');
+        } catch (error) {
+            // Storage is blocked: auto.
+        }
+        
+        return ['light', 'dark', 'auto'].includes(theme) ? theme : 'auto';
+    }
+    function storeSiteTheme(theme) {
+        try {
+            localStorage.setItem('siteTheme', theme);
+        } catch (error) {
+            // Storage is blocked: the choice lasts for this page.
+        }
+    }
+    document.documentElement.dataset.siteTheme = storedSiteTheme();
+    
+    document.write("\u003cmeta name=\"theme-color\" content=\"#ffffff\" media=\"$light\" data-theme-scheme=\"light\"\u003e\n\u003cmeta name=\"theme-color\" content=\"#18222d\" media=\"$dark\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798391400\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$light\" href=\"/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f\" data-theme-scheme=\"light\"\u003e"
+        .replace(/\$light/g, siteThemeMedia(document.documentElement.dataset.siteTheme).light)
+        .replace(/\$dark/g, siteThemeMedia(document.documentElement.dataset.siteTheme).dark));
+    const SITE_NIGHT = window.matchMedia(siteThemeMedia(document.documentElement.dataset.siteTheme).dark).matches ? 1 : 0;
+    
+</script>
+
+<noscript><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-theme-scheme="light">
+<meta name="theme-color" content="#18222d" media="screen and (prefers-color-scheme: dark)" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798391400" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="(prefers-color-scheme: light)" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f" data-theme-scheme="light"></noscript>
+
+    <link rel="icon" sizes="192x192" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon-180.png?v=91e795b8b5d9e2cbf2d886c3d4b7d63c">
+    
+    <link rel="shortcut icon" href="/static/favicon.ico" type="image/png">
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest">
+    <script>
+        const LANG = 'enus';
+        const FEATURES = ['search', 'favorite-nodes-sort'];
+        const SOLANA_WEB3_URL = '/assets/f6493ddb7835bc10ae580acdd2e161e012a316e4-solana-web3.js?t=1798391400';
+    </script>
+    <script src="/assets/2b7c40a5a9d0adbe49d01a3590a87b5d20d81304-combo.js?t=1798391400" defer></script>
+    <meta name="description" content="做有趣的有意义的事情。">
+    
+    <link rel="alternate" type="application/atom+xml" href="/feed/jobs.xml">
+    
+    
+    <link rel="canonical" href="https://www.v2ex.com/go/jobs">
+    
+    
+    
+    <script>
+        var nodeName = "jobs";
+        
+
+		document.addEventListener("DOMContentLoaded", function(event) {
+			protectTraffic();
+            autosize($('#topic_content'));
+
+            $("#topic_content").keydown(function(e) {
+                if ((e.ctrlKey || e.metaKey) && e.which === 13) {
+                    e.preventDefault();
+                    $("#topic_content").parent().submit();
+                }
+            });
+            $("#topic_title").keydown(function(e) {
+                if ((e.ctrlKey || e.metaKey) && e.which === 13) {
+                    e.preventDefault();
+                    $("#topic_title").parent().submit();
+                }
+            });
+
+            $("#topic_title").on('input', function(e) {
+                saveTopicDraft(nodeName, memberId);
+            });
+            $("#topic_content").on('input', function(e) {
+                saveTopicDraft(nodeName, memberId);
+            });
+
+            const topicLinks = document.getElementsByClassName('topic-link');
+const moreLinks = document.getElementsByClassName('count_livid');
+const orangeLinks = document.getElementsByClassName('count_orange');
+// merge non-duplicate arrays
+const links = Array.from(new Set([...topicLinks, ...moreLinks, ...orangeLinks]));
+for (link in links) {
+    let aLink = links[link];
+    if (aLink === undefined) {
+        continue;
+    }
+    if (!aLink.hasAttribute || !aLink.hasAttribute('href')) {
+        continue;
+    }
+    let href = aLink.getAttribute('href');
+    if (href && href.startsWith('/t/')) {
+        // href is something like "/t/1234#reply567"
+        const topicID = href.split('/')[2].split('#')[0];
+        const key = "tp" + topicID;
+        const value = lscache.get(key);
+        if (value) {
+            const anchor = href.split('#')[1];
+            const newHref = "/t/" + topicID + "?p=" + value + "#" + anchor;
+            aLink.setAttribute('href', newHref);
+            console.log("Set p for topic " + topicID + " to " + value + ": " + newHref);
+        }
+    }
+}
+
+            
+
+            setupTooltips('[title]');
+		    });
+	</script>
+    
+    <script type="application/ld+json">{"dateModified": "2026-01-13T04:54:59Z", "description": "做有趣的有意义的事情。", "url": "https://www.v2ex.com/go/jobs", "image": "https://cdn.v2ex.com/navatar/17e6/2166/43_xxxlarge.png?m=1768280099", "dateCreated": "2010-04-26T09:24:54Z", "@context": "https://schema.org", "mainEntity": {"itemListElement": [{"url": "https://www.v2ex.com/t/1267867", "position": 1, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/lydia1366", "@type": "Person", "name": "lydia1366"}, "headline": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签", "datePublished": "2026-12-26T14:40:37Z", "commentCount": 4, "url": "https://www.v2ex.com/t/1267867", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267984", "position": 2, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/justinX", "@type": "Person", "name": "justinX"}, "headline": "招聘： \r\nAI BD 总监，\r\n硬件拓展总监（深圳），\r\n高级服务端（Go），做市系统后端（Go），\r\n高级安全， \r\n链上数据开发， \r\nEVM 交易路由， \r\nC++低延迟交易系统， \r\nC++交易系统专家/架构师。", "datePublished": "2026-12-27T11:49:34Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267984", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267467", "position": 3, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/OrdinaryMan", "@type": "Person", "name": "OrdinaryMan"}, "headline": "[保定/北京-长城国际] 诚聘资深运维 | 5 年 + 经验 | 薪资 HR 面议", "datePublished": "2026-12-25T01:46:29Z", "commentCount": 3, "url": "https://www.v2ex.com/t/1267467", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1265782", "position": 4, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/277601502", "@type": "Person", "name": "277601502"}, "headline": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推", "datePublished": "2026-12-18T10:01:11Z", "commentCount": 4, "url": "https://www.v2ex.com/t/1265782", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267326", "position": 5, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/dengxuetan", "@type": "Person", "name": "dengxuetan"}, "headline": "招聘 ERP 全栈工程师，薪资 15-20k，提供吃住", "datePublished": "2026-12-24T09:02:12Z", "commentCount": 16, "url": "https://www.v2ex.com/t/1267326", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267359", "position": 6, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/hwzhu", "@type": "Person", "name": "hwzhu"}, "headline": "上海，招有经验的爬虫工程师，薪资 OPEN", "datePublished": "2026-12-24T10:13:02Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267359", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267350", "position": 7, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/stephen0668", "@type": "Person", "name": "stephen0668"}, "headline": "渗透测试工程师（广州）", "datePublished": "2026-12-24T09:56:24Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267350", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267234", "position": 8, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/andyxinweimin", "@type": "Person", "name": "andyxinweimin"}, "headline": "技术大佬看过来，这里有远程工作\r\n高级 Android 开发工程师（音视频 / 播放器方向）\r\n高级前端开发工程师（PWA / Web 播放器方向）\r\n高级 Flutter 开发工程师（多端 / 音视频方向）", "datePublished": "2026-12-24T04:09:40Z", "commentCount": 1, "url": "https://www.v2ex.com/t/1267234", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267357", "position": 9, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Brand001", "@type": "Person", "name": "Brand001"}, "headline": "高级前端开发工程师（PWA / Web 播放器方向）", "datePublished": "2026-12-24T10:08:31Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267357", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267165", "position": 10, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Brand001", "@type": "Person", "name": "Brand001"}, "headline": "高级 Flutter 开发工程师， Android 开发工程师", "datePublished": "2026-12-24T02:15:12Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267165", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266433", "position": 11, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/kalluwa", "@type": "Person", "name": "kalluwa"}, "headline": "[济南] FPGA 全职开发（位于新型研究型大学）(10~25k rmb/月)", "datePublished": "2026-12-21T12:53:34Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266433", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266331", "position": 12, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/wlf2mydream", "@type": "Person", "name": "wlf2mydream"}, "headline": "上海游戏公司招游戏 sdk 经验的 Web 研发组长（研发技术平台）", "datePublished": "2026-12-21T07:31:15Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266331", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266303", "position": 13, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/wlf2mydream", "@type": "Person", "name": "wlf2mydream"}, "headline": "上海游戏公司招 系统运维专家（中间件方向）", "datePublished": "2026-12-21T06:31:58Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266303", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266279", "position": 14, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Luckyshot", "@type": "Person", "name": "Luckyshot"}, "headline": "[内推]20261221 渣打银行 广州 \u0026 天津 | 73 个在招岗位", "datePublished": "2026-12-21T05:24:29Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266279", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266850", "position": 15, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Brand001", "@type": "Person", "name": "Brand001"}, "headline": "影游商业化策划，高级产品经理", "datePublished": "2026-12-23T02:13:46Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266850", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266050", "position": 16, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/lydia1366", "@type": "Person", "name": "lydia1366"}, "headline": "日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签", "datePublished": "2026-12-20T07:01:18Z", "commentCount": 23, "url": "https://www.v2ex.com/t/1266050", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1264981", "position": 17, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/gdiplus", "@type": "Person", "name": "gdiplus"}, "headline": "问一下，现在上 V2EX 还有应届生吗？", "datePublished": "2026-12-15T12:10:33Z", "commentCount": 14, "url": "https://www.v2ex.com/t/1264981", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267126", "position": 18, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/loser7758", "@type": "Person", "name": "loser7758"}, "headline": "💎 高薪岗位精选 ｜ 32 个在招，全远程办公", "datePublished": "2026-12-23T23:49:10Z", "commentCount": 1, "url": "https://www.v2ex.com/t/1267126", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1265950", "position": 19, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/rowena1225", "@type": "Person", "name": "rowena1225"}, "headline": "[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新", "datePublished": "2026-12-19T10:56:22Z", "commentCount": 4, "url": "https://www.v2ex.com/t/1265950", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1265586", "position": 20, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/hebiandiaoyu", "@type": "Person", "name": "hebiandiaoyu"}, "headline": "[内推][广州]星展科技海量岗位(前后端 BA 都有)内推", "datePublished": "2026-12-18T00:37:37Z", "commentCount": 22, "url": "https://www.v2ex.com/t/1265586", "@type": "DiscussionForumPosting"}}], "@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": 61116}, "@type": "CollectionPage", "name": "酷工作"}</script>
+    
+
+    
+</head>
+<body>
+    
+    
+    <div id="Top">
+        <div class="content">
+            <div class="site-nav">
+                <a href="/" name="top" title="way to explore"><div id="Logo"></div></a>
+                <div id="search-container">
+                    <input id="search" type="text" maxlength="128" autocomplete="off" tabindex="1">
+                    <div id="search-result" class="box"></div>
+                </div>
+                <div class="tools" style="font-size: 13px;">
+                
+                    <a href="/" class="top">Home</a>
+                    <a href="https://edge.v2ex.com/signup" class="top">Sign Up</a>
+                    <a href="https://edge.v2ex.com/signin" class="top">Sign In</a>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="Wrapper">
+    <script>if (SITE_NIGHT) document.getElementById('Wrapper').classList.add('Night');</script>
+        <div class="content">
+            
+            <div id="Leftbar"></div>
+            <div id="Rightbar">
+                <div class="sep20"></div>
+                
+
+
+
+<div class="box">
+    <div class="pro-unit-title">节点订阅方式</div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/feed/jobs.xml"><img src="/static/img/planet/rss512.png" width="28" border="0" style="border-radius: 4px; vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/feed/jobs.xml">RSS</a></td>
+                <td width="16" valign="middle" align="right"><a href="javascript:copyToClipboard(window.location.origin + '/feed/jobs.xml')" title="复制 RSS 地址"><img src="/static/img/copy.svg" alt="copy RSS feed" align="absmiddle" width="16" /></a></td>
+            </tr>
+        </table>
+    </div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/feed/jobs.json"><img src="/static/img/json-feed.png" width="28" border="0" style="border-radius: 4px; vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/feed/jobs.json">JSON Feed</a></td>
+                <td width="16" valign="middle" align="right"><a href="javascript:copyToClipboard(window.location.origin + '/feed/jobs.json')" title="复制 JSON Feed 地址"><img src="/static/img/copy.svg" alt="copy JSON feed" align="absmiddle" width="16" /></a></td>
+            </tr>
+        </table>
+    </div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/planet/about"><img src="/static/img/planet/planet128.png" width="28" border="0" style="vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/planet/about">使用 Planet 订阅节点更新</a></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="sep"></div>
+<div class="box" id="pro-campaign-container">
+    <!-- Campaign content will be loaded here -->
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpsUrl(url) {
+        if (url === null || url === undefined) return '';
+        var value = String(url);
+        if (!/^https:\/\//i.test(value)) return '';
+        try {
+            var parsed = new URL(value);
+            if (parsed.protocol !== 'https:') return '';
+            return parsed.href;
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function safeMemberUsername(username) {
+        if (username === null || username === undefined) return '';
+        username = String(username);
+        if (!/^[A-Za-z0-9_-]+$/.test(username)) return '';
+        return username;
+    }
+
+    function bindCampaignLinks(container) {
+        var items = container.querySelectorAll('[data-pro-link]');
+        for (var i = 0; i < items.length; i++) {
+            items[i].addEventListener('click', function() {
+                var link = this.getAttribute('data-pro-link');
+                if (link) {
+                    window.open(link, '_blank', 'noopener');
+                }
+            });
+        }
+    }
+
+    function renderCampaign(campaign) {
+        let html = '';
+        let displayFormat = campaign.display_format || 'text-only';
+        let linkUrl = safeHttpsUrl(campaign.link);
+        if (!linkUrl) return '';
+
+        let title = escapeHtml(campaign.title);
+        let description = escapeHtml(campaign.description);
+        let callToAction = escapeHtml(campaign.call_to_action);
+        let link = escapeHtml(linkUrl);
+        let imgSmallUrl = safeHttpsUrl(campaign.img_small_url);
+        let imgBannerUrl = safeHttpsUrl(campaign.img_banner_url);
+        let imgBigUrl = safeHttpsUrl(campaign.img_big_url);
+        let memberUsername = safeMemberUsername(campaign.member && campaign.member.username);
+        let promotedBy = memberUsername ? `Promoted by <a href="/member/${encodeURIComponent(memberUsername)}" target="_blank" rel="noopener noreferrer">${escapeHtml(memberUsername)}</a>` : 'Promoted by V2EX member';
+
+        if (displayFormat === 'small-with-description' && !imgSmallUrl) {
+            displayFormat = 'text-only';
+        } else if (displayFormat === 'banner-only' && !imgBannerUrl) {
+            displayFormat = 'text-only';
+        } else if ((displayFormat === 'big-only' || displayFormat === 'big-with-description' || displayFormat === 'big-with-title-description-button') && !imgBigUrl) {
+            displayFormat = 'text-only';
+        }
+
+        html = `<div class="pro-unit-title">${title}</div>`;
+        switch(displayFormat) {
+            case 'text-only':
+                html += `
+                    <div class="pro-unit">
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a>
+                        </div>
+                    </div>
+                    </div>
+                `;
+                break;
+
+            case 'small-with-description':
+                html += `<div class="pro-unit flex-one-row">
+                    ${imgSmallUrl ? `<div class="pro-unit-small-image">
+                        <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgSmallUrl)}" class="pro-unit-img" style="max-width: 130px; max-height: 100px;" alt="" /></a>
+                    </div>` : ''}
+                    <div data-pro-link="${link}" class="pro-unit-description">${description}</div>
+                </div>`;
+                break;
+
+            case 'banner-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBannerUrl)}" class="pro-unit-img" style="max-width: 250px; max-height: 60px; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-with-description':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description flex-one-row gap10">
+                    <div data-pro-link="${link}">${description}</div>
+                    <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div></div>`;
+                break;
+
+            case 'big-with-title-description-button':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description">
+                    <div style="text-align: center" data-pro-link="${link}">${description}</div>
+                    </div>`;
+                html += `<div class="pro-unit-cta-container"><a href="${link}" target="_blank" rel="noopener noreferrer" class="pro-unit-cta">${callToAction}</a></div>`;
+                break;
+
+            default:
+                html += `
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div>
+                    </div>
+                `;
+        }
+
+        html += `<div class="pro-unit-from flex-one-row gap10">
+        <div>${promotedBy}</div>
+        <div><a href="/pro/about" target="_blank" rel="noopener noreferrer" class="fade"><i class="fa fa-question-circle fade"></i> <span style="font-size: 12px; color: var(--color-fade)">PRO</span></a></div>
+        </div>`
+
+        return html;
+    }
+
+    // Load campaign from emitter
+    var emitterUrl = '/pro/emitter';
+    var proFormat = null;
+    if (proFormat) {
+        emitterUrl += '?format=' + encodeURIComponent(proFormat);
+    }
+    var proMemberId = null;
+    if (proMemberId) {
+        emitterUrl += (proFormat ? '&' : '?') + 'member_id=' + encodeURIComponent(proMemberId);
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', emitterUrl, true);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            if (xhr.status === 200) {
+                try {
+                    var campaign = JSON.parse(xhr.responseText);
+                    if (campaign && campaign.id) {
+                        var html = renderCampaign(campaign);
+                        var container = document.getElementById('pro-campaign-container');
+                        if (html) {
+                            container.innerHTML = html;
+                            bindCampaignLinks(container);
+                            container.style.display = '';
+                        } else {
+                            container.style.display = 'none';
+                        }
+                    } else {
+                        document.getElementById('pro-campaign-container').style.display = 'none';
+                    }
+                } catch (e) {
+                    document.getElementById('pro-campaign-container').style.display = 'none';
+                    console.log('Error parsing campaign data: ' + e.message);
+                }
+            } else {
+                document.getElementById('pro-campaign-container').style.display = 'none';
+                console.log('Error loading campaign: HTTP ' + xhr.status);
+            }
+        }
+    };
+
+    xhr.send();
+});
+</script>
+
+
+<div class="sep"></div>
+        <div class="box">
+            <div class="inner" id="node_sidebar">
+                • 外包信息请发到 <a href="/go/outsourcing">/go/outsourcing</a> 节点。
+<div class="sep5"></div>
+• 不要把相同的信息发到不同的节点
+<!--<div class="sep5"></div>
+• 换工作是一件经过深思熟虑的严肃事情
+<div class="sep5"></div>
+• 频繁换工作是 loser 做的事情
+<div class="sep5"></div>
+• 公司应该提供给员工尽可能好的条件
+<div class="sep5"></div>
+• 这里不欢迎苦大仇深的公司
+<div class="sep5"></div>
+• 原则上这里不欢迎猎头发帖，除非是懂技术的猎头
+<div class="sep5"></div>
+• 如果你自己从来没有从期权上赚过钱，就不要在招聘时强调期权
+<div class="sep5"></div>
+• 招聘时请尽量给出薪酬范围
+<div class="sep5"></div>
+• 求职时请附上自己的薪酬要求
+<div class="sep5"></div>
+• 说话前经过足够的思考是好习惯
+<div class="sep5"></div>
+• 上传一个有意义的头像会更体现你们公司的品牌和诚意
+<div class="sep5"></div>
+• 请不要在 1 天的时间内在酷工作节点发布超过 3 个主题
+<div class="sep5"></div>
+• 请不要在不同节点下发布内容相同的主题
+-->
+<style type="text/css">
+#Wrapper {
+background-color: #ffb800;
+background-image: url("/static/img/shadow_light.png"), url("//static.v2ex.com/bgs/pixels.png");
+background-position: 0 0, 0 0;
+background-repeat: repeat-x, repeat;
+}
+</style>
+                
+            </div>
+            
+        </div>
+<style type="text/css">
+
+.node-header > .page-content-header {
+    background-color: #001D25;
+}
+
+
+
+.node-header > .page-content-header a {
+    color: #03C8FF;
+}
+
+
+
+.node-header > .page-content-header a:hover {
+    color: #03C8FF;
+}
+
+
+</style>
+
+
+<div class="sep20"></div>
+<div class="box">
+    
+    
+    
+    <div class="cell-top">
+        <span class="f12 gray">Child Nodes</span>
+    </div>
+    <div class="nodes-sidebar-container">
+        
+        <node-sidebar
+        nodeId=829
+        nodeName="pm"
+        nodeTitle="产品经理茶话会"
+        nodeAvatar="https://cdn.v2ex.com/navatar/ce78/d1da/829_normal.png?m=1467224158"
+        ></node-sidebar>
+        
+        
+        
+    </div>
+    
+</div>
+
+
+
+
+            </div>
+            <div id="Main">
+                <div class="sep20"></div>
+                
+<div class="box box-title node-header">
+    <div class="cell page-content-header">
+        
+        <img src="https://cdn.v2ex.com/navatar/17e6/2166/43_xlarge.png?m=1768280099" border="0" align="default" width="64" alt="jobs" />
+        
+        <div>
+            <div class="title">
+                <div class="node-breadcrumb"><a href="/">V2EX</a> <span class="chevron">&nbsp;›&nbsp;</span> 酷工作</div>
+                <span class="topic-count">Topics <strong>61,116</strong></span>
+                <span class="node-feed">
+                    <a href="/feed/jobs.xml" target="_blank"><img src="/static/img/rss@2x.png?v=75acbbff5b6041ae197f371447ab0c07" alt="RSS" /></a>
+                    <a href="/feed/jobs.json" target="_blank"><img src="/static/img/json-feed.png?v=a2d98663319ecfabacf796fab6a005a7" alt="JSON Feed" /></a>
+                </span>
+            </div>
+            
+            <div class="intro">做有趣的有意义的事情。</div>
+            
+        </div>
+    </div>
+    
+</div>
+
+<div class="box">
+    
+    
+<div class="cell ps_container">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="92%" align="left"><a href="/go/jobs?p=1" class="page_current">1</a> &nbsp;<a href="/go/jobs?p=2" class="page_normal">2</a> &nbsp;<a href="/go/jobs?p=3" class="page_normal">3</a> &nbsp;<a href="/go/jobs?p=4" class="page_normal">4</a> &nbsp;<a href="/go/jobs?p=5" class="page_normal">5</a> &nbsp;<a href="/go/jobs?p=6" class="page_normal">6</a> &nbsp;<a href="/go/jobs?p=7" class="page_normal">7</a> &nbsp;<a href="/go/jobs?p=8" class="page_normal">8</a> &nbsp;<a href="/go/jobs?p=9" class="page_normal">9</a> &nbsp;<a href="/go/jobs?p=10" class="page_normal">10</a><span class="fade"> ... </span><a href="/go/jobs?p=3056" class="page_normal">3056</a> &nbsp; <input type="number" class="page_input" autocomplete="off" value="1" min="1" max="3056" data-page-base="/go/jobs" data-page-extra="" onkeydown="if (event.keyCode == 13) location.href = this.dataset.pageBase + '?p=' + encodeURIComponent(this.value) + this.dataset.pageExtra;" /></td>
+            <td width="8%" align="right">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td width="50%" align="center" class="super normal button disable_now" style="display: table-cell; border-right: none; border-top-right-radius: 0px; border-bottom-right-radius: 0px;"  >❮</td>
+                        <td width="50%" align="center" class="super normal_page_right button" style="display: table-cell; border-top-left-radius: 0px; border-bottom-left-radius: 0px;" data-href="/go/jobs?p=2" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Next Page" >❯</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</div>
+
+    <div id="TopicsNode">
+    
+    <div class="cell from_755757 t_1267867">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/lydia1366"><img src="https://cdn.v2ex.com/avatar/0f91/1721/755757_xlarge.png?m=1797746633" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lydia1366" data-uid="755757" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267867#reply4" class="topic-link" id="topic-link-1267867">海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/lydia1366">lydia1366</a></strong> &nbsp;•&nbsp; <span title="2026-12-27 17:12:54 +08:00">8h 6m ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/song100e">song100e</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1267867#reply4" class="count_livid">4</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_664687 t_1267984">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/justinX"><img src="https://cdn.v2ex.com/avatar/e2b5/06ca/664687_xlarge.png?m=1788761217" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="justinX" data-uid="664687" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267984#reply0" class="topic-link" id="topic-link-1267984">招聘： 
+AI BD 总监，
+硬件拓展总监（深圳），
+高级服务端（Go），做市系统后端（Go），
+高级安全， 
+链上数据开发， 
+EVM 交易路由， 
+C++低延迟交易系统， 
+C++交易系统专家/架构师。</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/justinX">justinX</a></strong> &nbsp;•&nbsp; <span title="2026-12-27 19:49:34 +08:00">5h 29m ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_397174 t_1267467">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/OrdinaryMan"><img src="https://cdn.v2ex.com/avatar/99b9/9f1d/397174_xlarge.png?m=1677898964" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="OrdinaryMan" data-uid="397174" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267467#reply3" class="topic-link" id="topic-link-1267467">[保定/北京-长城国际] 诚聘资深运维 | 5 年 + 经验 | 薪资 HR 面议</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/OrdinaryMan">OrdinaryMan</a></strong> &nbsp;•&nbsp; <span title="2026-12-27 12:50:34 +08:00">12h 28m ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/dorothyREN">dorothyREN</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1267467#reply3" class="count_livid">3</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_72936 t_1265782">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/277601502"><img src="https://cdn.v2ex.com/avatar/c266/9488/72936_xlarge.png?m=1790505506" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="277601502" data-uid="72936" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1265782#reply4" class="topic-link" id="topic-link-1265782">[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/277601502">277601502</a></strong> &nbsp;•&nbsp; <span title="2026-12-19 14:19:30 +08:00">8 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/277601502">277601502</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1265782#reply4" class="count_livid">4</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_194438 t_1267326">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/dengxuetan"><img src="https://cdn.v2ex.com/gravatar/6029880d7fdced29d2f6142f7d8929a8?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="dengxuetan" data-uid="194438" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267326#reply16" class="topic-link" id="topic-link-1267326">招聘 ERP 全栈工程师，薪资 15-20k，提供吃住</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/dengxuetan">dengxuetan</a></strong> &nbsp;•&nbsp; <span title="2026-12-25 22:10:19 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/erwin985211">erwin985211</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1267326#reply16" class="count_livid">16</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    <div class="cell from_45189 t_1267359">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/hwzhu"><img src="https://cdn.v2ex.com/avatar/9a2c/d762/45189_xlarge.png?m=1798106651" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="hwzhu" data-uid="45189" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267359#reply0" class="topic-link" id="topic-link-1267359">上海，招有经验的爬虫工程师，薪资 OPEN</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/hwzhu">hwzhu</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 18:13:02 +08:00">3 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_644630 t_1267350">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/stephen0668"><img src="https://cdn.v2ex.com/avatar/4578/e4bc/644630_large.png?m=1756282745" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="stephen0668" data-uid="644630" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267350#reply0" class="topic-link" id="topic-link-1267350">渗透测试工程师（广州）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/stephen0668">stephen0668</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 17:56:24 +08:00">3 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_1056 t_1267234">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/andyxinweimin"><img src="https://cdn.v2ex.com/avatar/4ca8/2782/1056_xlarge.png?m=1789131393" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="andyxinweimin" data-uid="1056" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267234#reply1" class="topic-link" id="topic-link-1267234">技术大佬看过来，这里有远程工作
+高级 Android 开发工程师（音视频 / 播放器方向）
+高级前端开发工程师（PWA / Web 播放器方向）
+高级 Flutter 开发工程师（多端 / 音视频方向）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/andyxinweimin">andyxinweimin</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 12:55:58 +08:00">3 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/whyrookie">whyrookie</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1267234#reply1" class="count_livid">1</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_669784 t_1267357">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Brand001"><img src="https://cdn.v2ex.com/avatar/4750/26af/669784_xlarge.png?m=1709200187" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Brand001" data-uid="669784" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267357#reply0" class="topic-link" id="topic-link-1267357">高级前端开发工程师（PWA / Web 播放器方向）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Brand001">Brand001</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 18:08:31 +08:00">3 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_669784 t_1267165">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Brand001"><img src="https://cdn.v2ex.com/avatar/4750/26af/669784_xlarge.png?m=1709200187" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Brand001" data-uid="669784" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267165#reply0" class="topic-link" id="topic-link-1267165">高级 Flutter 开发工程师， Android 开发工程师</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Brand001">Brand001</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 10:15:12 +08:00">3 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_201525 t_1266433">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/kalluwa"><img src="https://cdn.v2ex.com/gravatar/bee2612ab67dc9a1bbced03c8bc28648?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="kalluwa" data-uid="201525" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266433#reply0" class="topic-link" id="topic-link-1266433">[济南] FPGA 全职开发（位于新型研究型大学）(10~25k rmb/月)</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/kalluwa">kalluwa</a></strong> &nbsp;•&nbsp; <span title="2026-12-21 20:53:34 +08:00">6 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_572824 t_1266331">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/wlf2mydream"><img src="https://cdn.v2ex.com/gravatar/46169a55610b27057be3f9ceb2c406fc?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="wlf2mydream" data-uid="572824" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266331#reply0" class="topic-link" id="topic-link-1266331">上海游戏公司招游戏 sdk 经验的 Web 研发组长（研发技术平台）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/wlf2mydream">wlf2mydream</a></strong> &nbsp;•&nbsp; <span title="2026-12-21 15:31:15 +08:00">6 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    <div class="cell from_572824 t_1266303">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/wlf2mydream"><img src="https://cdn.v2ex.com/gravatar/46169a55610b27057be3f9ceb2c406fc?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="wlf2mydream" data-uid="572824" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266303#reply0" class="topic-link" id="topic-link-1266303">上海游戏公司招 系统运维专家（中间件方向）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/wlf2mydream">wlf2mydream</a></strong> &nbsp;•&nbsp; <span title="2026-12-21 14:31:58 +08:00">6 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_561199 t_1266279">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Luckyshot"><img src="https://cdn.v2ex.com/avatar/b22a/e570/561199_large.png?m=1793163122" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Luckyshot" data-uid="561199" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266279#reply0" class="topic-link" id="topic-link-1266279">[内推]20261221 渣打银行 广州 &amp; 天津 | 73 个在招岗位</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Luckyshot">Luckyshot</a></strong> &nbsp;<div class="badges"><div class="badge pro">PRO</div></div> &nbsp;•&nbsp; <span title="2026-12-21 13:24:29 +08:00">6 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_669784 t_1266850">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Brand001"><img src="https://cdn.v2ex.com/avatar/4750/26af/669784_xlarge.png?m=1709200187" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Brand001" data-uid="669784" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266850#reply0" class="topic-link" id="topic-link-1266850">影游商业化策划，高级产品经理</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Brand001">Brand001</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 10:13:46 +08:00">4 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_755757 t_1266050">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/lydia1366"><img src="https://cdn.v2ex.com/avatar/0f91/1721/755757_xlarge.png?m=1797746633" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lydia1366" data-uid="755757" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266050#reply23" class="topic-link" id="topic-link-1266050">日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/lydia1366">lydia1366</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 12:21:37 +08:00">4 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/a67793581">a67793581</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266050#reply23" class="count_livid">23</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_55646 t_1264981">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/gdiplus"><img src="https://cdn.v2ex.com/avatar/7eeb/15d6/55646_large.png?m=1793679752" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="gdiplus" data-uid="55646" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1264981#reply14" class="topic-link" id="topic-link-1264981">问一下，现在上 V2EX 还有应届生吗？</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/gdiplus">gdiplus</a></strong> &nbsp;•&nbsp; <span title="2026-12-25 10:38:03 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Clannad0708">Clannad0708</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1264981#reply14" class="count_livid">14</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_121572 t_1267126">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/loser7758"><img src="https://cdn.v2ex.com/avatar/0423/bead/121572_large.png?m=1772773719" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="loser7758" data-uid="121572" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267126#reply1" class="topic-link" id="topic-link-1267126">💎 高薪岗位精选 ｜ 32 个在招，全远程办公</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/loser7758">loser7758</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 23:27:52 +08:00">3 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/kevinGuoG">kevinGuoG</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1267126#reply1" class="count_livid">1</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_45253 t_1265950">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/rowena1225"><img src="https://cdn.v2ex.com/avatar/75c4/8976/45253_xlarge.png?m=1793157723" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="rowena1225" data-uid="45253" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1265950#reply4" class="topic-link" id="topic-link-1265950">[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/rowena1225">rowena1225</a></strong> &nbsp;•&nbsp; <span title="2026-12-26 17:15:47 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/rowena1225">rowena1225</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1265950#reply4" class="count_livid">4</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_521550 t_1265586">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/hebiandiaoyu"><img src="https://cdn.v2ex.com/gravatar/572aab71497b6705f1c0a5034bfbae55?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="hebiandiaoyu" data-uid="521550" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1265586#reply22" class="topic-link" id="topic-link-1265586">[内推][广州]星展科技海量岗位(前后端 BA 都有)内推</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/hebiandiaoyu">hebiandiaoyu</a></strong> &nbsp;•&nbsp; <span title="2026-12-21 11:02:41 +08:00">6 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/tttlh">tttlh</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1265586#reply22" class="count_livid">22</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    </div>
+    
+<div class="cell ps_container">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="92%" align="left"><a href="/go/jobs?p=1" class="page_current">1</a> &nbsp;<a href="/go/jobs?p=2" class="page_normal">2</a> &nbsp;<a href="/go/jobs?p=3" class="page_normal">3</a> &nbsp;<a href="/go/jobs?p=4" class="page_normal">4</a> &nbsp;<a href="/go/jobs?p=5" class="page_normal">5</a> &nbsp;<a href="/go/jobs?p=6" class="page_normal">6</a> &nbsp;<a href="/go/jobs?p=7" class="page_normal">7</a> &nbsp;<a href="/go/jobs?p=8" class="page_normal">8</a> &nbsp;<a href="/go/jobs?p=9" class="page_normal">9</a> &nbsp;<a href="/go/jobs?p=10" class="page_normal">10</a><span class="fade"> ... </span><a href="/go/jobs?p=3056" class="page_normal">3056</a> &nbsp; <input type="number" class="page_input" autocomplete="off" value="1" min="1" max="3056" data-page-base="/go/jobs" data-page-extra="" onkeydown="if (event.keyCode == 13) location.href = this.dataset.pageBase + '?p=' + encodeURIComponent(this.value) + this.dataset.pageExtra;" /></td>
+            <td width="8%" align="right">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td width="50%" align="center" class="super normal button disable_now" style="display: table-cell; border-right: none; border-top-right-radius: 0px; border-bottom-right-radius: 0px;"  >❮</td>
+                        <td width="50%" align="center" class="super normal_page_right button" style="display: table-cell; border-top-left-radius: 0px; border-bottom-left-radius: 0px;" data-href="/go/jobs?p=2" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Next Page" >❯</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</div>
+
+    <div class="cell flex-one-row gap10">
+        <span class="gray">Topics 1 to 20 of 61116</span>
+        <div class="spacer"></div>
+        <div>6579 people have favorited this node</div>
+        
+    </div>
+</div>
+
+
+
+            </div>
+            
+            
+        </div>
+        <div class="c"></div>
+        <div class="sep20"></div>
+    </div>
+    <div id="Bottom">
+        <div class="content">
+            <div class="inner">
+                <div class="sep10"></div>
+                    <div class="fr">
+                        <a href="https://www.digitalocean.com/?refcode=1b51f1a7651d" target="_blank"><div id="DigitalOcean"></div></a>
+                    </div>
+                    <strong><a href="/about" class="dark" target="_self">About</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help" class="dark" target="_self">Help</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/pro/about" class="dark" target="_self">Advertise</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help/api" class="dark" target="_self">API</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/faq" class="dark" target="_self">FAQ</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/privacy" class="dark" target="_self">Privacy</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/solana" class="dark" target="_self">Solana</a> &nbsp; <span class="snow">·</span> &nbsp; 1268 Online</strong> &nbsp; <span class="fade">Highest 6679</span> &nbsp; <span class="snow">·</span> &nbsp; <a href="/select/language" class="f11"><img src="/static/img/language.png?v=6a5cfa731dc71a3769f6daace6784739" width="16" align="absmiddle" id="ico-select-language" /> &nbsp; Select Language</a>
+                    <div class="sep20"></div>
+                    创意工作者们的社区
+                    <div class="sep5"></div>
+                    World is powered by solitude
+                    <div class="sep20"></div>
+                    <span class="small fade">VERSION: 3.9.8.5 · 5ms · <a href="/worldclock#utc">UTC 17:19</a> · <a href="/worldclock#pvg">PVG 01:19</a> · <a href="/worldclock#lax">LAX 09:19</a> · <a href="/worldclock#jfk">JFK 12:19</a><br />♥ Do have faith in what you're doing.</span>
+                <div class="sep10"></div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    
+    <script src="/b/i/v2.43.1.1798391953.n_skoBO0oqNIuTTsGRjJvg"></script>
+    
+
+    
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-11940834-2', 'v2ex.com');
+      ga('send', 'pageview');
+      
+ga('send', 'event', 'Node', 'list', 'jobs');
+
+
+    </script>
+    
+
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        attachCodeCopyButtons({ alwaysVisible: false, copiedMessage: "Copied to clipboard" });
+        
+        setupThemeSwitches();
+        setupInlineVideos();
+    });
+    </script>
+<button class="scroll-top" data-scroll="up" type="button"><span>❯<span></button>
+</body>
+</html>

@@ -1,0 +1,6 @@
+pypdf 6.21.4 holds absent PASS
+sample [0, 4, 0, 187.5, None, []]
+annual_low/high string vs number mismatches 48 after normalization 0
+skills 10 interval=0 hideOverlap=false
+scatter full extent 67 points
+PASS

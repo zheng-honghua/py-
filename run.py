@@ -22,10 +22,20 @@ def run(script, *args, check=True):
 def refresh():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     previous = ROOT / config["batch"]
-    regional = previous / config["regional_archive"]
     manifest = json.loads((previous / "capture_manifest.json").read_text(encoding="utf-8"))
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     target = AUDIT / "results" / f"{stamp}-expanded-hn-capture"
+    regional = AUDIT / "results" / f"{stamp}-regional-capture"
+    regions = run(SPIDER.with_name("spider_regions.py"), "--archive", regional, check=False)
+    if regions.returncode:
+        # An individual OCR mismatch is quarantined by build_verified_dataset.
+        result = regional / "test_summary.json"
+        if not result.exists():
+            regions.check_returncode()
+        report = json.loads(result.read_text(encoding="utf-8"))
+        if (regions.returncode != 1 or report["ocr_error"] or
+                any(not report["regions"][key]["rows"] for key in ("JP", "CA", "CN", "KR", "EU"))):
+            regions.check_returncode()
     capture = run(SPIDER, "--archive", target, "--months", *manifest["months_requested"],
                   "--minimum", manifest["minimum_records"], "--archive-only", check=False)
     summary_file = target / "test_summary.json"
@@ -37,7 +47,7 @@ def refresh():
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--collect", action="store_true", help="refresh and verify the Hacker News source snapshots")
+    parser.add_argument("--collect", action="store_true", help="refresh and verify HN and five regional sources")
     parser.add_argument("--web", action="store_true", help="serve the Flutter Web dashboard")
     parser.add_argument("--build-frontend", action="store_true", help="compile Flutter Web with the installed SDK")
     args = parser.parse_args()

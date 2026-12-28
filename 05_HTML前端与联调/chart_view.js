@@ -93,7 +93,7 @@ window.hiringChartView = (() => {
     const heat = configure(template, { bottom: 44 });
     heat.xAxis[0].data = months.slice();
     heat.yAxis[0].data = compact;
-    heat.series[0].label={show:months.length<=18,fontSize:11,
+    heat.series[0].label={show:months.length<=19,fontSize:11,
       rich:{light:{color:"#f3f7ff",fontSize:11},dark:{color:"#061530",fontSize:11}},
       formatter:({value})=>value[2]?"{"+(value[2]>heat.visualMap.max*.6?"dark":"light")+"|"+value[2]+"}":""};
     heat.series[0].data = matrix.flatMap((values, y) => values.map((count, x) => [x, y, count]));

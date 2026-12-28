@@ -1,0 +1,101 @@
+{
+  "regions": {
+    "JP": {
+      "rows": 23,
+      "annual_salary_rows": 15,
+      "regex_status": {
+        "PASS": 23
+      },
+      "ocr_status": {
+        "PASS": 23
+      },
+      "joint_status": {
+        "PASS": 23
+      },
+      "clean_status": {
+        "PASS": 23
+      }
+    },
+    "EU": {
+      "rows": 25,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 25
+      },
+      "ocr_status": {
+        "PASS": 25
+      },
+      "joint_status": {
+        "PASS": 25
+      },
+      "clean_status": {
+        "PASS": 25
+      }
+    },
+    "KR": {
+      "rows": 45,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 45
+      },
+      "ocr_status": {
+        "PASS": 45
+      },
+      "joint_status": {
+        "PASS": 45
+      },
+      "clean_status": {
+        "PASS": 45
+      }
+    },
+    "CN": {
+      "rows": 26,
+      "annual_salary_rows": 0,
+      "regex_status": {
+        "PASS": 26
+      },
+      "ocr_status": {
+        "PASS": 24,
+        "REVIEW": 2
+      },
+      "joint_status": {
+        "PASS": 24,
+        "REVIEW": 2
+      },
+      "clean_status": {
+        "PASS": 26
+      }
+    },
+    "CA": {
+      "rows": 25,
+      "annual_salary_rows": 9,
+      "regex_status": {
+        "PASS": 25
+      },
+      "ocr_status": {
+        "PASS": 25
+      },
+      "joint_status": {
+        "PASS": 25
+      },
+      "clean_status": {
+        "PASS": 25
+      }
+    }
+  },
+  "excluded_records_by_region": {
+    "JP": 37,
+    "EU": 275,
+    "KR": 622,
+    "CN": 54
+  },
+  "ocr_error": null,
+  "verified_at_utc": "2026-12-27T17:19:37+00:00",
+  "ocr_model_hashes": {
+    "deu": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d",
+    "kor": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "chi_sim": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+  },
+  "raw_csv_sha256": "dd15a77b9aa0ea50f20850a9fce0afc52179be9b21aa6cee513097b24a2e6c6e",
+  "clean_csv_sha256": "779a631249132ab0122b68fd24e3c2fe4d3fbc5794a8397dae8b37e5b45d77f6"
+}

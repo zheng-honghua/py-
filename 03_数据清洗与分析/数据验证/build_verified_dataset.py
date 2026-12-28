@@ -1,5 +1,6 @@
 """Publish only traceable records that pass the source and cleaning checks."""
 from argparse import ArgumentParser
+from review_december import CONTEXT_HOLDS
 from collections import Counter, defaultdict
 from pathlib import Path
 from shutil import copytree
@@ -44,7 +45,7 @@ def hn_rows(batch):
         if item is None:
             excluded["outside_technical_or_duplicate"] += 1
             continue
-        if row["逐条结论"] != "通过":
+        if row["逐条结论"] != "通过" or row["帖子ID"] in CONTEXT_HOLDS:
             excluded["technical_record_needs_review"] += 1
             continue
         selected.append({

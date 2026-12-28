@@ -136,6 +136,9 @@ def verified_payload(config):
             records["region"].value_counts().to_dict() != result["usable_by_region"]):
         raise ValueError("Dashboard group counts disagree with the verified export")
     hn = records[records["region"] == "HN"].rename(columns={"annual_mid": "salary_mid_usd"})
+    captured = pd.to_datetime(records["captured_at_utc"], utc=True).dt.tz_convert("Asia/Shanghai")
+    result["capture_start_cn"] = captured.min().isoformat()
+    result["capture_end_cn"] = captured.max().isoformat()
     payload = pack(hn)
     payload.update({
         "summary": result,

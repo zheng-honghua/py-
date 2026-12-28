@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "path_base": "20261227T171852Z-expanded-hn-capture",
+  "audit_code_sha256": "96124fafba256014c658aaf45b66d06e4d607bf23e5eea394a87e639516e7fa3",
+  "candidate_rows": 5868,
+  "released_rows": 5210,
+  "archived_nonrelease_rows": 658,
+  "verified_files": 216,
+  "evidence_error_rows": 0,
+  "historical_review_rows": 41,
+  "released_rows_with_salary": 577,
+  "archived_empty_ocr": 2,
+  "salary_independent_recalculation": [
+    {
+      "region": "CA",
+      "currency": "CAD",
+      "rows": 9,
+      "median": 100000.0
+    },
+    {
+      "region": "HN",
+      "currency": "USD",
+      "rows": 553,
+      "median": 186000.0
+    },
+    {
+      "region": "JP",
+      "currency": "JPY",
+      "rows": 15,
+      "median": 10000000.0
+    }
+  ]
+}

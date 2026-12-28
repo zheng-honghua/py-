@@ -1,0 +1,76 @@
+{
+  "run_at_utc": "2026-12-27T17:33:44+00:00",
+  "csv_rows": 5210,
+  "counts_by_region": {
+    "HN": 5068,
+    "JP": 23,
+    "EU": 25,
+    "KR": 45,
+    "CN": 24,
+    "CA": 25
+  },
+  "hn_counts_by_month": {
+    "2025-06": 319,
+    "2025-07": 295,
+    "2025-08": 272,
+    "2025-09": 276,
+    "2025-10": 303,
+    "2025-11": 343,
+    "2025-12": 329,
+    "2026-01": 227,
+    "2026-02": 353,
+    "2026-03": 288,
+    "2026-04": 295,
+    "2026-05": 278,
+    "2026-06": 272,
+    "2026-07": 225,
+    "2026-08": 183,
+    "2026-09": 219,
+    "2026-10": 217,
+    "2026-11": 189,
+    "2026-12": 185
+  },
+  "median_by_source_and_currency": [
+    {
+      "region": "CA",
+      "currency": "CAD",
+      "n": 9,
+      "median": 100000.0
+    },
+    {
+      "region": "HN",
+      "currency": "USD",
+      "n": 553,
+      "median": 186000.0
+    },
+    {
+      "region": "JP",
+      "currency": "JPY",
+      "n": 15,
+      "median": 10000000.0
+    }
+  ],
+  "pages": [
+    {
+      "page": "index.html",
+      "viewport_width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "index.html",
+      "viewport_width": 1120,
+      "status": "PASS"
+    },
+    {
+      "page": "05_HTML前端与联调/index.html",
+      "viewport_width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "05_HTML前端与联调/index.html",
+      "viewport_width": 1120,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

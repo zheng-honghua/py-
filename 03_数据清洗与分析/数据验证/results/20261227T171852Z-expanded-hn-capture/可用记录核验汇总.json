@@ -1,0 +1,99 @@
+{
+  "usable_total": 5210,
+  "usable_by_region": {
+    "HN": 5068,
+    "JP": 23,
+    "EU": 25,
+    "KR": 45,
+    "CN": 24,
+    "CA": 25
+  },
+  "hn_usable_by_month": {
+    "2025-06": 319,
+    "2025-07": 295,
+    "2025-08": 272,
+    "2025-09": 276,
+    "2025-10": 303,
+    "2025-11": 343,
+    "2025-12": 329,
+    "2026-01": 227,
+    "2026-02": 353,
+    "2026-03": 288,
+    "2026-04": 295,
+    "2026-05": 278,
+    "2026-06": 272,
+    "2026-07": 225,
+    "2026-08": 183,
+    "2026-09": 219,
+    "2026-10": 217,
+    "2026-11": 189,
+    "2026-12": 185
+  },
+  "salary_groups": [
+    {
+      "region": "CA",
+      "currency": "CAD",
+      "rows": 9,
+      "median": 100000.0
+    },
+    {
+      "region": "HN",
+      "currency": "USD",
+      "rows": 553,
+      "median": 186000.0
+    },
+    {
+      "region": "JP",
+      "currency": "JPY",
+      "rows": 15,
+      "median": 10000000.0
+    }
+  ],
+  "verified_evidence_files": 194,
+  "status": "PASS",
+  "minimum": 3000,
+  "hn_raw": 5724,
+  "hn_clean_candidates": 5105,
+  "hn_excluded": {
+    "outside_technical_or_duplicate": 619,
+    "technical_record_needs_review": 37
+  },
+  "regional_ledger_rows_excluded": 2,
+  "sources": {
+    "2026-12": "https://news.ycombinator.com/item?id=50716606",
+    "2025-06": "https://news.ycombinator.com/item?id=44159528",
+    "2025-07": "https://news.ycombinator.com/item?id=44434576",
+    "2025-08": "https://news.ycombinator.com/item?id=44757794",
+    "2025-09": "https://news.ycombinator.com/item?id=45093192",
+    "2025-10": "https://news.ycombinator.com/item?id=45438503",
+    "2025-11": "https://news.ycombinator.com/item?id=45800465",
+    "2025-12": "https://news.ycombinator.com/item?id=46108941",
+    "2026-01": "https://news.ycombinator.com/item?id=46466074",
+    "2026-02": "https://news.ycombinator.com/item?id=46857488",
+    "2026-03": "https://news.ycombinator.com/item?id=47219668",
+    "2026-04": "https://news.ycombinator.com/item?id=47601859",
+    "2026-05": "https://news.ycombinator.com/item?id=47975571",
+    "2026-06": "https://news.ycombinator.com/item?id=48357725",
+    "2026-07": "https://news.ycombinator.com/item?id=48747976",
+    "2026-08": "https://news.ycombinator.com/item?id=49156683",
+    "2026-09": "https://news.ycombinator.com/item?id=49522897",
+    "2026-10": "https://news.ycombinator.com/item?id=49922569",
+    "2026-11": "https://news.ycombinator.com/item?id=50338728"
+  },
+  "hn_source_modes": {
+    "regex": {
+      "PASS": 5722,
+      "FAIL": 2
+    },
+    "ocr": {
+      "PASS": 5718,
+      "REVIEW": 6
+    },
+    "combined": {
+      "PASS": 5718,
+      "FAIL": 2,
+      "REVIEW": 4
+    }
+  },
+  "records_sha256": "812d37b204bbff05593b04ee49b52f06b432298dab7112cf352442093219f483"
+}

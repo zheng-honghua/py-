@@ -1,6 +1,6 @@
 # AI 与技术岗位招聘市场洞察
 
-Python 数据分析与可视化课程项目，方向 A「区域就业市场与薪资竞争力分析」。新版看板收录 5,053 条通过核验的记录。样本覆盖 Hacker News 2025 年 6 月至 2026 年 11 月的 18 期招聘主题，以及日本、欧洲、韩国、中国和加拿大五个来源。看板分别展示 Hacker News 的月度趋势和五地区样本，本币薪资按来源展示。
+Python 数据分析与可视化课程项目，方向 A「区域就业市场与薪资竞争力分析」。新版看板收录 5,210 条通过核验的记录。样本覆盖 Hacker News 2025 年 6 月至 2026 年 12 月的 19 期招聘主题，以及日本、欧洲、韩国、中国和加拿大五个来源。看板分别展示 Hacker News 的月度趋势和五地区样本，本币薪资按来源展示。
 
 [大屏预览](./05_HTML前端与联调/看板预览.png) · [滚动版全览](./05_HTML前端与联调/网页实拍/全页.png) · [图表预览与接口说明 PDF](./04_Pyecharts图表/图表预览与接口说明.pdf) · [单张图表](./04_Pyecharts图表/图表预览/)
 
@@ -14,14 +14,14 @@ Flutter/Dart 管理筛选、分页、指标计算和图表联动。桌面版使�
 
 解压后双击根目录的 **index.html**。ECharts 和分析数据已随项目提供，可离线查看。保留五个目录及其相对位置。页面展示可用记录总数与六个来源的样本量，支持五地区岗位筛选、原帖跳转和 CSV 下载，并保留 Hacker News 的 8 张图表与月度回放。
 
-[可用记录 CSV](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录.csv) · [核验批次](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/) · [核验汇总](./03_数据清洗与分析/数据验证/results/20261202-expanded-hn-capture/可用记录核验汇总.json)
+[可用记录 CSV](./03_数据清洗与分析/数据验证/results/20261227T171852Z-expanded-hn-capture/可用记录.csv) · [核验批次](./03_数据清洗与分析/数据验证/results/20261227T171852Z-expanded-hn-capture/) · [核验汇总](./03_数据清洗与分析/数据验证/results/20261227T171852Z-expanded-hn-capture/可用记录核验汇总.json)
 
 ## 五人分工与提交
 
 | 成员 | 目录 | 主要工作和提交件 |
 | --- | --- | --- |
 | 01 | `01_项目统筹与答辩` | 选题、课程检查点、PDF 报告、立项和答辩 PPT、AI 协作记录、演示 MP4 |
-| 02 | `02_数据采集与溯源` | Requests + BeautifulSoup 爬虫、18 期原始一级帖、五地区快照、日志和字段字典 |
+| 02 | `02_数据采集与溯源` | Requests + BeautifulSoup 爬虫、19 期原始一级帖、五地区快照、日志和字段字典 |
 | 03 | `03_数据清洗与分析` | Pandas 清洗、正则提取、OCR 交叉验证、可用记录 CSV 和独立重算 |
 | 04 | `04_Pyecharts图表` | Pyecharts 图表配置、数据导出、图表口径和答辩代码要点 |
 | 05 | `05_HTML前端与联调` | Flutter Web、ECharts 交互图表、浏览器测试记录和看板截图 |
@@ -37,7 +37,7 @@ python -m pip install -r requirements.txt
 python run.py
 ```
 
-Windows PowerShell 使用 `py -m venv .venv` 和 `.\.venv\Scripts\Activate.ps1`。重建读取 `05_HTML前端与联调/verified_batch.json` 指向的已核验 CSV，检查文件哈希和各来源计数后重写 `data.js`。运行 `python run.py --collect` 会重新采集当前 18 期 Hacker News 主题，保留原有五地区快照，自动核验并在可用总量达到 3,000 时重建看板。HN 串行采集间隔至少 30 秒，18 期下载约需 9 分钟，另计 OCR 用时。报告、幻灯片和录屏使用上一版六期快照。
+Windows PowerShell 使用 `py -m venv .venv` 和 `.\.venv\Scripts\Activate.ps1`。重建读取 `05_HTML前端与联调/verified_batch.json` 指向的已核验 CSV，检查文件哈希和各来源计数后重写 `data.js`。运行 `python run.py --collect` 会重新采集当前 19 期 Hacker News 主题，并复采五地区快照，自动核验并在可用总量达到 3,000 时重建看板。HN 串行采集间隔至少 30 秒，19 期下载约需 9 分钟，另计 OCR 用时。报告、幻灯片和录屏同步本批数据。
 
 单独复采五地区可运行 `spider_regions.py`。要将新的 Hacker News 和五地区核验批次合并，运行 `build_verified_dataset.py` 并依次传入两份批次目录，再运行 `python run.py`。
 
@@ -63,6 +63,6 @@ Windows 同学先解压提交包，再在自己的成员目录中双击 **Window
 
 复采前安装项目依赖。有 Microsoft Edge 时可直接运行，亦可用 `python -m playwright install chromium` 安装浏览器。每次修改清洗和统计规则后，用对应的数据快照重跑核验。新版核验保留全部候选及待复核记录。只有通过正则、OCR、联合检查和清洗核验的记录进入可用 CSV 和看板。[核验说明、代码与结果](./03_数据清洗与分析/数据验证/README.md)
 
-## 提交前
+## 第六周定稿
 
-把压缩包文件名中的「待填写组号」替换成实际组号，并在成员 01 的分工登记表补上实名、学号与真实 Git 链接。课程平台的周度打卡和现场答辩由小组按实际安排完成。演示为 2 分 12 秒的字幕录屏。此工程采用离线交互路线。
+[报告、答辩和录屏](./01_项目统筹与答辩/第6周定稿/)使用同一批次。成员表保留姓名和学号填写栏。提交包内的演示视频为 2 分 12 秒无声录屏。

@@ -1,5 +1,6 @@
 """Audit the archived evidence behind every candidate and released record."""
 from argparse import ArgumentParser
+from review_december import CONTEXT_HOLDS
 from collections import Counter, defaultdict
 import csv
 from datetime import datetime, timezone
@@ -200,8 +201,8 @@ def audit(batch, regional):
                      text=row["OCR识别帖首"], score=row["帖首匹配分数"],
                      pay_image=row["薪资图"], pay_box=row["薪资裁剪坐标"], pay_digest=row["薪资图SHA256"],
                      pay_text=row["OCR识别薪资"], statuses=tuple(row[key] for key in hn_modes),
-                     context=row["独立语境复核状态"], reason=row["差异或风险说明"],
-                     expected_release=row["逐条结论"] == "通过", issues=issues,
+                     context="REVIEW" if post in CONTEXT_HOLDS else row["独立语境复核状态"], reason=CONTEXT_HOLDS.get(post, row["差异或风险说明"]),
+                     expected_release=row["逐条结论"] == "通过" and post not in CONTEXT_HOLDS, issues=issues,
                      currency="USD" if pay[2] else "", salary=pay, pay_evidence=row["薪资原文"])
 
     region_dir = batch / regional
@@ -280,8 +281,11 @@ def audit(batch, regional):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("batch", type=Path)
-    parser.add_argument("--regional", default="20261202T074948655040Z-regional-capture")
+    parser.add_argument("--regional", help="默认自动定位批次内唯一的地区存档")
     args = parser.parse_args()
+    if not args.regional:
+        (region_dir,) = args.batch.glob("*-regional-capture")
+        args.regional = region_dir.name
     batch = args.batch.resolve()
     out = batch / "随件证据审计" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     out.mkdir(parents=True)

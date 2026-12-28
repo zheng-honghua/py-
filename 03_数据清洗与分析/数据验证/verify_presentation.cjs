@@ -16,6 +16,16 @@ const path = require("node:path");
       page.on("pageerror",e=>errors.push(e.message));
       await page.goto(url);
       await page.waitForSelector("#trend-chart canvas");
+      // 从已由独立 CSV 核对脚本验证的明细重新汇总，不写死上次发布的数值。
+      const expected = await page.evaluate(()=>{
+        const {rows, regional_rows, modes}=window.HIRING_DATA;
+        const bins=[0,0,0,0,0,0,0];
+        for (const row of rows) if (row[3]!=null) bins[[100,150,200,250,300,350].filter(n=>row[3]>=n).length]++;
+        return {count:rows.length, bins, modes:modes.map((_,i)=>rows.filter(r=>r[2]===i).length),
+          sample:String(rows.filter(r=>r[0]===0&&r[1]===1).length),
+          pairs:rows.filter(r=>r[3]!=null&&r[4]!=null).length,
+          japan:Math.ceil(regional_rows.filter(r=>r.region==="JP").length/8)};
+      });
       const slide = () => page.locator("body").getAttribute("data-slide");
       const click = selector => page.locator(selector).click();
       const series = id => page.evaluate(id=>echarts.getInstanceByDom(document.getElementById(id+"-chart")).getOption().series[0],id);
@@ -40,26 +50,26 @@ const path = require("node:path");
       await click("#surface");
       await click("#trend-bar");
       assert.equal((await series("trend")).type,"bar");
-      assert.equal((await series("trend")).data.reduce((a,b)=>a+b),4913);
-      assert.deepEqual((await series("mode")).data.map(d=>d.value),[2208,919,1204,197,385]);
-      assert.deepEqual((await series("histogram")).data,[12,72,260,163,19,7,1]);
+      assert.equal((await series("trend")).data.reduce((a,b)=>a+b),expected.count);
+      assert.deepEqual((await series("mode")).data.map(d=>d.value),expected.modes);
+      assert.deepEqual((await series("histogram")).data,expected.bins);
       await click("#trend-line");
       await click("#hero-trend");
       assert.equal(await slide(),"hn-overview");
       assert.notEqual(await page.inputValue("#month"),"");
       await page.selectOption("#month","0");
       await page.selectOption("#category","1");
-      assert.equal(await page.innerText("#kpi-posts"),"14");
+      assert.equal(await page.innerText("#kpi-posts"),expected.sample);
       await click("#next");
       assert.equal(await slide(),"pay");
-      assert.equal(await page.innerText("#kpi-posts"),"14");
+      assert.equal(await page.innerText("#kpi-posts"),expected.sample);
       await click("#deck-clear");
-      await page.waitForFunction(()=>document.getElementById("kpi-posts").textContent==="4,913");
-      assert.equal((await series("scatter")).data.length,61);
+      await page.waitForFunction(n=>document.getElementById("kpi-posts").textContent===n,expected.count.toLocaleString("zh-CN"));
+      assert.equal((await series("scatter")).data.length,expected.pairs);
       await click("#next");
       await page.selectOption("#region","JP");
       await click("#region-next");
-      assert.equal(await page.innerText("#region-page"),"2 / 4");
+      assert.equal(await page.innerText("#region-page"),"2 / "+expected.japan);
       if(url.startsWith("http")){
         const [download]=await Promise.all([page.waitForEvent("download"),click("#records-download")]);
         assert.equal(download.suggestedFilename(),"可用记录.csv");

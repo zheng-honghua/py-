@@ -1,0 +1,2522 @@
+[
+  {
+    "post_id": "https://japan-dev.com/jobs/axelspace/axelspace-data-scientist--ml-engineer-3gjkk8",
+    "kind": "title",
+    "source_excerpt": "Data Scientist / ML Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "Data Scientist / ML Engineer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/axelspace/axelspace-data-scientist--ml-engineer-3gjkk8",
+    "kind": "pay",
+    "source_excerpt": "¥6M ~ ¥9M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "¥6M ~ ¥9M",
+    "confidence": 90
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/money-forward/money-forward-backend-developer-kotlinjava--spring-boot-money-forward-x-tokyo-3m0esq",
+    "kind": "title",
+    "source_excerpt": "Senior Backend Developer (Kotlin/Java + Spring Boot)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "Senior Backend Developer (Kotlin/Java + Spring Boot)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/money-forward/money-forward-backend-developer-kotlinjava--spring-boot-money-forward-x-tokyo-3m0esq",
+    "kind": "pay",
+    "source_excerpt": "¥7.9M ~ ¥11M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "¥7.9M ~ ¥11M",
+    "confidence": 86
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-data-engineer-eem93t",
+    "kind": "title",
+    "source_excerpt": "Data Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "Data Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-full-stack-engineer-fhcu7b",
+    "kind": "title",
+    "source_excerpt": "Full Stack Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      233,
+      1180,
+      280
+    ],
+    "ocr_text": "Full Stack Engineer",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-mlops-engineer-n1j371",
+    "kind": "title",
+    "source_excerpt": "MLOps Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      280,
+      1180,
+      326
+    ],
+    "ocr_text": "MLOps Engineer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-mlops-engineer-n1j371",
+    "kind": "pay",
+    "source_excerpt": "¥6M ~ ¥20M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      326,
+      1180,
+      373
+    ],
+    "ocr_text": "¥6M ~ ¥20M",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-full-stack-engineer-applications-for-robots-in-home-environments-ojdcs0",
+    "kind": "title",
+    "source_excerpt": "Full Stack Engineer (Applications for Robots in Home Environments)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      373,
+      1180,
+      420
+    ],
+    "ocr_text": "Full Stack Engineer (Applications for Robots in Home Environments)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-independent-contractorfull-stack-engineer-home-robot-applications-vtk5kc",
+    "kind": "title",
+    "source_excerpt": "【Independent Contractor】Full Stack Engineer (Home Robot Applications)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      420,
+      1180,
+      466
+    ],
+    "ocr_text": "[Independent Contractor] Full Stack Engineer (Home Robot Applications)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/paypay/paypay-full-stack-qa-engineer-b368wu",
+    "kind": "title",
+    "source_excerpt": "Full Stack QA Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      466,
+      1180,
+      513
+    ],
+    "ocr_text": "Full Stack QA Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-ai-hrai-cf02oa",
+    "kind": "title",
+    "source_excerpt": "Software Engineer – AI Product Development [AI HR Business]",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      513,
+      1180,
+      560
+    ],
+    "ocr_text": "Software Engineer — Al Product Development [Al HR Business]",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-ai-hrai-cf02oa",
+    "kind": "pay",
+    "source_excerpt": "¥6M ~ ¥8.52M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      560,
+      1180,
+      606
+    ],
+    "ocr_text": "¥6M ~ ¥8.52M",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-sre-bsjnp4",
+    "kind": "title",
+    "source_excerpt": "DevOps Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      606,
+      1180,
+      653
+    ],
+    "ocr_text": "DevOps Engineer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-sre-bsjnp4",
+    "kind": "pay",
+    "source_excerpt": "¥7M ~ ¥10M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      653,
+      1180,
+      700
+    ],
+    "ocr_text": "¥7M ~ ¥10M",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-exasecurityoffensive-security-engineer-a21iny",
+    "kind": "title",
+    "source_excerpt": "【ExaSecurity】Offensive Security Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      700,
+      1180,
+      746
+    ],
+    "ocr_text": "[ExaSecurity] Offensive Security Engineer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-exasecurityoffensive-security-engineer-a21iny",
+    "kind": "pay",
+    "source_excerpt": "¥9M ~ ¥14M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      746,
+      1180,
+      793
+    ],
+    "ocr_text": "¥9M ~ ¥14M",
+    "confidence": 85
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/telexistence/telexistence-robotics-software-engineer-motion-planning---logistics-division-ybj21p",
+    "kind": "title",
+    "source_excerpt": "Robotics Software Engineer, Motion Planning - Logistics Division",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      793,
+      1180,
+      840
+    ],
+    "ocr_text": "Robotics Software Engineer, Motion Planning - Logistics Division",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/telexistence/telexistence-robotics-software-engineer---motion-planning-mrnbzx",
+    "kind": "title",
+    "source_excerpt": "Robotics Software Engineer - Motion Planning",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      840,
+      1180,
+      886
+    ],
+    "ocr_text": "Robotics Software Engineer - Motion Planning",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer - Realtime and Personalization Team(2 Headcounts)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      886,
+      1180,
+      933
+    ],
+    "ocr_text": "Senior Software Engineer - Realtime and Personalization Team(2 Headcounts)",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc",
+    "kind": "pay",
+    "source_excerpt": "¥9.9M ~ ¥13.2M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      933,
+      1180,
+      980
+    ],
+    "ocr_text": "¥9.9M ~ ¥13.2M",
+    "confidence": 86
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer, Accounting Development Division, Tokyo",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      980,
+      1180,
+      1026
+    ],
+    "ocr_text": "Senior Software Engineer, Accounting Development Division, Tokyo",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb",
+    "kind": "pay",
+    "source_excerpt": "¥9M ~ ¥12M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1026,
+      1180,
+      1073
+    ],
+    "ocr_text": "¥9M ~ ¥12M",
+    "confidence": 86
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-python-lr0ht8",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer (Python/Web Dev) - HENNGE Access Control",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1073,
+      1180,
+      1120
+    ],
+    "ocr_text": "Senior Software Engineer (Python/Web Dev) - HENNGE Access Control",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-python-lr0ht8",
+    "kind": "pay",
+    "source_excerpt": "¥8.5M ~ ¥12.5M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1120,
+      1180,
+      1166
+    ],
+    "ocr_text": "¥8.5M ~ ¥12.5M",
+    "confidence": 87
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/dinii/dinii-senior-software-engineer-q41fc0",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1166,
+      1180,
+      1213
+    ],
+    "ocr_text": "Senior Software Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/dinii/dinii-senior-software-engineer-q41fc0",
+    "kind": "pay",
+    "source_excerpt": "¥9M ~ ¥15M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1213,
+      1180,
+      1260
+    ],
+    "ocr_text": "¥9M ~ ¥15M",
+    "confidence": 86
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/mujin/mujin-frontend-engineerandroid-heavy-react-secondary-68n4i2",
+    "kind": "title",
+    "source_excerpt": "Frontend Engineer (React Native)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1260,
+      1180,
+      1306
+    ],
+    "ocr_text": "Frontend Engineer (React Native)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/mujin/mujin-frontend-engineerandroid-heavy-react-secondary-68n4i2",
+    "kind": "pay",
+    "source_excerpt": "¥8M ~ ¥12M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1306,
+      1180,
+      1353
+    ],
+    "ocr_text": "¥8M ~ ¥12M",
+    "confidence": 87
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/eve-autonomy/eve-autonomy-autonomous-driving-software-engineer-autoware--ros--linux-ndk0cy",
+    "kind": "title",
+    "source_excerpt": "Autonomous Driving Software Engineer (Autoware / ROS / Linux)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1353,
+      1180,
+      1400
+    ],
+    "ocr_text": "Autonomous Driving Software Engineer (Autoware / ROS / Linux)",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/eve-autonomy/eve-autonomy-autonomous-driving-software-engineer-autoware--ros--linux-ndk0cy",
+    "kind": "pay",
+    "source_excerpt": "¥4.5M ~ ¥11M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1400,
+      1180,
+      1446
+    ],
+    "ocr_text": "¥4.5M ~ ¥11M",
+    "confidence": 81
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/metanomaly/metanomaly-fullstack-engineer-8zyf2x",
+    "kind": "title",
+    "source_excerpt": "Fullstack Engineer",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1446,
+      1180,
+      1493
+    ],
+    "ocr_text": "Fullstack Engineer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/estie/estie-qa-engineer--sdet-software-development-engineer-in-test-6sqcui",
+    "kind": "title",
+    "source_excerpt": "QA Engineer / SDET (Software Development Engineer in Test)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1493,
+      1180,
+      1540
+    ],
+    "ocr_text": "QA Engineer / SDET (Software Development Engineer in Test)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/estie/estie-qa-engineer--sdet-software-development-engineer-in-test-6sqcui",
+    "kind": "pay",
+    "source_excerpt": "¥6M ~ ¥10M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1540,
+      1180,
+      1586
+    ],
+    "ocr_text": "¥6M ~ ¥10M",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-senior-fullstack-engineer-generative-ai-product-team-em9t2k",
+    "kind": "title",
+    "source_excerpt": "Senior Fullstack Engineer (Generative AI Product team)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1586,
+      1180,
+      1633
+    ],
+    "ocr_text": "Senior Fullstack Engineer (Generative Al Product team)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-senior-fullstack-engineer-generative-ai-product-team-em9t2k",
+    "kind": "pay",
+    "source_excerpt": "¥8M ~ ¥13M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1633,
+      1180,
+      1680
+    ],
+    "ocr_text": "¥8M ~ ¥13M",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-sales-ai-agentfullstack-engineer-y4hu0x",
+    "kind": "title",
+    "source_excerpt": "Fullstack Engineer (Sales AI Agent Business)",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1680,
+      1180,
+      1726
+    ],
+    "ocr_text": "Fullstack Engineer (Sales Al Agent Business)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://japan-dev.com/jobs/exawizards/exawizards-sales-ai-agentfullstack-engineer-y4hu0x",
+    "kind": "pay",
+    "source_excerpt": "¥6.48M ~ ¥9M",
+    "screenshot": "screenshots/JP/JP-page-01-1.jpg",
+    "screenshot_sha256": "f631e3a63b65071aea11e4bc04e8b5d0864ee3dfe85ff2bb9de0d0f3b9efa22e",
+    "box": [
+      0,
+      1726,
+      1180,
+      1773
+    ],
+    "ocr_text": "¥6.48M ~ ¥9M",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-storage-virtualization-team-berlin-14979",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer (Storage Virtualization Team)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "Senior Software Engineer (Storage Virtualization Team)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+    "kind": "title",
+    "source_excerpt": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
+    "kind": "title",
+    "source_excerpt": "(Senior) ABAP Entwickler (m/w/d)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "(Senior) ABAP Entwickler (m/w/d)",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062",
+    "kind": "title",
+    "source_excerpt": "(Senior) ABAP HCM Developer (m/w/d)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "(Senior) ABAP HCM Developer (m/w/d)",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-staff-evaluation-data-analyst-agentic-search-london-431579",
+    "kind": "title",
+    "source_excerpt": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
+    "kind": "title",
+    "source_excerpt": "Security Engineer (Identity and Devices)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      233,
+      1180,
+      280
+    ],
+    "ocr_text": "Security Engineer (Identity and Devices)",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-trading-london-326744",
+    "kind": "title",
+    "source_excerpt": "Software Engineer Intern, Trading",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      280,
+      1180,
+      326
+    ],
+    "ocr_text": "Software Engineer Intern, Trading",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+    "kind": "title",
+    "source_excerpt": "Software Engineer Intern, Infrastructure",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      326,
+      1180,
+      373
+    ],
+    "ocr_text": "Software Engineer Intern, Infrastructure",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/arq/lead-software-engineerjava-london-469715",
+    "kind": "title",
+    "source_excerpt": "Lead Software Engineer(Java)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      373,
+      1180,
+      420
+    ],
+    "ocr_text": "Lead Software Engineer(Java)",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-java-london-270490",
+    "kind": "title",
+    "source_excerpt": "Senior Software Engineer (Java)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      420,
+      1180,
+      466
+    ],
+    "ocr_text": "Senior Software Engineer (Java)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
+    "kind": "title",
+    "source_excerpt": "Software Engineer (Java)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      466,
+      1180,
+      513
+    ],
+    "ocr_text": "Software Engineer (Java)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/arq/security-engineer-generalist-london-93124",
+    "kind": "title",
+    "source_excerpt": "Security Engineer | Generalist",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      513,
+      1180,
+      560
+    ],
+    "ocr_text": "Security Engineer | Generalist",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.co.uk/jobs/companies/cclfg/data-analyst-london-332921",
+    "kind": "title",
+    "source_excerpt": "Data Analyst",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      560,
+      1180,
+      606
+    ],
+    "ocr_text": "Data Analyst",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+    "kind": "title",
+    "source_excerpt": "Senior Application Security Engineer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      606,
+      1180,
+      653
+    ],
+    "ocr_text": "Senior Application Security Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.fr/jobs/companies/linkup/machine-learning-engineer-paris-352114",
+    "kind": "title",
+    "source_excerpt": "Machine Learning Engineer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      653,
+      1180,
+      700
+    ],
+    "ocr_text": "Machine Learning Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
+    "kind": "title",
+    "source_excerpt": "Senior Full Stack Engineer | AI & Security",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      700,
+      1180,
+      746
+    ],
+    "ocr_text": "Senior Full Stack Engineer | Al & Security",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+    "kind": "title",
+    "source_excerpt": "Full Stack Software Engineer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      746,
+      1180,
+      793
+    ],
+    "ocr_text": "Full Stack Software Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-308479",
+    "kind": "title",
+    "source_excerpt": "Senior .NET Developer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      793,
+      1180,
+      840
+    ],
+    "ocr_text": "Senior .NET Developer",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-developer-performance-focused-zurich-186972",
+    "kind": "title",
+    "source_excerpt": "Senior Java Developer (Performance Focused)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      840,
+      1180,
+      886
+    ],
+    "ocr_text": "Senior Java Developer (Performance Focused)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-avaloq-credit-developer-basel-62131",
+    "kind": "title",
+    "source_excerpt": "Senior Avaloq Credit Developer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      886,
+      1180,
+      933
+    ],
+    "ocr_text": "Senior Avalog Credit Developer",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-53400",
+    "kind": "title",
+    "source_excerpt": "Software Project Manager (Warehouse Management)",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      933,
+      1180,
+      980
+    ],
+    "ocr_text": "Software Project Manager (Warehouse Management)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-product-analyst-data-scientist-amsterdam-178256",
+    "kind": "title",
+    "source_excerpt": "Senior Product Analyst / Data Scientist",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      980,
+      1180,
+      1026
+    ],
+    "ocr_text": "Senior Product Analyst / Data Scientist",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/senior-php-backend-developer-zoetermeer-357604",
+    "kind": "title",
+    "source_excerpt": "Senior PHP Backend Developer",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      1026,
+      1180,
+      1073
+    ],
+    "ocr_text": "Senior PHP Backend Developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
+    "kind": "title",
+    "source_excerpt": "Manager Customer Data Engineering – Change & IT Customer Services",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      1073,
+      1180,
+      1120
+    ],
+    "ocr_text": "Manager Customer Data Engineering — Change & IT Customer Services",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
+    "kind": "title",
+    "source_excerpt": "Senior Frontend Engineer / Technical Lead",
+    "screenshot": "screenshots/EU/EU-page-01-1.jpg",
+    "screenshot_sha256": "74c80c1af9e11095ba05a6cbc317be8ded53c63a415546cd5af76090416578c8",
+    "box": [
+      0,
+      1120,
+      1180,
+      1166
+    ],
+    "ocr_text": "Senior Frontend Engineer / Technical Lead",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8287891",
+    "kind": "title",
+    "source_excerpt": "[쿠팡] 물류부동산 개발 및 투자 전문가 채용",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "[쿠팡] 물류부동산 개발 및 투자 전문가 채용",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8138484",
+    "kind": "title",
+    "source_excerpt": "[쿠팡풀필먼트서비스] 설비 신뢰성 엔지니어 리드",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "[쿠팡풀필먼트서비스] 설비 신뢰성 엔지니어 리드",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8428864",
+    "kind": "title",
+    "source_excerpt": "[쿠팡로지스틱스서비스] 서브허브 물류 자동화 설비보전 엔지니어 모집",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "[쿠팡로지스틱스서비스] 서브허브 물류 자동화 설비보전 엔지니어 모집",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8376985",
+    "kind": "title",
+    "source_excerpt": "[쿠팡풀필먼트서비스] Architecture Engineer (건축 엔지니어)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "[쿠팡풀필먼트서비스] Architecture Engineer (건축 엔지니어)",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8381980",
+    "kind": "title",
+    "source_excerpt": "[CFN] Staff Data Scientist (Credit Strategy)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "[CFN] Staff Data Scientist (Credit Strategy)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8344995",
+    "kind": "title",
+    "source_excerpt": "[Coupang Pay] 핀테크 사업개발 담당자 (Fintech Business Development 1)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      233,
+      1180,
+      280
+    ],
+    "ocr_text": "[Coupang Pay] 핀테크 사업개발 담당자 (Fintech Business Development 1)",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8222485",
+    "kind": "title",
+    "source_excerpt": "[Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      280,
+      1180,
+      326
+    ],
+    "ocr_text": "[Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8260755",
+    "kind": "title",
+    "source_excerpt": "[Coupang Pay] Staff Data Analyst",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      326,
+      1180,
+      373
+    ],
+    "ocr_text": "[Coupang Pay] Staff Data Analyst",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8420251",
+    "kind": "title",
+    "source_excerpt": "Director, Backend Engineering (Rocket Pay)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      373,
+      1180,
+      420
+    ],
+    "ocr_text": "Director, Backend Engineering (Rocket Pay)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8184692",
+    "kind": "title",
+    "source_excerpt": "[쿠팡풀필먼트서비스] HVAC (냉난방공조) 설계 엔지니어",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      420,
+      1180,
+      466
+    ],
+    "ocr_text": "[쿠팡풀필먼트서비스] HVAC (냉난방공조) 설계 엔지니어",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8146685",
+    "kind": "title",
+    "source_excerpt": "Senior Back-end Engineer (Developer Experience)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      466,
+      1180,
+      513
+    ],
+    "ocr_text": "Senior Back-end Engineer (Developer Experience)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8500057",
+    "kind": "title",
+    "source_excerpt": "Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      513,
+      1180,
+      560
+    ],
+    "ocr_text": "Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8500265",
+    "kind": "title",
+    "source_excerpt": "Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      560,
+      1180,
+      606
+    ],
+    "ocr_text": "Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8508626",
+    "kind": "title",
+    "source_excerpt": "Senior Data Analyst (Analytics Team) - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      606,
+      1180,
+      653
+    ],
+    "ocr_text": "Senior Data Analyst (Analytics Team) - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8418448",
+    "kind": "title",
+    "source_excerpt": "Senior, Data Analyst (Coupang Ads-Ads Insights)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      653,
+      1180,
+      700
+    ],
+    "ocr_text": "Senior, Data Analyst (Coupang Ads-Ads Insights)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8466204",
+    "kind": "title",
+    "source_excerpt": "Senior Staff Back-end Engineer (AI Security Engineering)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      700,
+      1180,
+      746
+    ],
+    "ocr_text": "Senior Staff Back-end Engineer (Al Security Engineering)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
+    "kind": "title",
+    "source_excerpt": "Senior Staff Data Scientist",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      746,
+      1180,
+      793
+    ],
+    "ocr_text": "Senior Staff Data Scientist",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+    "kind": "title",
+    "source_excerpt": "Senior Staff Data Scientist",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      793,
+      1180,
+      840
+    ],
+    "ocr_text": "Senior Staff Data Scientist",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8146344",
+    "kind": "title",
+    "source_excerpt": "Senior Staff, Machine Learning Engineer (Coupang Eats Search)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      840,
+      1180,
+      886
+    ],
+    "ocr_text": "Senior Staff, Machine Learning Engineer (Coupang Eats Search)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8239014",
+    "kind": "title",
+    "source_excerpt": "Senior Staff security engineer",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      886,
+      1180,
+      933
+    ],
+    "ocr_text": "Senior Staff security engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8124210",
+    "kind": "title",
+    "source_excerpt": "Senior Staff, Security Engineer",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      933,
+      1180,
+      980
+    ],
+    "ocr_text": "Senior Staff, Security Engineer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8203471",
+    "kind": "title",
+    "source_excerpt": "Senior Staff Security Engineer, Mobile Security (Digital Trust)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      980,
+      1180,
+      1026
+    ],
+    "ocr_text": "Senior Staff Security Engineer, Mobile Security (Digital Trust)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8497393",
+    "kind": "title",
+    "source_excerpt": "Sr. Director, Machine Learning Engineering",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1026,
+      1180,
+      1073
+    ],
+    "ocr_text": "Sr. Director, Machine Learning Engineering",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8130040",
+    "kind": "title",
+    "source_excerpt": "Sr. Staff, Machine Learning Engineer (Search & Discovery)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1073,
+      1180,
+      1120
+    ],
+    "ocr_text": "Sr. Staff, Machine Learning Engineer (Search & Discovery)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8416015",
+    "kind": "title",
+    "source_excerpt": "Sr. Staff Security Engineer (IAM)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1120,
+      1180,
+      1166
+    ],
+    "ocr_text": "Sr. Staff Security Engineer (IAM)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8302736",
+    "kind": "title",
+    "source_excerpt": "Staff Backend Engineer (Fintech Data Platform)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1166,
+      1180,
+      1213
+    ],
+    "ocr_text": "Staff Backend Engineer (Fintech Data Platform)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8445107",
+    "kind": "title",
+    "source_excerpt": "Staff Backend Engineer (GST Product Engineering)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1213,
+      1180,
+      1260
+    ],
+    "ocr_text": "Staff Backend Engineer (GST Product Engineering)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8394940",
+    "kind": "title",
+    "source_excerpt": "Staff, Backend Engineer (Monetization) - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1260,
+      1180,
+      1306
+    ],
+    "ocr_text": "Staff, Backend Engineer (Monetization) - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8354858",
+    "kind": "title",
+    "source_excerpt": "Staff, Data Analyst (Analytics Team) - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1306,
+      1180,
+      1353
+    ],
+    "ocr_text": "Staff, Data Analyst (Analytics Team) - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8027805",
+    "kind": "title",
+    "source_excerpt": "Staff Data Analyst (Coupang Eats)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1353,
+      1180,
+      1400
+    ],
+    "ocr_text": "Staff Data Analyst (Coupang Eats)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8461778",
+    "kind": "title",
+    "source_excerpt": "Staff Data Scientist (Eats AI & Automation)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1400,
+      1180,
+      1446
+    ],
+    "ocr_text": "Staff Data Scientist (Eats Al & Automation)",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8273424",
+    "kind": "title",
+    "source_excerpt": "Staff Data Scientist - Fraud Strategy",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1446,
+      1180,
+      1493
+    ],
+    "ocr_text": "Staff Data Scientist - Fraud Strategy",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8441015",
+    "kind": "title",
+    "source_excerpt": "Staff Data Scientist (Growth Marketing)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1493,
+      1180,
+      1540
+    ],
+    "ocr_text": "Staff Data Scientist (Growth Marketing)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8486844",
+    "kind": "title",
+    "source_excerpt": "Staff Data Scientist, Product Analytics",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1540,
+      1180,
+      1586
+    ],
+    "ocr_text": "Staff Data Scientist, Product Analytics",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8491763",
+    "kind": "title",
+    "source_excerpt": "Staff, Machine Learning Engineer - Coupang Play",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1586,
+      1180,
+      1633
+    ],
+    "ocr_text": "Staff, Machine Learning Engineer - Coupang Play",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8130045",
+    "kind": "title",
+    "source_excerpt": "Staff, Machine Learning Engineer (Search & Discovery)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1633,
+      1180,
+      1680
+    ],
+    "ocr_text": "Staff, Machine Learning Engineer (Search & Discovery)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8222444",
+    "kind": "title",
+    "source_excerpt": "Staff, Security Engineer (Authentication & Access)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1680,
+      1180,
+      1726
+    ],
+    "ocr_text": "Staff, Security Engineer (Authentication & Access)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8163725",
+    "kind": "title",
+    "source_excerpt": "Staff Security Engineer (Continuous Threat Exposure Management)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1726,
+      1180,
+      1773
+    ],
+    "ocr_text": "Staff Security Engineer (Continuous Threat Exposure Management)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=7948448",
+    "kind": "title",
+    "source_excerpt": "Staff Security Engineer (Global Operation & Transportation)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1773,
+      1180,
+      1820
+    ],
+    "ocr_text": "Staff Security Engineer (Global Operation & Transportation)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8158581",
+    "kind": "title",
+    "source_excerpt": "Staff Security Engineer (Information Security CFS, CLS, CES and DDnayo)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1820,
+      1180,
+      1866
+    ],
+    "ocr_text": "Staff Security Engineer (Information Security CFS, CLS, CES and DDnayo)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8418381",
+    "kind": "title",
+    "source_excerpt": "Staff Security Engineer (Platform Security)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1866,
+      1180,
+      1913
+    ],
+    "ocr_text": "Staff Security Engineer (Platform Security)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8376991",
+    "kind": "title",
+    "source_excerpt": "Staff Security Engineer (Vendor Security Assurance)",
+    "screenshot": "screenshots/KR/KR-page-01-1.jpg",
+    "screenshot_sha256": "42893fb97c829557525896cd999f6f9a22c698bdd3ee9b44a506467d56b8a371",
+    "box": [
+      0,
+      1913,
+      1180,
+      1960
+    ],
+    "ocr_text": "Staff Security Engineer (Vendor Security Assurance)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8382373",
+    "kind": "title",
+    "source_excerpt": "Staff Software Engineer, AI Platform (GenAI & Agent Infrastructure)",
+    "screenshot": "screenshots/KR/KR-page-01-2.jpg",
+    "screenshot_sha256": "aafec08254999d3cc1d9f36d7f83dc5da568a6ac1f18c7dde4da477dc7425298",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "Staff Software Engineer, Al Platform (GenAl & Agent Infrastructure)",
+    "confidence": 90
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8012236",
+    "kind": "title",
+    "source_excerpt": "Staff~Sr. Staff, Machine Learning Engineer (Ads Engineering)",
+    "screenshot": "screenshots/KR/KR-page-01-2.jpg",
+    "screenshot_sha256": "aafec08254999d3cc1d9f36d7f83dc5da568a6ac1f18c7dde4da477dc7425298",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "Staff~Sr. Staff, Machine Learning Engineer (Ads Engineering)",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.coupang.jobs/en/jobs/?gh_jid=8352092",
+    "kind": "title",
+    "source_excerpt": "Vulnerability Management Lead / Senior Staff Security Engineer",
+    "screenshot": "screenshots/KR/KR-page-01-2.jpg",
+    "screenshot_sha256": "aafec08254999d3cc1d9f36d7f83dc5da568a6ac1f18c7dde4da477dc7425298",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "Vulnerability Management Lead / Senior Staff Security Engineer",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1267984",
+    "kind": "title",
+    "source_excerpt": "招聘: AI BD 总监, 硬件拓展总监(深圳), 高级服务端(Go),做市系统后端(Go), 高级安全, 链上数据开发, EVM 交易路由, C++低延迟交易系统, C++交易系统专家/架构师。",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      0,
+      1180,
+      78
+    ],
+    "ocr_text": "招聘: Al BD 总监, 硬件拓展总监(深圳), 高级服务端(Go),做市系统后端(Go), 高级安全, 链上数据开发, EVM 交\nABH, C++低延迟交易系统, C++交易系统专家/架构师。",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1267359",
+    "kind": "title",
+    "source_excerpt": "上海,招有经验的爬虫工程师,薪资 OPEN",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      78,
+      1180,
+      125
+    ],
+    "ocr_text": "E38, 3875 23S HME BT FI, HZ OPEN",
+    "confidence": 37
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1267350",
+    "kind": "title",
+    "source_excerpt": "渗透测试工程师(广州)",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      125,
+      1180,
+      171
+    ],
+    "ocr_text": "渗透测试工程师(广州)",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1266331",
+    "kind": "title",
+    "source_excerpt": "上海游戏公司招游戏 sdk 经验的 Web 研发组长(研发技术平台)",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      171,
+      1180,
+      218
+    ],
+    "ocr_text": "上海游戏公司招游戏 sdk 经验的 Web 研发组长(研发技术平台)",
+    "confidence": 90
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265950",
+    "kind": "title",
+    "source_excerpt": "[南京] SHEIN 内推:算法、 Java 后台、安全、数据/数仓、架构等, 20-90k。12.19 更新",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      218,
+      1180,
+      265
+    ],
+    "ocr_text": "[南京] SHEIN 内推算法、 Java 后台、安全、数据/数仓、架构等, 20-90k。12.19 更新",
+    "confidence": 89
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265586",
+    "kind": "title",
+    "source_excerpt": "[内推][广州]星展科技海量岗位(前后端 BA 都有)内推",
+    "screenshot": "screenshots/CN/CN-page-01-1.jpg",
+    "screenshot_sha256": "8d15acdb1dc1ab4d8f80583807fcd33cb7b7ce73efe91537eb1b9a63d2ec7e20",
+    "box": [
+      0,
+      265,
+      1180,
+      311
+    ],
+    "ocr_text": "[内推][广州]星展科技海量岗位(前后端 BA 都有)内推",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265658",
+    "kind": "title",
+    "source_excerpt": "[上海] YASO(A 轮外企)招产品工程师 Product Engineer(AI Agent / 全栈)30-40K·13 薪",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "[上海] YASO(A 轮外企)招产品工程师 Product Engineer(Al Agent / 全栈)30-40K.13 薪",
+    "confidence": 87
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265829",
+    "kind": "title",
+    "source_excerpt": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师(DBA)",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师(DBA)",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1264922",
+    "kind": "title",
+    "source_excerpt": "[杭州余杭] 招聘 1 个 全栈开发工程师 经验要求 5 年左右",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "[杭州余杭] 招聘 1 个 全栈开发工程师 经验要求 5 年左右",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265254",
+    "kind": "title",
+    "source_excerpt": "[北京五道口] AI 公司求运维 SRE",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "[北京五道口] Al 公司求运维 SRE",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265522",
+    "kind": "title",
+    "source_excerpt": "北京拿过结果的 ai 营销平台产品公司,技术岗位 hc,ai agent;后端开发;技术负责人。",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "北京拿过结果的 ai 营销平台产品公司,技术岗位 hc,ai agent;后端开发;技术负责人。",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265512",
+    "kind": "title",
+    "source_excerpt": "[杭州/北京]字节安全社招内推:业务安全技术专家、资深安全攻防工程师、数据隐私合规专家 BP",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      233,
+      1180,
+      280
+    ],
+    "ocr_text": "[杭州/北京]字节安全社招内推:业务安全技术专家、资深安全攻防工程师、数据隐私合规专家 BP",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1260075",
+    "kind": "title",
+    "source_excerpt": "[北京/上海/深圳/西安/南京][地瓜机器人] 热招安全渗透工程师/芯片架构/AI 编译器/SoC 系统软件等 24 岗,无偿内推",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      280,
+      1180,
+      358
+    ],
+    "ocr_text": "[北京/上海/深圳/西安/南京[地瓜机器人] 热招安全渗透工程师/必片架构/Al 编译器/SoC 系统软件等 24 岗,无偿\n内推",
+    "confidence": 89
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1265202",
+    "kind": "title",
+    "source_excerpt": "武汉招聘|我们团队 100% AI Coding,寻找真正懂产品、能独立交付的工程师",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      358,
+      1180,
+      405
+    ],
+    "ocr_text": "武汉招聘|我们团队 100% Al Coding,寻找真正懂产品、能独立交付的工程师",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1264853",
+    "kind": "title",
+    "source_excerpt": "[内推]坐标北京,有一个前端的 HC",
+    "screenshot": "screenshots/CN/CN-page-02-1.jpg",
+    "screenshot_sha256": "35362dfa4f6d19c3d926c0257b90961aa8d83fd890aae8466d71362999fcff50",
+    "box": [
+      0,
+      405,
+      1180,
+      451
+    ],
+    "ocr_text": "[内推|坐标北京,有一个前端的 HC",
+    "confidence": 85
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1264518",
+    "kind": "title",
+    "source_excerpt": "重庆新能源车企招人-座舱系统开发/CICD 集成/测试都有",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "重庆新能源车企招人-座舱系统开发/CICD 集成/测试都有",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1263989",
+    "kind": "title",
+    "source_excerpt": "[北京][头部量化私募] C++ 系统工程师 & 数据架构师",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "[北京][头部量化私募] C++ 系统工程师 & 数据架构师",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1266733",
+    "kind": "title",
+    "source_excerpt": "招聘: AI BD Director 硬件拓展总监(深圳)高级服务端(Go)做市系统后端(Go),头部互联网大厂也可 高级安全 链上数据开发 EVM 交易路由 C++低延迟交易系统 C++交易系统专家",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      93,
+      1180,
+      171
+    ],
+    "ocr_text": "招聘: Al BD Director 硬件拓展总监(深圳)高级服务端(Go)做市系统后端(Go),头部互联网大厂也可 高级安全 链\n上数据开发 EVM 交易路由 C++低延迟交易系统 C++交易系统专家",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1263506",
+    "kind": "title",
+    "source_excerpt": "内推 | Oracle/ Java 软件开发工程师 | 苏州",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      171,
+      1180,
+      218
+    ],
+    "ocr_text": "内推 | Oracle/ Java 软件开发工程师 | 苏州",
+    "confidence": 93
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1263127",
+    "kind": "title",
+    "source_excerpt": "北京急寻|AlAgent 研发 tech lead",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      218,
+      1180,
+      265
+    ],
+    "ocr_text": "北京急寻|AlAgent 研发 tech lead",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1263110",
+    "kind": "title",
+    "source_excerpt": "[招聘:base 广州/清远] 半导体设备零部件领域|嵌入式开发、硬件电子、 Python 开发...",
+    "screenshot": "screenshots/CN/CN-page-03-1.jpg",
+    "screenshot_sha256": "1e65e141ce9c79633e76aad252995cff77bb2592f10c330878083325bbb93fbd",
+    "box": [
+      0,
+      265,
+      1180,
+      311
+    ],
+    "ocr_text": "[招聘:base 广州/清远] 半导体设备零部件领域|庶入式开发、硬件电子、 Python 开发…",
+    "confidence": 89
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1263226",
+    "kind": "title",
+    "source_excerpt": "[招聘|base 上海] Agent 全栈工程师 & AI 产品经理",
+    "screenshot": "screenshots/CN/CN-page-04-1.jpg",
+    "screenshot_sha256": "87ba75473553193f927946fcbaaa5e04a5e174fa2c89d992ff51dd7d6814ea13",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "[招聘|base 上海] Agent 全栈工程师 & Al 产品经理",
+    "confidence": 92
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1262493",
+    "kind": "title",
+    "source_excerpt": "##[长沙招聘] 帮朋友公司招聘一名资深音频算法专家",
+    "screenshot": "screenshots/CN/CN-page-04-1.jpg",
+    "screenshot_sha256": "87ba75473553193f927946fcbaaa5e04a5e174fa2c89d992ff51dd7d6814ea13",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "ALKIRE] 帮朋友公司招聘一名资深音频算法专家",
+    "confidence": 88
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1262280",
+    "kind": "title",
+    "source_excerpt": "[上海|北京可远程+短期出差] 招聘 AI Infra 工程师|百卡 GPU 集群 / 分布式训练 / RL Infra",
+    "screenshot": "screenshots/CN/CN-page-04-1.jpg",
+    "screenshot_sha256": "87ba75473553193f927946fcbaaa5e04a5e174fa2c89d992ff51dd7d6814ea13",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "[上海|北京可远程+短期出差] 招聘 Al Infra 工程师|百卡 GPU 集群 / 分布式训练 / RL Infra",
+    "confidence": 89
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1262081",
+    "kind": "title",
+    "source_excerpt": "全栈开发[有 Java 经验],base 长沙",
+    "screenshot": "screenshots/CN/CN-page-04-1.jpg",
+    "screenshot_sha256": "87ba75473553193f927946fcbaaa5e04a5e174fa2c89d992ff51dd7d6814ea13",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "全栈开发[有 Java 经验],base 长沙",
+    "confidence": 91
+  },
+  {
+    "post_id": "https://www.v2ex.com/t/1262120",
+    "kind": "title",
+    "source_excerpt": "字节 | 海外支付产品高级研发工程师 [杭州]",
+    "screenshot": "screenshots/CN/CN-page-04-1.jpg",
+    "screenshot_sha256": "87ba75473553193f927946fcbaaa5e04a5e174fa2c89d992ff51dd7d6814ea13",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "字节 | 海外支付产品高级研发工程师 [杭州]",
+    "confidence": 94
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977055",
+    "kind": "title",
+    "source_excerpt": "developer, software",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      0,
+      1180,
+      46
+    ],
+    "ocr_text": "developer, software",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987008",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      46,
+      1180,
+      93
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50921564",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      93,
+      1180,
+      140
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50960426",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      140,
+      1180,
+      186
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969037",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      186,
+      1180,
+      233
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50984890",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      233,
+      1180,
+      280
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50906388",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      280,
+      1180,
+      326
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977308",
+    "kind": "title",
+    "source_excerpt": "developer, software",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      326,
+      1180,
+      373
+    ],
+    "ocr_text": "developer, software",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977308",
+    "kind": "pay",
+    "source_excerpt": "$89,700.00 to $122,460.00 annually (to be negotiated)",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      373,
+      1180,
+      420
+    ],
+    "ocr_text": "$89,700.00 to $122,460.00 annually (to be negotiated)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972120",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      420,
+      1180,
+      466
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50983561",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      466,
+      1180,
+      513
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50983561",
+    "kind": "pay",
+    "source_excerpt": "$180,000.00 to $320,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      513,
+      1180,
+      560
+    ],
+    "ocr_text": "$180,000.00 to $320,000.00 annually",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937633",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      560,
+      1180,
+      606
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990861",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      606,
+      1180,
+      653
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973985",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      653,
+      1180,
+      700
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50885723",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      700,
+      1180,
+      746
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980515",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      746,
+      1180,
+      793
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975935",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      793,
+      1180,
+      840
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975935",
+    "kind": "pay",
+    "source_excerpt": "$70,000.00 to $80,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      840,
+      1180,
+      886
+    ],
+    "ocr_text": "$70,000.00 to $80,000.00 annually",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973583",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      886,
+      1180,
+      933
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973583",
+    "kind": "pay",
+    "source_excerpt": "$90,000.00 to $110,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      933,
+      1180,
+      980
+    ],
+    "ocr_text": "$90,000.00 to $110,000.00 annually",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50970309",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      980,
+      1180,
+      1026
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50970309",
+    "kind": "pay",
+    "source_excerpt": "$90,000.00 to $110,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1026,
+      1180,
+      1073
+    ],
+    "ocr_text": "$90,000.00 to $110,000.00 annually",
+    "confidence": 95
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990929",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1073,
+      1180,
+      1120
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990929",
+    "kind": "pay",
+    "source_excerpt": "$90,000.00 to $110,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1120,
+      1180,
+      1166
+    ],
+    "ocr_text": "$90,000.00 to $110,000.00 annually",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990944",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1166,
+      1180,
+      1213
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990944",
+    "kind": "pay",
+    "source_excerpt": "$90,000.00 to $110,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1213,
+      1180,
+      1260
+    ],
+    "ocr_text": "$90,000.00 to $110,000.00 annually",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941400",
+    "kind": "title",
+    "source_excerpt": "software development programmer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1260,
+      1180,
+      1306
+    ],
+    "ocr_text": "software development programmer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891181",
+    "kind": "title",
+    "source_excerpt": "developer, software",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1306,
+      1180,
+      1353
+    ],
+    "ocr_text": "developer, software",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891181",
+    "kind": "pay",
+    "source_excerpt": "$100,000.00 to $130,000.00 annually (to be negotiated)",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1353,
+      1180,
+      1400
+    ],
+    "ocr_text": "$100,000.00 to $130,000.00 annually (to be negotiated)",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990989",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1400,
+      1180,
+      1446
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990989",
+    "kind": "pay",
+    "source_excerpt": "$48,000.00 to $55,000.00 annually",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1446,
+      1180,
+      1493
+    ],
+    "ocr_text": "$48,000.00 to $55,000.00 annually",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50997847",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1493,
+      1180,
+      1540
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  },
+  {
+    "post_id": "https://www.jobbank.gc.ca/jobsearch/jobposting/50974058",
+    "kind": "title",
+    "source_excerpt": "software developer",
+    "screenshot": "screenshots/CA/CA-page-01-1.jpg",
+    "screenshot_sha256": "50f51925cc992250c6ed35c4467795cd9c641a2e7f4706f1b4f4361ff5720159",
+    "box": [
+      0,
+      1540,
+      1180,
+      1586
+    ],
+    "ocr_text": "software developer",
+    "confidence": 96
+  }
+]

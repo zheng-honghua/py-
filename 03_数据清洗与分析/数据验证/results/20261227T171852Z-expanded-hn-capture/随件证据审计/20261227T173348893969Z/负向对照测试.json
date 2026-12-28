@@ -1,0 +1,14 @@
+{
+  "截图被改动": {
+    "status": "PASS",
+    "detected": "截图哈希不一致"
+  },
+  "OCR 原始裁剪坐标被改动": {
+    "status": "PASS",
+    "detected": "OCR 坐标与原始结果不一致"
+  },
+  "清洗 CSV 的薪资中点被改动": {
+    "status": "PASS",
+    "detected": "清洗 CSV 薪资字段不一致"
+  }
+}

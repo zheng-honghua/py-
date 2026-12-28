@@ -206,6 +206,13 @@ window.hiringExperience = (() => {
     $("summary-months").textContent = number.format(months.length);
     const element = $("hero-trend");
     if(summary) {
+      // 日期只来自本批次记录，刷新网页不会改变快照时间。
+      if (summary.capture_end_cn) {
+        const end = summary.capture_end_cn.slice(0,16).replace("T"," ");
+        $("edition-period").textContent = "采集截至 " + end + "（北京时间）";
+        $("regional-period").textContent = "地区采集日 " + summary.capture_start_cn.slice(0,10) + "（北京时间） · 保留原币种";
+        $("hero-period").textContent += "   /   更新 " + end.slice(0,10);
+      }
       $("nav-download").href = $("records-download").href;
       $("nav-download").hidden = false;
     }
